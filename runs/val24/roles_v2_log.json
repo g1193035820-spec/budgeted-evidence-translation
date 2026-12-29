@@ -1,0 +1,12 @@
+{
+  "n": 960,
+  "script_prior_bonus": 0.04,
+  "ent_cent1_orig_parse_ok": 660,
+  "ent_cent1_mt_parse_ok": 756,
+  "mean_ent_ms_orig": 964.384,
+  "mean_ent_ms_mt": 918.378,
+  "mean_luar_ppl_ms": 446.79,
+  "roles_v2_sha": "5e53cf1327d08cd72a12553a1de1f4d102ec329e715fb366080d43508a08eb70",
+  "sample_sha": "65c1d74bb946cfe45db1ea52b7316d473df9c3a6fbd4486e3c7d713853f7f031",
+  "mt_sha": "133a7eac9df50dd21adc72e921dfc616ac62029ba8dee774ea4e66fe37a6b4bb"
+}

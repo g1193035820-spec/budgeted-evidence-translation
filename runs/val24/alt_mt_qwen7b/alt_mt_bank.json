@@ -1,0 +1,4727 @@
+{
+ "5ab5cedf554299488d4d9a34": {
+  "en": {
+   "pid": "p00",
+   "target": "en",
+   "units": {
+    "p00.title": {
+     "text": "Clotilde (slave ship)"
+    },
+    "p00.0": {
+     "text": "The Clotilde (or Clotilda) was the last known slave ship used by the United States to bring people captured from Africa to the United States, arriving in Mobile Bay in the fall of 1859 (some sources indicate the date was July 9, 1860), with 110-160 slaves."
+    },
+    "p00.1": {
+     "text": "The ship was a two-masted sailing vessel, measuring 86 feet long with a width of 23 feet."
+    },
+    "p00.2": {
+     "text": "The ship was burned and sunk in Mobile Bay shortly thereafter."
+    },
+    "p00.3": {
+     "text": "The sponsors arranged to purchase slaves from Whydah, Dahomey on May 15, 1859."
+    }
+   }
+  },
+  "q": {
+   "pid": "p00",
+   "target": "ar",
+   "units": {
+    "p00.title": {
+     "text": "كلوتيد (سفينة الرقيق)"
+    },
+    "p00.0": {
+     "text": "سفينة الرياح كلوتيد (أو كلوتيدا) هي آخر سفينة رقيق من الولايات المتحدة تم التعرف عليها التي نقلت الأشخاص الذين تم أسرهم من أفريقيا إلى الولايات المتحدة، حيث وصلت إلى خليج موبيل في الخريف عام 1859 (بعض المصادر تقول أن التاريخ هو 9 يوليو 1860)، مع 110-160 رقيقًا."
+    },
+    "p00.1": {
+     "text": "كانت السفينة راحلة ذات قاربين، طولها 86 قدمًا مع عرض 23 قدمًا."
+    },
+    "p00.2": {
+     "text": "تم حرق السفينة وإغراقها في خليج موبيل فورًا."
+    },
+    "p00.3": {
+     "text": "تمت ترتيب الصفقة من قبل المستثمرين لشراء الرقيق في ويداه، داهومي في 15 مايو 1859."
+    }
+   }
+  }
+ },
+ "5ab2342a5542993be8fa98c3": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Summerlin, Nevada"
+    },
+    "p06.0": {
+     "text": "Summerlin is a wealthy planned community in the Las Vegas Valley, Nevada."
+    },
+    "p06.1": {
+     "text": "It lies at the edge of the Spring Mountains and Red Rock Canyon, on the western edge of Las Vegas, Nevada in Clark County unincorporated area."
+    },
+    "p06.2": {
+     "text": "This community covers 22,500 acres and includes various land uses such as residential, commercial, entertainment, educational, healthcare, open space, and cultural areas."
+    },
+    "p06.3": {
+     "text": "According to the 2010 census, the population of Summerlin was nearly 100,000, up from 59,000 in 2000."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "ar",
+   "units": {
+    "p06.title": {
+     "text": "سومرلين، نيفادا"
+    },
+    "p06.0": {
+     "text": "سومرلين هي مجتمع مخطط له بفخامة في وادي لاس فيغاس، نيفادا."
+    },
+    "p06.1": {
+     "text": "يقع في الحدود الجبلية للسلسلة الربيعية وهضبة ريد روك، في الحدود الغربية للاستوائية لاس فيغاس، نيفادا في مقاطعة كلار غير المدمجة."
+    },
+    "p06.2": {
+     "text": "يشمل هذا المجتمع 22,500 فدان ويحتوي على أنواع مختلفة من الاستخدامات الأرضية، بما في ذلك: السكن، والتجارة، والترفيه، والتعليم، والرعاية الصحية، والأرض المفتوحة والثقافية."
+    },
+    "p06.3": {
+     "text": "في التعداد السكاني لعام 2010، كان عدد سكان سومرلين حوالي 100,000، حيث ارتفع من 59,000 في عام 2000."
+    }
+   }
+  }
+ },
+ "5a70f6425542994082a3e44c": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "Thrilling Canada Competition 1"
+    },
+    "p07.0": {
+     "text": "The first season of the Thrilling Canada Competition was a reality show produced based on the American series \"Thrilling Competition\"."
+    },
+    "p07.1": {
+     "text": "This program included nine two-person teams with prior relationships who competed across Canada for $100,000 Canadian dollars, two Chevrolet Cruze Stingray cars, and an unlimited air travel package for a year with Air Canada."
+    },
+    "p07.2": {
+     "text": "This program was produced by Insight Productions and aired on CTV with the cooperation of Bell Media."
+    },
+    "p07.3": {
+     "text": "The program was hosted by the Canadian diamond magnate, John Montgomery."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "ar",
+   "units": {
+    "p07.title": {
+     "text": "مسابقة شگفت‌انگیز كندا ۱"
+    },
+    "p07.0": {
+     "text": "الفصل الأول من مسابقة شگفت‌انگیز كندا كان برنامج واقعية مبنيًا على سلسلة أمريكية تسمى \"مسابقة شغف\" ."
+    },
+    "p07.1": {
+     "text": "هذا البرنامج كان يشمل تسعة فرق ثنائية غير متحدة، حيثcompete for 100,000 دولار كندي، سيارة شِوروليه كُرِوِت استينغر، و رحلة جوية مجانية لمدة عام واحد إلى مطار إير كندا."
+    },
+    "p07.2": {
+     "text": "تم إنتاج هذا البرنامج بواسطة شركة Insight Productions وتم بثه بواسطة شبكة CTV مع مشاركة Bell Media."
+    },
+    "p07.3": {
+     "text": "كان المقدم للمباراة هو الماس الكانادي جان مونتغمري."
+    }
+   }
+  }
+ },
+ "5a7d3470554299452d57bb56": {
+  "en": {
+   "pid": "p00",
+   "target": "en",
+   "units": {
+    "p00.title": {
+     "text": "Compliance (电影)"
+    },
+    "p00.0": {
+     "text": "Compliance 是克雷格·佐伯编剧并执导，安·朵夫、德里亚·沃克和帕特·希利主演的2012年美国惊悚片。"
+    },
+    "p00.1": {
+     "text": "剧情聚焦于一个伪装成警察的来电者说服快餐店经理让员工接受侵入性和非法的搜查。"
+    },
+    "p00.2": {
+     "text": "这部电影基于发生在肯塔基州布鲁特郡麦当劳餐厅的一起电话诈骗事件，该事件发生在麦当劳的 Mount Washington 分店。"
+    },
+    "p00.3": {
+     "text": "安·朵夫饰演的经理桑德拉的角色获得了国家评论协会奖最佳女配角奖。"
+    }
+   }
+  },
+  "q": {
+   "pid": "p00",
+   "target": "ar",
+   "units": {
+    "p00.title": {
+     "text": "كون compliance (فيلم)"
+    },
+    "p00.0": {
+     "text": "كون compliance هو فيلم إثارة أمريكي صدر في عام 2012، حيث كتبه وكالة كريغ زوبيل وأدى فيه أناند داوود ودريميا واتكينز وبيت هيلي أدوار البطولة."
+    },
+    "p00.1": {
+     "text": "يركز القصة على مكالمة هاتفية تدعي أنها من الشرطة التي تجبر مدير فرع مطعم سريعة التحضير على إجراء فحوصات خلع ملابس غير قانونية على الموظفين."
+    },
+    "p00.2": {
+     "text": "هذا الفيلم مستوحى من عملية الاحتيال الهاتفية التي حدثت في مطعم مcdonald's في مقاطعة بوليت بولاية كنتاكي حيث تم إجراء فحوصات خلع ملابس غير قانونية."
+    },
+    "p00.3": {
+     "text": "أداء دور مديرة ساندرا لداوود حصل على جائزة ناشيونال بورد أوف ريفيو لأفضل ممثلة مساعد."
+    }
+   }
+  }
+ },
+ "5ab34a76554299233954ff3f": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Adelaida Miethke"
+    },
+    "p06.0": {
+     "text": "Adelaide Laetitia \"Addie\" Miethke (June 8, 1881 - February 4, 1962), was an educator and teacher from South Australia who was fundamental in the formation of the Air School using the existing radio network of the Royal Flying Doctors Service."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "ar",
+   "units": {
+    "p06.title": {
+     "text": "آدلaida ميثك"
+    },
+    "p06.0": {
+     "text": "آدليتيا لاتيشيا \"أدي\" ميثك، (8 يونيو 1881 - 4 فبراير 1962)، كانت معلمة وeductradora من جنوب أستراليا التي لعبت دوراً أساسياً في تأسيس مدرسة الهواء باستخدام شبكة الراديو الموجودة في خدمة الطيارين الطبيين الملكية."
+    }
+   }
+  }
+ },
+ "5adf98215542993344016d19": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Kew Gardens"
+    },
+    "p06.0": {
+     "text": "The Kew Gardens is a botanical garden in the southwest of London that houses the \"largest and most diverse collections of botanical and mycological specimens in the world.\""
+    },
+    "p06.1": {
+     "text": "Founded in 1840, from the exotic garden in Kew Park in the London borough of Richmond upon Thames, UK, the living collections encompass more than 30,000 different plant species, while the herbarium, one of the largest in the world, contains over seven million preserved plant specimens."
+    },
+    "p06.2": {
+     "text": "The library contains more than 750,000 volumes, and the illustration collection includes more than 175,000 prints and drawings of plants."
+    },
+    "p06.3": {
+     "text": "It is one of the most important tourist attractions in London and a UNESCO World Heritage Site."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "bn",
+   "units": {
+    "p06.title": {
+     "text": "कव गार्डियन्स"
+    },
+    "p06.0": {
+     "text": "कव गार्डियन्स लंदन के दक्षिण-पश्चिम में स्थित एक बोटानिकल गार्डियन हैं, जो विश्व की \"सबसे बड़ी और विविधतम बोटानिकल और माइकोलोजिकल संग्रह\" को आवास देता है।"
+    },
+    "p06.1": {
+     "text": "1840 में स्थापित, रिचमंड ऑन थेम्स क्यूकिंग पार्क में एक ख़ास गार्डियन से बनकर, जीवित संग्रहों में अधिक於给定文本的翻译结果如下："
+    },
+    "p06.2": {
+     "text": "लगभग 750,000 पुस्तकें की एक लाइब्रेरी है, और उद्घाटन संग्रह में लगभग 175,000 फ़्लोरिड और चित्रण शामिल हैं।"
+    },
+    "p06.3": {
+     "text": "यह लंदन की एक महत्वपूर्ण पर्यटक आकर्षण और एक यूनेस्को विश"
+    }
+   }
+  }
+ },
+ "5a81d6cd55429903bc27b9e0": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "South Park"
+    },
+    "p04.0": {
+     "text": "ساوت پارک یک مجموعه انیمیشن بزرگسال آمریکایی است که توسط تری پارکر و مت استون ایجاد شده و توسط برایان گرادن برای شبکه تلویزیونی کمدی سنترال توسعه یافته است."
+    },
+    "p04.1": {
+     "text": "این نمایش حول چهار پسر—استن مارش، کایل بروفلوسکی، اریک کارتمن و کنی مک‌کرمیک—و ماجراجویی‌های عجیب و غریب آنها در و اطراف شهر کلرادوی عنوانی می‌چرخد."
+    },
+    "p04.2": {
+     "text": "مانند \"سیمپسون‌ها\"، \"ساوت پارک\" از یک گروه بازیگران بسیار بزرگ از شخصیت‌های تکراری استفاده می‌کند و به خاطر الفاظ رکیک و طنز تاریک و سوررئالیستی‌اش که به طیف وسیعی از موضوعات برای مخاطبان بالغ می‌پردازد، بدنام شده است."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "bn",
+   "units": {
+    "p04.title": {
+     "text": "সাওভট পার্ক"
+    },
+    "p04.0": {
+     "text": "সাওভট পার্ক একটি বড়দের জন্য অ্যানিমেশন সিরিজ হল, যা ট্রি পারকার এবং মেট স্টোন দ্বারা তৈরি করা হয়েছিল এবং ব্রায়ান গ্রাডন কমডি সেন্ট্রাল টেলিভিশনের জন্য ফলো করে তৈরি করেছেন।"
+    },
+    "p04.1": {
+     "text": "এই প্রদর্শন চার শিশু—স্ট্যান মার্শ, কেইল ব্রোফলস্কি, এরিক কার্টম্যান এবং কেনি ম্যাক্রমিকে—এবং তাদের উন্নত এবং অসাধারণ অভিজাত কাজগুলি বিশেষ করে ক্যান্ডোর্ড ক্যালিফোর্নিয়া শহরের আশেপাশে ঘিরে ঘিরে ঘুরে চলে।"
+    },
+    "p04.2": {
+     "text": "ম্যাক্সি সিম্পসনের মতো, সাওভট পার্ক একটি বড় বাছাই বাছাই করা ব্যাকারেট ব্যক্তিত্ব ব্যবহার করে এবং এর কারণে বক্ষ্য এবং মৃদু বিশ্বাস এব"
+    }
+   }
+  }
+ },
+ "5a83a532554299334474606f": {
+  "en": {
+   "pid": "p08",
+   "target": "en",
+   "units": {
+    "p08.title": {
+     "text": "Ian Harland"
+    },
+    "p08.0": {
+     "text": "Coming from a clerical family (his father Samuel Harland was the general secretary of the Commonwealth and Continental Church Society), Harland was educated at The Dragon School in Oxford and at Haileybury."
+    },
+    "p08.1": {
+     "text": "He then went to university at Peterhouse, Cambridge, where he obtained a degree in law."
+    },
+    "p08.2": {
+     "text": "After two years as a teacher at Sunningdale School, he studied for the priesthood at Wycliffe Hall, Oxford, and began his ministry as a curate in Melton Mowbray in 1960."
+    }
+   }
+  },
+  "q": {
+   "pid": "p08",
+   "target": "bn",
+   "units": {
+    "p08.title": {
+     "text": "ইয়েন হারল্যান্ড"
+    },
+    "p08.0": {
+     "text": "একটি ক্লারিকাল পরিবার (সামুয়েল হারল্যান্ড ছিল কমনওয়েলথ আর কনটিনেন্টাল চার্চ সোসাইটির গেনাল সেক্রেটারি, তার পিতা), হারল্যান্ড ওয়াটার্সের থিড্রোন স্কুল এবং হেইলিয়াবারি থেকে শিক্ষাগ্রহণ করেছিল।"
+    },
+    "p08.1": {
+     "text": "তারপরে তিনি পিটাহাউস, ক্যাম্ব্রিজে বিশ্ববিদ্যালয়ে যান এবং তারা তা�"
+    },
+    "p08.2": {
+     "text": "Após dois anos como professor na Sunningdale School, ele estudou para o sacerdócio no Wycliffe Hall, Oxford, e começou seu ministério como curador em Melton Mowbray em 1960.  "
+    }
+   }
+  }
+ },
+ "5a8a647b55429930ff3c0dc1": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Type 10"
+    },
+    "p09.0": {
+     "text": "The Type 10 (10式戦車, Hitomaru-Shiki Sensha) is a main battle tank of the fourth generation manufactured by Mitsubishi Heavy Industries for the Japanese Ground Self-Defense Force."
+    },
+    "p09.1": {
+     "text": "Compared to other main battle tanks currently in service with the JSDF, the Type 10 has been adorned with improvements in reacting to anti-tank warfare and other emergencies."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "bn",
+   "units": {
+    "p09.title": {
+     "text": "টাইপ 10"
+    },
+    "p09.0": {
+     "text": "টাইপ 10 (10式戦車, ヒトマール-しきー センシャ) জাপানী গ্রাউন্ড সেল্ফ ডিফেন্স ফোর্স এর জন্য মিতসুবিশি হেভি ইন্ডাস্ট্রিজ দ্বারা নির্মিত 4ম পুরোনো যুদ্ধ ট্যাংক হল।"
+    },
+    "p09.1": {
+     "text": "জেজিসডিএফ মধ্যে, টাইপ 10 অন্যান্য মূল যুদ্ধ ট্যাংকগুলির তুলনায়, এটি আঞ্টি-ট্যাংক যুদ্ধ এবং অন্যান্য অবিকলতাদের প্রতি প্রতিক্রিয়া দেওয়ার ক্ষমতায় সুসজ্জিত করা হয়েছে।"
+    }
+   }
+  }
+ },
+ "5abcef9e55429959677d6b52": {
+  "en": {
+   "pid": "p03",
+   "target": "en",
+   "units": {
+    "p03.title": {
+     "text": "Västra Cheshire Fotbollsliga"
+    },
+    "p03.0": {
+     "text": "The West Cheshire Association Football League (commonly known as West Cheshire League) is an English football league in the county of Cheshire."
+    },
+    "p03.1": {
+     "text": "Its current main sponsor is \"Carlsberg\", which is also the sponsor for the South West Peninsula League."
+    },
+    "p03.2": {
+     "text": "It has Division One, Division Two, and Division Three."
+    },
+    "p03.3": {
+     "text": "Division One is on step 7 (or level 11) of the National League System."
+    }
+   }
+  },
+  "q": {
+   "pid": "p03",
+   "target": "bn",
+   "units": {
+    "p03.title": {
+     "text": "উত্তর চেশিয়ার ফোটবল লিগ"
+    },
+    "p03.0": {
+     "text": "উত্তর চেশিয়ার অ্যাসোসিয়েশন ফোটবল লিগ (ভালবাসা হয় \"উত্তর চেশিয়ার লিগ\") একটি ইংরেজি ফোটবল লিগ যা চেশিয়ার গ্রেভেশিপে অবস্থিত।"
+    },
+    "p03.1": {
+     "text": "এর বর্তমান মুখ্য স্পনসর \"কার্লসবার্গ\" হল, যা দক্ষিণ-পশ্চিম পেনিশোলা লিগেরও স্পনসর।"
+    },
+    "p03.2": {
+     "text": "এতে ডিভিশন এক, ডিভিশন টু এব�"
+    },
+    "p03.3": {
+     "text": "Division Ett ligger på steg 7 (eller nivå 11) av National League System.  "
+    }
+   }
+  }
+ },
+ "5a7eb8f655429934daa2fc50": {
+  "en": {
+   "pid": "p02",
+   "target": "en",
+   "units": {
+    "p02.title": {
+     "text": "Tony McCaig"
+    },
+    "p02.0": {
+     "text": "Sir Anthony Peter McCaig, OBE (born May 4, 1974), commonly known as E. P. McCaig or Tony McCaig, is an Irish former racehorse jockey."
+    },
+    "p02.1": {
+     "text": "Based in Ireland and the United Kingdom, McCaig has ridden to victory on 4,358 horses and has been champion jockey 20 times, competing professionally every year."
+    },
+    "p02.2": {
+     "text": "He stands 1.78 meters (5'10\") tall, which is much taller than most jockeys."
+    }
+   }
+  },
+  "q": {
+   "pid": "p02",
+   "target": "de",
+   "units": {
+    "p02.title": {
+     "text": "Sir Anthony Peter McCaw, OBE (born May 4, 1974)"
+    },
+    "p02.0": {
+     "text": "স্যার অ্যান্থনি পিটার ম্যাককয়, ওবিই (জন্ম ৪ মে ১৯৭৪), সাধারণত এ. পি. ম্যাককয় বা টনি ম্যাককয় নামে পরিচিত, একজন উত্তর আয়ারল্যান্ডের প্রাক্তন ঘোড়দৌড় জকি।  "
+    },
+    "p02.1": {
+     "text": "আয়ারল্যান্ড এবং যুক্তরাজ্যে ভিত্তিক, ম্যাককয় একটি রেকর্ড ৪,৩৫৮ বিজয়ী ঘোড়ায় চড়েছেন, এবং ২০টি ধারাবাহিকবার চ্যাম্পিয়ন জকি হয়েছেন, প্রতি বছর তিনি পেশাদার ছিলেন।  "
+    },
+    "p02.2": {
+     "text": "তিনি ১.৭৮ মিটার (৫'১০\") উচ্চতায় দাঁড়ান, যা বেশিরভাগ জকির চেয়ে অনেক বেশি।  "
+    }
+   }
+  }
+ },
+ "5abccda855429965836004a4": {
+  "en": {
+   "pid": "p03",
+   "target": "en",
+   "units": {
+    "p03.title": {
+     "text": "Nakit Kazanmak"
+    },
+    "p03.0": {
+     "text": "\"Cashin' In,\" which airs on Saturdays at 11:30 ET on Fox News Channel, is the fourth and final show in the \"The Cost of Freedom\" work block."
+    },
+    "p03.1": {
+     "text": "Eric Bolling hosted from January 2013 to August 2017."
+    },
+    "p03.2": {
+     "text": "Since Bolling's departure, the show has been hosted by rotating hosts."
+    },
+    "p03.3": {
+     "text": "The program was hosted by Fox News Channel veteran business reporter Terry Keenan until the network left the air in September 2009."
+    },
+    "p03.4": {
+     "text": "Cheryl Casone hosted from September 2009 to January 2013."
+    }
+   }
+  },
+  "q": {
+   "pid": "p03",
+   "target": "de",
+   "units": {
+    "p03.title": {
+     "text": "Nakit Kazanmak"
+    },
+    "p03.0": {
+     "text": "Cashin' In, am Sonntage um 11:30 ET auf Fox News Channel ausgestrahlt wird, ist der vierte und letzte Teil des Arbeitsblocks \"The Cost of Freedom\"."
+    },
+    "p03.1": {
+     "text": "Eric Bolling war vom Januar 2013 bis August 2017 Moderator."
+    },
+    "p03.2": {
+     "text": "Seit Bollings Abgang wird der Show von wechselnden Moderatoren gezeigt."
+    },
+    "p03.3": {
+     "text": "Der Show wurde von Fox News alten Geschäftsmeldereportern Terry Keenan bis zu dessen Abgang im September 2009 vorgelesen."
+    },
+    "p03.4": {
+     "text": "Cheryl Casone war vom September 2009 bis Januar 2013 Moderatorin."
+    }
+   }
+  }
+ },
+ "5adf37955542993a75d2642e": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Roger Howarth"
+    },
+    "p09.0": {
+     "text": "Roger Howarth (born September 13, 1968) is an American actor."
+    },
+    "p09.1": {
+     "text": "He starred in the daytime soap opera \"One Life to Live\" (\"OLTL\"), for which he won an Emmy Award for Outstanding Lead Actor in a Daytime Drama in 1994, and played the role of a character in the soap opera."
+    },
+    "p09.2": {
+     "text": "He left the show in 2003 and joined the soap opera \"As the World Turns\", where he played the character Paul Ryan until the end of the show in 2010."
+    },
+    "p09.3": {
+     "text": "Howarth returned to \"OLTL\" in May 2011, and later accepted to continue with this role in \"General Hospital\" in March 2012."
+    },
+    "p09.4": {
+     "text": "Currently, he plays Franco in \"General Hospital,\" a character he initially portrayed and was played by James Franco."
+    },
+    "p09.5": {
+     "text": "Besides his work in soap operas, Howarth has been seen as an actor in television movies such as \"Prey\" and \"Dawson's Creek.\""
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "de",
+   "units": {
+    "p09.title": {
+     "text": "Roger Howarth"
+    },
+    "p09.0": {
+     "text": "Roger Howarth (geboren am September 13, 1968) ist ein amerikanischer Schauspieler."
+    },
+    "p09.1": {
+     "text": "Er spielte die Rolle Todd Manning in der Fernsehserie \"One Life to Live\" (\"OLTL\"); diese Rolle brachte ihm den Emmy Award für Besten Schauspieler in einer Drama-Reihe im Jahr 1994 und er wurde zu einem Hauptdarsteller in der Serie."
+    },
+    "p09.2": {
+     "text": "Im Jahr 2003 trat er aus dem Fernsehen zurück und schloss sich der Serie \"As the World Turns\" an, wo er die Rolle Paul Ryan übernahm bis zum Ende des Jahres 2010."
+    },
+    "p09.3": {
+     "text": "Howarth verließ \"OLTL\" im Mai 2011, um im März 2012 in \"General Hospital\" mitzuspielen."
+    },
+    "p09.4": {
+     "text": "Derzeit spielt er Franco in \"General Hospital,\" eine Rolle, die er zuerst übernahm und von James Franco gespielt wird."
+    },
+    "p09.5": {
+     "text": "Neben seiner Arbeit in Dramaserien ist Howarth auch als Regisseur für TV-Produktionen bekannt, darunter \"Prey\" und \"Dawson's Creek\"."
+    }
+   }
+  }
+ },
+ "5a88bd1d554299206df2b357": {
+  "en": {
+   "pid": "p02",
+   "target": "en",
+   "units": {
+    "p02.title": {
+     "text": "Jackson Avery"
+    },
+    "p02.0": {
+     "text": "杰克逊·艾弗里，医学博士是ABC黄金时段医疗剧《实习医生格蕾》中的虚构角色，由演员杰西·威廉姆斯饰演。"
+    },
+    "p02.1": {
+     "text": "该角色由系列创作者和执行制片人香农·赖姆斯创作。"
+    },
+    "p02.2": {
+     "text": "他在第六季第五集《入侵》中首次亮相，作为“慈悲西医疗中心”的前外科住院医生，当时该中心与“西雅图格蕾医院”合并。"
+    },
+    "p02.3": {
+     "text": "威廉姆斯最初作为常驻演员出现，后来在第七季被提升为系列常规角色。"
+    },
+    "p02.4": {
+     "text": "该角色的主要故事情节涉及他试图融入新的工作环境，并努力寻找自己的成功，而不是依靠他著名的家族名字。"
+    },
+    "p02.5": {
+     "text": "该角色还与莱克西·格蕾和斯蒂芬妮·爱德华兹有过重要的浪漫关系。"
+    },
+    "p02.6": {
+     "text": "他曾结婚，但现在与艾普丽尔·凯普纳离婚。"
+    },
+    "p02.7": {
+     "text": "这对夫妇有一个孩子，塞缪尔·艾弗里，出生后不久就去世了。"
+    },
+    "p02.8": {
+     "text": "然而，这对夫妇有一个女儿哈里特，她并没有以凯瑟琳的名字命名，这让她感到非常失望。"
+    },
+    "p02.9": {
+     "text": "她是在离婚之前受孕的。"
+    },
+    "p02.10": {
+     "text": "艾弗里博士后来成为新成立的“格蕾·斯隆纪念医院”董事会成员，并担任现任主席。"
+    }
+   }
+  },
+  "q": {
+   "pid": "p02",
+   "target": "de",
+   "units": {
+    "p02.title": {
+     "text": "Jackson Avery"
+    },
+    "p02.0": {
+     "text": "杰克逊·艾弗里，医学博士是ABC黄金时段医疗剧《实习医生格蕾》中的虚构角色，由演员杰西·威廉姆斯饰演。"
+    },
+    "p02.1": {
+     "text": "该角色由系列创作者和执行制片人香农·赖姆斯创作。"
+    },
+    "p02.2": {
+     "text": "他在第六季第五集《入侵》中首次亮相，作为“慈悲西医疗中心”的前外科住院医生，当时该中心与“西雅图格蕾医院”合并。"
+    },
+    "p02.3": {
+     "text": "威廉姆斯最初作为常驻演员出现，后来在第七季被提升为系列常规角色。"
+    },
+    "p02.4": {
+     "text": "该角色的主要故事情节涉及他试图融入新的工作环境，并努力寻找自己的成功，而不是依靠他著名的家族名字。"
+    },
+    "p02.5": {
+     "text": "该角色还与莱克西·格蕾和斯蒂芬妮·爱德华兹有过重要的浪漫关系。"
+    },
+    "p02.6": {
+     "text": "他曾结婚，但现在与艾普丽尔·凯普纳离婚。"
+    },
+    "p02.7": {
+     "text": "这对夫妇有一个孩子，塞缪尔·艾弗里，出生后不久就去世了。"
+    },
+    "p02.8": {
+     "text": "然而，这对夫妇有一个女儿哈里特，她并没有以凯瑟琳的名字命名，这让她感到非常失望。"
+    },
+    "p02.9": {
+     "text": "她是在离婚之前受孕的。"
+    },
+    "p02.10": {
+     "text": "艾弗里博士后来成为新成立的“格蕾·斯隆纪念医院”董事会成员，并担任现任主席。"
+    }
+   }
+  }
+ },
+ "5a81df7d55429926c1cdadaa": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "2015 UEFA Champions League Final"
+    },
+    "p04.0": {
+     "text": "The 2015 UEFA Champions League Final was the 60th final of the UEFA Champions League in its 60th season and the 23rd season since it replaced the European Cup."
+    },
+    "p04.1": {
+     "text": "The match was held on June 6, 2015, at Olympiastadion in Berlin, Germany, between Italian team Juventus and Spanish team Barcelona."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "de",
+   "units": {
+    "p04.title": {
+     "text": "2015 UEFA Champions League Endspiel"
+    },
+    "p04.0": {
+     "text": "Der 2015 UEFA Champions League Endspiel war der Finaleinsatz der Saison 2014-15 des UEFA Champions League und der 60. Saison des europäischen Meisterspokals, der seit seiner Umbenennung vom Europäischen Meisterspokal in UEFA Champions League 23. Saison ist."
+    },
+    "p04.1": {
+     "text": "Dieses Spiel fand am 6. Juni 2015 im Olympiastadion Berlin in Deutschland zwischen dem italienischen Team Juventus und dem spanischen Team Barcelona statt."
+    }
+   }
+  }
+ },
+ "5ab480715542991751b4d798": {
+  "en": {
+   "pid": "p00",
+   "target": "en",
+   "units": {
+    "p00.title": {
+     "text": "Miss Albany Diner"
+    },
+    "p00.0": {
+     "text": "Miss Albany Diner (formerly known as Lillies Diner) is a historic diner located in Albany, New York, built in 1941 and situated at 893 Broadway, one of Albany's oldest streets."
+    },
+    "p00.1": {
+     "text": "It was used as a set for the 1987 film 'Ironweed,' starring Jack Nicholson and Meryl Streep, and was added to the National Register of Historic Places in the United States in 2000."
+    }
+   }
+  },
+  "q": {
+   "pid": "p00",
+   "target": "el",
+   "units": {
+    "p00.title": {
+     "text": "Μισ Όλλβανι Δάινερ"
+    },
+    "p00.0": {
+     "text": "Μισ Όλλβανι Δάινερ (πριν γνωστός ως Ρίλς Δάινερ) είναι ένα ιστορικό δάινερ στην Νέα Υόρκη Αλβάνι, κατοικτημένο το 1941 και βρίσκεται στον οδό 893 Broad Street, ένα από τους παλαιότερους ρόδα της Αλβάνι."
+    },
+    "p00.1": {
+     "text": "Χρησιμοποιήθηκε ως σκηνή στον ταινιακό χρόνο «Ο Σίδηρος Βόρειος Κλίμα» το 1987, με την έκπληξη του Τζάκ Νικόλσον και την Πρίντισ Μερίλ Στρίπ,"
+    }
+   }
+  }
+ },
+ "5ac434ed554299204fd21f09": {
+  "en": {
+   "pid": "p02",
+   "target": "en",
+   "units": {
+    "p02.title": {
+     "text": "EXO (Band)"
+    },
+    "p02.0": {
+     "text": "EXO (Korean: 엑소; styled as EXO) is a South Korean-Chinese boy band based in Seoul."
+    },
+    "p02.1": {
+     "text": "It was established by SM Entertainment in 2011, and the group debuted in 2012 with twelve members, who were divided into two sub-units, EXO-K (Suho, Baekhyun, Chen, D.O., Kai, and Sehun) and EXO-M (Shawn, Lay, Chen, and former member Kris, Luhan, and Tao), performing music in Korean and Mandarin respectively."
+    },
+    "p02.2": {
+     "text": "EXO's first album \"XOXO\" (2013), which included the breakthrough hit \"Growl,\" was a significant and commercial success, winning the Disk Daesang at the 28th Golden Disk Awards and the Album of the Year at the 15th Mnet Asian Music Awards."
+    },
+    "p02.3": {
+     "text": "They sold over a million copies, making EXO the most-selling Korean artist in 12 years."
+    },
+    "p02.4": {
+     "text": "Their subsequent albums and EPs maintained strong sales, and EXO was ranked as the most influential celebrity for 2014 and 2015 by Forbes Korea."
+    },
+    "p02.5": {
+     "text": "They have been referred to by media outlets as \"the world's biggest boy band.\""
+    }
+   }
+  },
+  "q": {
+   "pid": "p02",
+   "target": "el",
+   "units": {
+    "p02.title": {
+     "text": "Έξο (έναντι του οργάνου)"
+    },
+    "p02.0": {
+     "text": "Έξο (Κορεατικά: 엑소; στυλιστικά γραμμένο EXO) είναι ένα ζευγάρι γυναικών κόμματος που βασίζεται στην Σίγκαν."
+    },
+    "p02.1": {
+     "text": "Κατασκευάστηκε από το S.M. Entertainment το 2011, το κόμμα δείχνει τον διαδικαστικό διαδικασμό του 2012 με δώδεκα μέλη, τα οποία οργανώθηκαν σε δύο υποκόμματα, το EXO-K (Σού Ό, Μάχιουν, Τζάνγκολ, Δι.Ο., Κάι, και Σειχον) και το EXO-M (Σιουμιν, Λάι, Τζέν και ο πρώην υπομέλος Κρίς, Λούαν και Τάο), που παρουσιάζουν μουσική στα κορέακι και μανδαρίν."
+    },
+    "p02.2": {
+     "text": "Το πρώτο αλβύμα του EXO \"XOXO\" (2013), που περιλαμβάνει τον πρωταρχικό πίνακα \"Growth\", ήταν μια σημαντική και επιχειρηματικά επιτυχής πράξη, νικώντας τον Δίσκο Δεσάγκ στα 28ου Γκόλν Γκόλν Δισκ Βραβεύσεις και το Άλμπαμ του 15ου EMANET Ασιατικά Μουσικά Βραβεύσεις."
+    },
+    "p02.3": {
+     "text": "Πώλησε πάνω από εκατομμύριο αντικείμενα, έτσι ο EXO έγινε ο πιο πωλητικός Κορέατος έργος στα δώδεκα χρόνια του."
+    },
+    "p02.4": {
+     "text": "Οι ακολουθτικά αλβύματα και EP τους συνέχισαν να πωλο"
+    },
+    "p02.5": {
+     "text": "उन्हें मीडिया आउटलेट्स द्वारा \"दुनिया का सबसे बड़ा बॉयबैंड\" कहा गया है।"
+    }
+   }
+  }
+ },
+ "5a7f650755429969796c1a2c": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Sweeney Zaboni"
+    },
+    "p06.0": {
+     "text": "Sweeney Zaboni (ESZ) is an Italian music publisher established in Milan in 1907, taking its name from the theater community of the same name."
+    },
+    "p06.1": {
+     "text": "The ESZ catalog includes the best of contemporary Italian music, as well as popular opera works, including composers such as Goffredo Petrassi, Luigi Dallapiccola, Luciano Berio, Ildebrando Pizzetti, and Gian Francesco Malipiero."
+    },
+    "p06.2": {
+     "text": "Since the 1950s, ESZ has been representing Italian music publishers and features composers such as Igor Stravinsky, Carl Orff, Paul Hindemith, Richard Strauss, Luigi Nonno, Krzysztof Penderecki, and José Rodrigo."
+    },
+    "p06.3": {
+     "text": "The ESZ catalog extensively features contemporary Italian composers active since the 1970s."
+    },
+    "p06.4": {
+     "text": "ESZ also publishes the bulletin \"ESZ News\" with information about the activities and performances of their composers."
+    },
+    "p06.5": {
+     "text": "Until 1999, ESZ published \"Il Fronimo,\" a guitar magazine founded by Ruggero Chiassa in 1972, and \"La Cartellina,\" a music-related magazine and educational publication founded by Roberto Guittara in 1977, which was later guided by Giavanni Accaui."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "el",
+   "units": {
+    "p06.title": {
+     "text": "Σούνι Ζράβονι"
+    },
+    "p06.0": {
+     "text": "Το Σούνι Ζράβονι (ESZ) είναι ένα μουσικό γενικό καταγραφικό στην Ιταλία που οικοδομήθηκε το 1907 στο Μιλάν και το όνομά του προέρχεται από τον τεατρικό συναθροίσματα με τον ίδιο όνομα."
+    },
+    "p06.1": {
+     "text": "Το κατάλογο ESZ περιλαμβάνει τους καλύτερους μουσικούς ιταλικών σημερινών και παλαιών έργων, παράλληλα με έργα πολυμεσικών ηρωικών οπέρας, όπως οι μουσικοποιοί όπως Γουέντορο Πέτρι, Λουίζι Νταλαπικολά, Λουίζι Βρίου, Ιλδιμπραντού Πιζέτι και Γιάν Φραντίσκο Μαλπίπιρο."
+    },
+    "p06.2": {
+     "text": "Από το δεκαετία 1950, η ESZ ήταν προτιμητική για την Ιταλική μουσική συντονιστική, παράλληλα με τους μουσικοποιούς όπως Ιγόρ Στραυινσκι, Κάρλ Ορφ, Πολ Χάνδμιτ, Ρίτσαρντ Άστρους, Λουίζι Νόνο, Κζέζιστοφ Πανδέρτσερκι και Τζονι Ροδρίγου."
+    },
+    "p06.3": {
+     "text": "Το κατάλογο ESZ περιλαμβάνει ευρέως μουσικούς ιταλικούς σημερινούς που είναι ενεργοί από το δεκαετία 1970."
+    },
+    "p06.4": {
+     "text": "Η ESZ εκδίδει επίσης το βούλτν \"ESZ News\" με πλ"
+    },
+    "p06.5": {
+     "text": "تا سال 1999، ESZ \"Il Fronimo\"، مجله گیتار تأسیس شده توسط روگر چیازا در سال 1972 و \"La Cartellina\"، مجله‌ای درباره موسیقی کُر و آموزشی که توسط روبرتو گویترا در سال 1977 تأسیس شده و سپس به‌دست جیوانی آچیاعی هدایت می‌شد، منتشر می‌کرد."
+    }
+   }
+  }
+ },
+ "5ae5faf555429929b0807a4c": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Partido Popular (Spain, 1976)"
+    },
+    "p04.0": {
+     "text": "The People's Party (Spanish: \"Partido Popular\"; PP) was a liberal conservative political party in Spain, founded in 1976."
+    },
+    "p04.1": {
+     "text": "The leaders of the PP were Pío Cabanillas Gallas and José María de Areilza."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "el",
+   "units": {
+    "p04.title": {
+     "text": "Όροι Πολιτικής Πopολαριτάτης (Εσπανία, 1976)"
+    },
+    "p04.0": {
+     "text": "Ο Όρος Πολιτικής Πopολαριτάτης (εσπανιλικά: \"Partido Popular\"; PP) ήταν ένα πολιτικό κόμμα λιβεραλιστικού και συντηρητικού τύπου εσπανιλικό, κατασκευασμένο το 1976."
+    },
+    "p04.1": {
+     "text": "Τα κεφάλαια του PP ήταν Pío Cabanillas Gallas και José María de Areilza."
+    }
+   }
+  }
+ },
+ "5ab8750255429934fafe6dd1": {
+  "en": {
+   "pid": "p00",
+   "target": "en",
+   "units": {
+    "p00.title": {
+     "text": "Chelsea, Manhattan"
+    },
+    "p00.0": {
+     "text": "Chelsea is a community on the west side of Manhattan in New York City."
+    },
+    "p00.1": {
+     "text": "The boundaries of this area are roughly defined by 14th Street to the south, Hudson River and West Street to the west, 30th or 34th Street to the north, and Sixth Avenue or Fifth Avenue to the east."
+    },
+    "p00.2": {
+     "text": "To the northwest of Chelsea is the Hell's Kitchen community as well as Hudson Yards; to the northeast is the Garment District; to the east are the NoMad and Flatiron areas; to the southwest is the Meatpacking District; to the south and southeast are parts of the West Village and Greenwich Village."
+    }
+   }
+  },
+  "q": {
+   "pid": "p00",
+   "target": "el",
+   "units": {
+    "p00.title": {
+     "text": "Χέλσι, Μανχατάν"
+    },
+    "p00.0": {
+     "text": "ο Χέλσι είναι μια κοινότητα στην δυτική πλευρά του Μανχατάν στο Νέο Υόρκ."
+    },
+    "p00.1": {
+     "text": "Το περιοχή του έχει ως νότια περιφέρεια τη 14η οδό, τη δυτική περιφέρεια τον Ποταμό Ουάσιγκτον και την οδό Χάντιν, και το βόρειο πέρασμα αναφέρεται ως τη 30η ή 34η οδό, με την ανατολική περιφέρεια να είναι η 6η ή 5η οδό."
+    },
+    "p00.2": {
+     "text": "Η δυτική πλευρά του Χέλσι εί"
+    }
+   }
+  }
+ },
+ "5ab234c65542993be8fa98c6": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Call Me by Your Name (film)"
+    },
+    "p09.0": {
+     "text": "Call Me by Your Name is a dramatic coming-of-age film produced internationally, directed by Luca Guadagnino and written by James Ivory."
+    },
+    "p09.1": {
+     "text": "It is based on the novel of the same name by André Aciman."
+    },
+    "p09.2": {
+     "text": "It features Timothée Chalamet, Armie Hammer, Michael Stuhlbarg, Amira Casar, Esther Garrel, and Victoire Du Bois."
+    }
+   }
+  }
+ },
+ "5abb7d8b5542996cc5e4a006": {
+  "en": {
+   "pid": "p08",
+   "target": "en",
+   "units": {
+    "p08.title": {
+     "text": "Live Your Life"
+    },
+    "p08.0": {
+     "text": "\"Live Your Life\" is a song by American rapper TI from his sixth studio album \"Paper Trail\" (2008), featuring Barbadian singer Rihanna."
+    },
+    "p08.1": {
+     "text": "It was released on September 23, 2008, as the seventh single from the album."
+    },
+    "p08.2": {
+     "text": "This song is an aware hip hop track that includes contemporary R&B elements."
+    },
+    "p08.3": {
+     "text": "The lyrics of the song talk about the enhancement of TI's fame and hope for the future."
+    },
+    "p08.4": {
+     "text": "It is also dedicated to American soldiers fighting in Iraq and Afghanistan."
+    }
+   }
+  }
+ },
+ "5a7a51b95542990783324f0f": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Liam Cunningham"
+    },
+    "p06.0": {
+     "text": "Liam Cunningham (born on 2 June 1961) is an actor and film director from Ireland."
+    },
+    "p06.1": {
+     "text": "He was featured in the HBO drama series \"Game of Thrones\" as Davos Seaworth in the storytelling episodes."
+    },
+    "p06.2": {
+     "text": "He has worked for the London Film Commission, the UK Film Council, and can work for two film commissions and television commissions in Ireland, and he co-starred with BAFTA winner Michael Fassbender in their second drama film \"Pitch Black Heist\"."
+    }
+   }
+  }
+ },
+ "5a7b88b45542997c3ec97201": {
+  "en": {
+   "pid": "p00",
+   "target": "en",
+   "units": {
+    "p00.title": {
+     "text": "Damon Stoudamire"
+    },
+    "p00.0": {
+     "text": "Damon Lamon Stoudamire (born September 3, 1973) is a former American professional basketball player and currently serves as the head coach of the Pacific University men's basketball team."
+    },
+    "p00.1": {
+     "text": "This 5-foot tall and 171-pound point guard was selected with the seventh overall pick by the Toronto Raptors in the 1995 NBA draft and won the NBA Rookie of the Year Award for the 1995–96 season."
+    },
+    "p00.2": {
+     "text": "He played at the collegiate level at the University of Arizona and professionally for the Toronto Raptors, Portland Trail Blazers, Memphis Grizzlies, and San Antonio Spurs."
+    },
+    "p00.3": {
+     "text": "He is a cousin of the former Arizona Wildcats star Salim Stoudamire and current NBA player Terrence Jones."
+    }
+   }
+  }
+ },
+ "5a7a94f155429941d65f26ca": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Alston, Cumbria"
+    },
+    "p06.0": {
+     "text": "Alston is a small village located in the Cumbria Moor civil parishes on the South Tyne River in England."
+    },
+    "p06.1": {
+     "text": "At about 1,000 feet above sea level, it shares the title of 'highest market town in England' with Buxton, Derbyshire."
+    },
+    "p06.2": {
+     "text": "Despite its high elevation and remote location, the village is easily accessible via many roads connecting it to the Weardale valley, Teesdale, the Hartside Pass (and other towns in Cumbria such as Penrith), and also the Tyne Valley."
+    },
+    "p06.3": {
+     "text": "Historically part of Cumberland, Alston is situated within a designated Area of Outstanding Natural Beauty, the North Pennines, surrounded by beautiful mountain scenery and the South Tyne Valley."
+    },
+    "p06.4": {
+     "text": "The majority of the village center is a designated Conservation Area including several protected buildings."
+    }
+   }
+  }
+ },
+ "5a71214d5542994082a3e5b9": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Los Angeles Dance Theatre"
+    },
+    "p06.0": {
+     "text": "Los Angeles Dance Theatre is a dance-focused production company founded in 2003 by John Clifford, a student of George Balanchine."
+    },
+    "p06.1": {
+     "text": "The company was approached by Warner Brothers."
+    },
+    "p06.2": {
+     "text": "Warner Brothers' Live Theatre Division is called Theatre Ventures, Inc."
+    },
+    "p06.3": {
+     "text": "Studios."
+    },
+    "p06.4": {
+     "text": "The company was established with the aim of producing a live stage dance version of the film \"Casablanca\"."
+    },
+    "p06.5": {
+     "text": "The premiere of \"Casablanca, the Dance\" took place on April 5, 2005, at the 10,000-seat \"Great Hall of the People\" in Beijing, where the audience stood and clapped their hands."
+    },
+    "p06.6": {
+     "text": "A potential world tour was then cancelled when Warner Brothers shut down their Broadway musical \"Lesstat\" after its failure."
+    },
+    "p06.7": {
+     "text": "Later, Warner Brothers revived the musical, leading to rumors about the possible world tours of \"Casablanca, the Dance\"."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "es",
+   "units": {
+    "p06.title": {
+     "text": "Teatro de Danza de Los Ángeles"
+    },
+    "p06.0": {
+     "text": "El Teatro de Danza de Los Ángeles es una compañía de producción teatral enfocada en la danza, fundada en 2003 por John Clifford, discípulo de George Balanchine."
+    },
+    "p06.1": {
+     "text": "La compañía fue solicitada por Warner Brothers."
+    },
+    "p06.2": {
+     "text": "Teatro Ventures, Inc., la división de teatro en vivo de Warner Brothers."
+    },
+    "p06.3": {
+     "text": "Estudios."
+    },
+    "p06.4": {
+     "text": "La compañía fue establecida con el objetivo de crear una versión en escena en vivo del filme \"Casablanca\"."
+    },
+    "p06.5": {
+     "text": "El debut de \"Casablanca, el baile\" tuvo lugar el 5 de abril de 2005 en Beijing, China, en el Gran Salón del Pueblo con 10,000 asientos, donde los espectadores golpearon las sillas para hacer eco."
+    },
+    "p06.6": {
+     "text": "Posteriormente, se canceló el tour mundial cuando Warner Brothers detuvo su operación de teatro en vivo después del fracaso de su primer musical Broadway, \"Les Misérables\"."
+    },
+    "p06.7": {
+     "text": "Más tarde, Warner Brothers volvió a construir el musical, lo que generó rumores sobre un posible reinicio de los tours mundiales de \"Casablanca, el baile\"."
+    }
+   }
+  }
+ },
+ "5adce3265542992c1e3a2466": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "Ludvig Holberg"
+    },
+    "p07.0": {
+     "text": "Ludvig Holberg, Count Holberg (December 3, 1684 – January 28, 1754) was an author, essayist, philosopher, historian, and playwright born in Bergen, Norway during the dual monarchy of Denmark-Norway."
+    },
+    "p07.1": {
+     "text": "He was influenced by humanism, enlightenment, and baroque."
+    },
+    "p07.2": {
+     "text": "Holberg is considered the founder of modern Danish and Norwegian literature, and he is best known for his comedies written for the Reeltorv Theatre in Copenhagen between 1722 and 1723."
+    },
+    "p07.3": {
+     "text": "Holberg's works on natural law and customary law were widely read among many Danish jurists from 1736 to 1936, spanning over 200 years."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "es",
+   "units": {
+    "p07.title": {
+     "text": "Ludvig Holberg"
+    },
+    "p07.0": {
+     "text": "Ludvig Holberg, conde Holberg (3 de diciembre de 1684 – 28 de enero de 1754), fue un escritor, ensayista, filósofo, historiador y dramaturgo nacido en Bergen, Noruega durante el doble monarquía danesa-noruega."
+    },
+    "p07.1": {
+     "text": "Fue influenciado por el humanismo, el iluminismo y el barroco."
+    },
+    "p07.2": {
+     "text": "Se considera que Holberg es el fundador del moderno literatura danesa y noruega, y es más conocido por sus comedias para la Råleje Grevens Tegn teatro en Copenhague entre 1722 y 1723."
+    },
+    "p07.3": {
+     "text": "Sus obras sobre derecho natural y derecho convencional se leyeron ampliamente durante 200 años, desde 1736 hasta 1936, por muchos estudiosos de derecho daneses."
+    }
+   }
+  }
+ },
+ "5a7d2aa05542995f4f40221f": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "UFC 50"
+    },
+    "p07.0": {
+     "text": "UFC 50: The War of '04 was an mixed martial arts event held by the Ultimate Fighting Championship on October 22, 2004, at Trump Plaza in Atlantic City, New Jersey."
+    },
+    "p07.1": {
+     "text": "The event was broadcast live via pay-per-view in the United States and later released on DVD."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "es",
+   "units": {
+    "p07.title": {
+     "text": "UFC 50"
+    },
+    "p07.0": {
+     "text": "UFC 50: La Guerra de '04 fue un evento de artes marciales mixtas realizado por el Ultimate Fighting Championship el 22 de octubre de 2004, en Trump Plaza en Atlantic City, Nueva Jersey."
+    },
+    "p07.1": {
+     "text": "El evento fue transmitido en vivo por pay-per-view en los Estados Unidos y posteriormente lanzado en DVD."
+    }
+   }
+  }
+ },
+ "5ae7ea695542994a481bbe17": {
+  "en": {
+   "pid": "p01",
+   "target": "en",
+   "units": {
+    "p01.title": {
+     "text": "Apsley Cherry-Garrard"
+    },
+    "p01.0": {
+     "text": "Apsley George Bennett Cherry-Garrard (2 January 1886 - 18 May 1959) was an English Antarctic explorer."
+    },
+    "p01.1": {
+     "text": "He was a member of the Terra Nova Expedition and received praise for his historical account of the expedition titled \"The Worst Journey in the World\"."
+    }
+   }
+  },
+  "q": {
+   "pid": "p01",
+   "target": "es",
+   "units": {
+    "p01.title": {
+     "text": "Apsley Cherry-Garrard"
+    },
+    "p01.0": {
+     "text": "Apsley George Bennett Cherry-Garrard (2 de enero de 1886 - 18 de mayo de 1959) fue un explorador antártico inglés."
+    },
+    "p01.1": {
+     "text": "Era miembro del Expediente Terra Nova y ganó elogios por su histórico relato del viaje \"The Worst Journey in the World\"."
+    }
+   }
+  }
+ },
+ "5a87b2fc5542996e4f3088d0": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "The King Returns"
+    },
+    "p04.0": {
+     "text": "The King Returns is the third and final part of J.R.R. Tolkien's The Lord of the Rings, following The Fellowship of the Ring and The Two Towers."
+    },
+    "p04.1": {
+     "text": "The story begins in the Kingdom of Gondor, where the Dark Lord Sauron is about to launch an attack against it."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "es",
+   "units": {
+    "p04.title": {
+     "text": "El Rey Regresa"
+    },
+    "p04.0": {
+     "text": "\"El Rey Regresa\" es el tercer y último libro de La Comunidad del Anillo de J.R.R. Tolkien, que sigue a \"El Mensajero del Anillo\" y \"Las Torres Duodas\"."
+    },
+    "p04.1": {
+     "text": "La historia comienza en el Reino de Gondor, donde el Señor Oscuro Sauron está a punto de atacar."
+    }
+   }
+  }
+ },
+ "5abeb3525542993fe9a41d03": {
+  "en": {
+   "pid": "p03",
+   "target": "en",
+   "units": {
+    "p03.title": {
+     "text": "Otto Gross"
+    },
+    "p03.0": {
+     "text": "Otto Hans Adolf Gross (17 March 1877 – 13 February 1920) was an Austrian psychoanalyst."
+    },
+    "p03.1": {
+     "text": "As an independent early student of Sigmund Freud, he later became an anarchist and joined the utopian community of Ascona."
+    }
+   }
+  },
+  "q": {
+   "pid": "p03",
+   "target": "fa",
+   "units": {
+    "p03.title": {
+     "text": "Otto Gross"
+    },
+    "p03.0": {
+     "text": "Otto Hans Adolf Gross (17 مارچ 1877 – 13 فوریه 1920) یک پزشک روان‌شناس اتریشی بود."
+    },
+    "p03.1": {
+     "text": "به عنوان یک دانش‌آموز مستقل زمانی سigmund freud، بعداً به انارکیست و به جامعه‌ای اسکوینی ادغام شد."
+    }
+   }
+  }
+ },
+ "5ae61e7555429929b0807adf": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Karlsson Nyton"
+    },
+    "p05.0": {
+     "text": "Karlsson Nyton (born August 17, 1976) is a Canadian former mixed martial artist who was born in Anguilla and one of the early pioneers of MMA."
+    },
+    "p05.1": {
+     "text": "He was a former Welterweight Champion of the UFC and a legend of the MMA Pride FC in Japan."
+    },
+    "p05.2": {
+     "text": "Known as \"The Ronin,\" he has competed globally in the largest MMA organizations, including UFC, Pride FC, IFL, K-1, Shooto, and more recently W-1."
+    },
+    "p05.3": {
+     "text": "He is a black belt 3rd degree in Brazilian Jiu-Jitsu along with his coach Terry Riggs at Warrior MMA in Niumark, Ontario."
+    },
+    "p05.4": {
+     "text": "Nyton has always been considered a fan favorite and \"Master of Submission\" and has named his fighting style—Brazilian Jiu-Jitsu, wrestling, grappling, and boxing as \"Dragon Ball Jiu-Jitsu\" in honor of \"Dragon Ball,\" a Japanese manga series."
+    },
+    "p05.5": {
+     "text": "As an example of his global prominence, Nyton is one of the few MMA athletes who have ever been allowed to compete simultaneously in the UFC and Pride FC."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "fa",
+   "units": {
+    "p05.title": {
+     "text": "Κάρλος Νιούτον"
+    },
+    "p05.0": {
+     "text": "کارلس نيوتن (زاده ۱۷ اوت ۱۹۷۶) یک رزمایش‌آموز سابق کانادایی است که در انگولیا زاده شده و یکی از پionرها در میان رزم‌آموزان MMA است."
+    },
+    "p05.1": {
+     "text": "او پیروزی‌آموز وزنه‌ای ورزشی Welterweight UFC و یکی از مشهورترین رزم‌آموزان MMA پرنسیپلیتیک فایت‌رینج (Pride FC) ژاپن است."
+    },
+    "p05.2": {
+     "text": "به عنوان \"رئین\"، او در سراسر جهان در مسابقات بزرگ رزم‌آموزان MMA، شامل UFC، Pride FC، IFL، K-1، Shooto و اخیراً W-1، رقابت کرده است."
+    },
+    "p05.3": {
+     "text": "او در رزم‌آموزی برزیلی تیچو-تیچو سیاه رنگ سوم با پیوندگر تری رینگز در مراکز واریورر MMA در نیومارکت، انتاریو قرار دارد."
+    },
+    "p05.4": {
+     "text": "نيوتون همیشه محبوب بین دانشمندان رزم‌آموزان بوده و \"استاد تلاش\" نامیده شده و فریمان شخصی خود را به \"بردالی برزیلی تیچو-تیچو\" نامگذاری کرده است که به عنوان \"درباله بلو تیچو-تیچو\" شناخته می‌شود، به افتخار داستان درباله بلو، یک سریال مانگا ژاپنی."
+    },
+    "p05.5": {
+     "text": "به عنوان نشانی از جهانی بودن او، نيوتون یکی از کمترین رزم‌آموزان MMA است که همزمان در UFC و Pride FC مسابقه کرده است."
+    }
+   }
+  }
+ },
+ "5a85fb085542994775f606de": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Creator"
+    },
+    "p06.0": {
+     "text": "Creator is a science fiction horror film produced in 1979 and directed by Ridley Scott, starring Sigourney Weaver, Tom Skerritt, Veronica Cartwright, Harry Dean Stanton, John Hurt, Ian Holm, and Yaphet Kotto."
+    },
+    "p06.1": {
+     "text": "The film's title refers to an extremely aggressive alien creature that boards and attacks the crew of a spacecraft."
+    },
+    "p06.2": {
+     "text": "Dan O'Bannon wrote the screenplay based on a story he co-wrote with Ronald Shusett, drawing inspiration from previous science fiction and horror works."
+    },
+    "p06.3": {
+     "text": "The film was produced by Gordon Carroll, David Giler, and Walter Hill through their company, Brandywine Productions, and distributed by 20th Century Fox."
+    },
+    "p06.4": {
+     "text": "Giler and Hill made additions and revisions to the screenplay."
+    },
+    "p06.5": {
+     "text": "Shusett was the executive producer."
+    },
+    "p06.6": {
+     "text": "The named creature and its accompanying elements were designed by Swiss artist H. R. Giger, while more humanistic aspects were conceptualized by concept artists Ron Cobb and Chris Foss."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "fa",
+   "units": {
+    "p06.title": {
+     "text": "ایجادکننده"
+    },
+    "p06.0": {
+     "text": "ایجادکننده، توسط ریدلی سکوت کارگردانی شده و توسط سیگورنی ویفر، توم سکریت، فرانسونا کارتراکت، هاری دین استانتون، جان هرт، ان آن هولم و یافټ کوتو بازی شده‌است و یک فیلم علمی-هیجان‌انگیز از سال 1979 است."
+    },
+    "p06.1": {
+     "text": "عنوان فیلم به مرتباً مجموعه‌ای از افرادی که در یک کشتی فضایی حضور دارند و به یکی از بسیار علیه‌خواهترین و اGRESیف‌ترین ایجادکنندگان فضایی که بر آنها سرنخ می‌زند اشاره دارد."
+    },
+    "p06.2": {
+     "text": "دان او بونان، با استفاده از نوشته‌های قبلی علمی-هیجان‌انگیز، با رون شوساتت همکاری کرد و سیناریو را نوشت."
+    },
+    "p06.3": {
+     "text": "فیلم توسط شرکت‌هایی مانند براندوانی واندیشن، که توسط گیلر و هیل تولید شده و توسط فیلم‌برداری 20ام قرن منتشر شد."
+    },
+    "p06.4": {
+     "text": "گیلر و هیل سیناریو را با اضافه‌کردن اجزایی به آن بررسی کردند."
+    },
+    "p06.5": {
+     "text": "شوساتت نقش اجرایی محصول را داشت."
+    },
+    "p06.6": {
+     "text": "ایجادکننده نامیده شده و عناصری که با آن همراه هستند، توسط ه. ر. ژیجر، هنرمند اسپانیایی، طراحی شده و جنبه‌های بشری‌تر آن، توسط هنرمندان کنsepتی کونوب و کیس فوس طراحی شده‌اند."
+    }
+   }
+  }
+ },
+ "5ab488bc5542990594ba9c55": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Sam Nazarian"
+    },
+    "p09.0": {
+     "text": "Sam Nazarian (born in 1975) is an Iranian-American entrepreneur, investor, and philanthropist."
+    },
+    "p09.1": {
+     "text": "He is the founder, president, and chief executive officer of SBE Entertainment Group."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "fa",
+   "units": {
+    "p09.title": {
+     "text": "سام نازاریان"
+    },
+    "p09.0": {
+     "text": "سام نازاریان (در سال ۱۹۷۵ زاده شده است) یک صنعتی، سرمایه‌گذار و فیلانتروپ ایرانی-آمریکایی است."
+    },
+    "p09.1": {
+     "text": "او بنیان‌گذار، رئیس و مدیر اجرایی 그룹 SBE Entretenimento است."
+    }
+   }
+  }
+ },
+ "5ab55455554299488d4d993b": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "National Park of Los Glaciares (US)"
+    },
+    "p06.0": {
+     "text": "The Glacier National Park is a national park located in the state of Montana, on the border between Canada and the United States with the Canadian provinces of Alberta and British Columbia."
+    },
+    "p06.1": {
+     "text": "The park covers more than one million acres and includes parts of two mountain ranges (sub-ranges of the Rocky Mountains), over 130 named lakes, over 1,000 different species of plants, and hundreds of animal species."
+    },
+    "p06.2": {
+     "text": "This vast pristine ecosystem is the center of what has been called the \"Crown of the Continent Ecosystem,\" a protected land region that spans 16,000 square miles."
+    },
+    "p06.3": {
+     "text": "The current Superintendent is Jeff Mow."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "fa",
+   "units": {
+    "p06.title": {
+     "text": "پارک ملی گلسری (آمریکا)"
+    },
+    "p06.0": {
+     "text": "پارک ملی گلسری یک پارک ملی در ایالت مونتانا و در مرز آمریکا و کانادا قرار دارد که در مرز بین ایالات متحده و کانادا با استان‌های کانادا آلباما و بریتانیا کولومبیا قرار دارد."
+    },
+    "p06.1": {
+     "text": "پارک حدود 1 میلیون اکر پوشش داده و شامل بخش‌های دو رشته‌های کوهستانی (جزئیات رشته کوهستان‌های ریز) است، بیش از 130 دریاچه نامیده شده، بیش از 1000 جنس گیاهی مختلف و صدها جنس حیوانی."
+    },
+    "p06.2": {
+     "text": "این اکوسیستم وحشی و ناگهانی مرکزی از چهارچوبی که به عنوان \"کورونا اکوسیستم\" مشخص شده است، یک منطقه محافظت شده از زمین که 16,000 مربع مایل پوشش دارد."
+    },
+    "p06.3": {
+     "text": "اسپریانتد حاضر آن جف مو است."
+    }
+   }
+  }
+ },
+ "5ae2075f5542994d89d5b315": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Harvei Bernard"
+    },
+    "p09.0": {
+     "text": "Harvei Bernard is a fantastic character based on the superhero Bernard from the Han-Vara broadcast \"Bernard and the Galactic Trio.\""
+    },
+    "p09.1": {
+     "text": "He is portrayed as a lawyer in the broadcast \"Harvei Bernard, Lawyer of the Law.\""
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "fr",
+   "units": {
+    "p09.title": {
+     "text": "Harvei Brendan"
+    },
+    "p09.0": {
+     "text": "Harvei Brendan est un personnage fantastique basé sur l'hyperhéros Brendan de la série Hanazaka-bara \"Brendan et le Troisième Galaxique.\""
+    },
+    "p09.1": {
+     "text": "Il est représenté comme avocat dans la série \"Harvei Brendan, Avocat du Peuple.\""
+    }
+   }
+  }
+ },
+ "5ac2c338554299657fa29039": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "United States Navy"
+    },
+    "p07.0": {
+     "text": "The United States Navy (USN) is the naval warfare service branch of the United States Armed Forces and one of the seven uniformed services of the United States."
+    },
+    "p07.1": {
+     "text": "The United States Navy is the largest and most capable navy in the world, with the greatest combined combat fleet tonnage."
+    },
+    "p07.2": {
+     "text": "The United States Navy has the largest fleet of aircraft carriers in the world, with eleven in service, one in the reserve fleet, and two new aircraft carriers under construction."
+    },
+    "p07.3": {
+     "text": "The service has 322,421 personnel on active duty and 107,577 in the Naval Reserve."
+    },
+    "p07.4": {
+     "text": "It has 276 deployable combatant ships and over 3,700 operational aircraft as of 2017."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "fr",
+   "units": {
+    "p07.title": {
+     "text": "Marine des États-Unis"
+    },
+    "p07.0": {
+     "text": "La Marine des États-Unis (USN) est la branche du service de guerre navale des Forces armées des États-Unis et l'une des sept branches uniformées des États-Unis."
+    },
+    "p07.1": {
+     "text": "La Marine des États-Unis est la marine la plus grande et la plus capable du monde, avec le plus grand tonnage combiné de flotte de combat."
+    },
+    "p07.2": {
+     "text": "La Marine des États-Unis possède la plus grande flotte de porte-avions du monde, avec onze en service, un dans les réserves et deux nouveaux porte-avions en construction."
+    },
+    "p07.3": {
+     "text": "Le service compte 322 421 personnes en service actif et 107 577 dans la marine réserviste."
+    },
+    "p07.4": {
+     "text": "Elle dispose de 276 navires de combat déployés et plus de 3 700 avions opérationnels en 2017."
+    }
+   }
+  }
+ },
+ "5adf74075542992d7e9f937c": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Bazuca"
+    },
+    "p06.0": {
+     "text": "Bazooka is the common name for a portable anti-tank rocket launcher with no recoil, widely used by the United States Army."
+    },
+    "p06.1": {
+     "text": "Also referred to as \"Stovepipe,\" the innovative bazooka was among the first generation of infantry anti-tank rocket-propelled weapons used in combat."
+    },
+    "p06.2": {
+     "text": "With a solid-fuel rocket for propulsion, it allowed high-explosive anti-tank (HEAT) projectiles to be launched against armored vehicles, machine gun nests, and fortified bunkers at distances beyond those achievable with a grenade or manually thrown mine."
+    },
+    "p06.3": {
+     "text": "The universally applied nickname arose from the vague resemblance of the M1 variant to the musical instrument called \"bazooka,\" invented and popularized by American comedian Bob Burns in the 1930s."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "fr",
+   "units": {
+    "p06.title": {
+     "text": "Bazuca"
+    },
+    "p06.0": {
+     "text": "Bazuca est le nom commun pour une arme lance-roquettes antichar sans recul, portable, largement utilisée par l'Armée des États-Unis."
+    },
+    "p06.1": {
+     "text": "Appelée également \"Stovepipe\", la novatrice bazooka faisait partie de la première génération d'armes antichar propulsées par roquette utilisées en combat d'infanterie."
+    },
+    "p06.2": {
+     "text": "Avec un propulseur à poudre solide, elle permettait de lancer des ogives d'explosif antichar (HEAT) contre des véhicules blindés, des postes de mitrailleuse et des bunkers fortifiés à des distances au-delà de celles d'une grenade ou d'une mine lancée manuellement."
+    },
+    "p06.3": {
+     "text": "Le surnom universellement appliqué est apparu de la ressemblance vague de la variante M1 avec un instrument de musique appelé \"bazooka\", inventé et popularisé par l'humoriste américain Bob Burns dans les années 1930."
+    }
+   }
+  }
+ },
+ "5abd8ac25542993062266cc2": {
+  "en": {
+   "pid": "p02",
+   "target": "en",
+   "units": {
+    "p02.title": {
+     "text": "Silverbird (album)"
+    },
+    "p02.0": {
+     "text": "Silverbird is the first studio solo album of the British singer-songwriter Leo Sayer."
+    },
+    "p02.1": {
+     "text": "It was initially released in January 1974 by Chrysalis (UK) and Warner Bros. (USA)."
+    },
+    "p02.2": {
+     "text": "It was co-produced by former pop idol Adam Faith and David Courtney."
+    }
+   }
+  },
+  "q": {
+   "pid": "p02",
+   "target": "fr",
+   "units": {
+    "p02.title": {
+     "text": "Silverbird (album)"
+    },
+    "p02.0": {
+     "text": "Silverbird est le premier album studio solo du chanteur-compositeur anglais Leo Sayer.  "
+    },
+    "p02.1": {
+     "text": "Il a été initialement publié en janvier 1974 par Chrysalis (Royaume-Uni) et Warner Bros. (États-Unis).  "
+    },
+    "p02.2": {
+     "text": "Il a été coproduit par l'ancien idole pop britannique Adam Faith et David Courtney.  "
+    }
+   }
+  }
+ },
+ "5a7787b655429949eeb29ed3": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Vision of the Future"
+    },
+    "p04.0": {
+     "text": "Vision of the Future is the second of the two novels \"The Hand of Thrawn\" by Timothy Zahn, which follow his Thrawn trilogy."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "fr",
+   "units": {
+    "p04.title": {
+     "text": "Vision du Futur"
+    },
+    "p04.0": {
+     "text": "Vision du Futur est le second des deux romans \"La Main de Thrawn\" de Timothy Zahn, qui suivent sa triologie \"Thrawn\"."
+    }
+   }
+  }
+ },
+ "5a8545ba5542997b5ce3ffdd": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Taylor Series"
+    },
+    "p06.0": {
+     "text": "In mathematics, a Taylor series is a representation of a function as an infinite sum of terms that are calculated from the values of the function's derivatives at a single point."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "hi",
+   "units": {
+    "p06.title": {
+     "text": "टेयर की श्रृंखला"
+    },
+    "p06.0": {
+     "text": "गणित में, टेयर की श्रृंखला एक फलन को एक समानता अपरिमित श्रृंखला के रूप में दर्शाने का एक तरीका है, जिसमें श्रृंखला के पद एक बिंदु पर फलन की अवकलजों के मान से निर्धारित किए जाते हैं।"
+    }
+   }
+  }
+ },
+ "5a8b6f9a5542995d1e6f138f": {
+  "en": {
+   "pid": "p08",
+   "target": "en",
+   "units": {
+    "p08.title": {
+     "text": "Tom Daley"
+    },
+    "p08.0": {
+     "text": "Thomas Robert Daley (born on May 21, 1994) is a British diver."
+    },
+    "p08.1": {
+     "text": "Tom Daley specializes in the 10-meter platform event and is a two-time world champion in the event; he won the FINA World Championships in the individual event at the age of 15 in 2009, before reclaiming it in 2017."
+    },
+    "p08.2": {
+     "text": "He was the bronze medalist at the 2012 Olympic Games in the event."
+    }
+   }
+  },
+  "q": {
+   "pid": "p08",
+   "target": "hi",
+   "units": {
+    "p08.title": {
+     "text": "टॉम डेली"
+    },
+    "p08.0": {
+     "text": "थोमास रोबर्ट डेली (21 मई 1994 को जन्मे हुए) एक ब्रिटिश नींवकर्ता है।"
+    },
+    "p08.1": {
+     "text": "टॉम डेली 10 मीटर प्लेटफॉर्म दुसरे घटना में सпециализित है और इस दुसरे घटना में दो बार विश्व चampion है; उन्होंने 2009 में आईएनएआर विश्व चampionशिप में इस दुसरे घटना के इंडिविड्यूल एवेंट में 15 वर्षीय उम्र में जीत जीती, और उसके बाद 2017 में इसे फिर से जीता।"
+    },
+    "p08.2": {
+     "text": "Hij was de bronzen medaillewinnaar op de Olympische Spelen van 2012 in het evenement."
+    }
+   }
+  }
+ },
+ "5ae663b05542992ae0d16316": {
+  "en": {
+   "pid": "p08",
+   "target": "en",
+   "units": {
+    "p08.title": {
+     "text": "Frankston Railway Line"
+    },
+    "p08.0": {
+     "text": "The Frankston railway line is an electrified suburban rail line along the seaside at Melbourne, Australia."
+    },
+    "p08.1": {
+     "text": "The line runs from the City Loop to Frankston and continues to Stony Point as the Stony Point line."
+    },
+    "p08.2": {
+     "text": "In addition to suburban electric trains, the tracks are also used for rail freight transport to and from the steelworks near Hastings."
+    },
+    "p08.3": {
+     "text": "The Frankston line is part of Melbourne's integrated PTV ticketing system in Zones 1 and 2."
+    }
+   }
+  },
+  "q": {
+   "pid": "p08",
+   "target": "hi",
+   "units": {
+    "p08.title": {
+     "text": "फ्रांकस्टोन रेल्वे लाइना"
+    },
+    "p08.0": {
+     "text": "फ्रांकस्टोन रेल्वे लाइना मेलबर्न, ऑस्ट्रेलिया में समुद्र तटीय उपनगरीय विद्युत रेल्वे है।"
+    },
+    "p08.1": {
+     "text": "यह लाइना सिटी लूप से फ्रांकस्टोन तक जाती है और स्टोनी पॉइंट तक जाने वाली स्टोनी पॉइंट लाइना के रूप में जारी रहती है।"
+    },
+    "p08.2": {
+     "text": "अलावा समुद्र तटीय उपनगरीय ट्रेनों के अलावा, बिनारियाँ हेस्टिंग्स के पड़ोसी धातु उत्पादन संयंत्रों स"
+    },
+    "p08.3": {
+     "text": "La linea di Frankston fa parte del sistema di bigliettazione integrato PTV di Melbourne nelle Zone 1 e 2.  "
+    }
+   }
+  }
+ },
+ "5a729cc25542991f9a20c532": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Bridge Builder"
+    },
+    "p05.0": {
+     "text": "Bridge Builder (2 April 1934 - 10 December 2000) was an American journalist who was more widely known for his reports on the famous serial killer known as Zodiac and later for his work regarding the kidnapping of Patricia Hearst."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "hi",
+   "units": {
+    "p05.title": {
+     "text": "प्ल आवरी"
+    },
+    "p05.0": {
+     "text": "प्ल आवरी (2 अप्रैल 1934 - 10 दिसम्बर 2000) एक अमेरिकी खबरेंगार था जो अधिकांशतः उसके जोधपुर-कथनों के लिए जाना जाता था, जो चाट-चाट की जानकारी देने वाले जोधपुर के नाम से जाने वाले जोधपुरिया शहीदियों के बारे में, और फिर उसके जोधपुरिया पाटरिशिया हिर्स्ट के घटनाओं के लिए जाना जाता था।"
+    }
+   }
+  }
+ },
+ "5a78e86f55429974737f78fb": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "The Japanese Imperial Calendar"
+    },
+    "p09.0": {
+     "text": "The Japanese Imperial Calendar (kōki) or the \"National Calendar Year\" is a unique calendar system in Japan."
+    },
+    "p09.1": {
+     "text": "It is based on the legendary founding of Japan by Emperor Jimmu in the year -660."
+    },
+    "p09.2": {
+     "text": "'Kōki' emphasizes Japan's and the imperial family's long history."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "hi",
+   "units": {
+    "p09.title": {
+     "text": "जापान की राजकुमारी वंशवंदन की इतिहास"
+    },
+    "p09.0": {
+     "text": "जापान की राजकुमारी वंशवंदन की इतिहास (कोकि) या 'सामान्य गणतंत्र कैलेंडर वर्ष' एक जापानी अनौपचारिक कैलेंडर प्रणाली है।"
+    },
+    "p09.1": {
+     "text": "यह, जिन्ना पूर्व 660 में जम्मू टाइम्स के द्वारा जापान की धार्मिक धारणाओं के गणनात्मक स्था�"
+    },
+    "p09.2": {
+     "text": "「皇紀」は、日本と皇室の長い歴史を強調しています。  "
+    }
+   }
+  }
+ },
+ "5a8aeadc55429950cd6afbe0": {
+  "en": {
+   "pid": "p00",
+   "target": "en",
+   "units": {
+    "p00.title": {
+     "text": "Wedding Dress (TV series)"
+    },
+    "p00.0": {
+     "text": "The Wedding Dress is a Korean television series released on January 14, 2010."
+    }
+   }
+  },
+  "q": {
+   "pid": "p00",
+   "target": "id",
+   "units": {
+    "p00.title": {
+     "text": "Váy Cưới (phim)"
+    },
+    "p00.0": {
+     "text": "Váy cerai adalah sebuah sinetron Korea, dirilis pada tanggal 14 Januari 2010."
+    }
+   }
+  }
+ },
+ "5ac4f2235542996feb3fe995": {
+  "en": {
+   "pid": "p02",
+   "target": "en",
+   "units": {
+    "p02.title": {
+     "text": "Charmian Carr"
+    },
+    "p02.0": {
+     "text": "Charmian Carr (born Charmian Ann Farndon; December 27, 1942 - September 17, 2016) was an American actress and singer known for her role as Clizel, the eldest daughter of the Von Trapp family in the 1965 film version of \"The Sound of Music\"."
+    }
+   }
+  },
+  "q": {
+   "pid": "p02",
+   "target": "id",
+   "units": {
+    "p02.title": {
+     "text": "Sharmin Kar"
+    },
+    "p02.0": {
+     "text": "Sharmin Kar (lahir Sharmin Ann Farndon; 27 Desember 1942 - 17 September 2016) adalah seorang aktris dan penyanyi Amerika yang terkenal karena perannya sebagai Klizel, anak tertua keluarga Von Trapp dalam versi sinematografi tahun 1965 dari Sound of Music."
+    }
+   }
+  }
+ },
+ "5a860d09554299211dda2a53": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "Broadway Station Plaza"
+    },
+    "p07.0": {
+     "text": "The Broadway Station Plaza, formerly known as Hamasair Plaza, is a 259-foot tall, 20-story building located at 1000 Elm Street, Manchester, New Hampshire."
+    },
+    "p07.1": {
+     "text": "For 20 years, from its completion in 1972 until the completion of the 275-foot tall One City Hall at 900 Elm Street in 1992, it was the tallest building in the city of Manchester and northern New England."
+    },
+    "p07.2": {
+     "text": "The building is recognized for its box-like structure, with black blinds and black architectural features."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "id",
+   "units": {
+    "p07.title": {
+     "text": "Persimpangan Broadway Sullivan"
+    },
+    "p07.0": {
+     "text": "Persimpangan Broadway Sullivan, yang dulu dikenal sebagai Persimpangan Hamasair, adalah bangunan tinggi 259 kaki, 20 lantai, yang berada di alamat 1000 Elm Street, Manchester, New Hampshire."
+    },
+    "p07.1": {
+     "text": "Selama 20 tahun, dari penyelesaian pada tahun 1972 hingga penyelesaian gedung One City Hall tinggi 275 kaki di alamat 900 Elm Street pada tahun 1992, ini adalah gedung tertinggi di negara bagian New Hampshire dan di wilayah utara New England."
+    },
+    "p07.2": {
+     "text": "Bangunan ini diakui sebagai bangunan bentuk kotak dengan jendela hitam dan gaya arsitektural yang berwarna hitam."
+    }
+   }
+  }
+ },
+ "5a80aeff5542996402f6a5eb": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Adrian Peterson"
+    },
+    "p09.0": {
+     "text": "Adrian Lewis Peterson (born on March 21, 1985) is a running back of American football for the New Orleans Saints of the National Football League (NFL)."
+    },
+    "p09.1": {
+     "text": "He played college football at Oklahoma and was selected by the Minnesota Vikings as the seventh overall pick in the 2007 NFL Draft."
+    },
+    "p09.2": {
+     "text": "Peterson set the NCAA freshman rushing record with 1,925 yards as a true freshman during the 2004 season."
+    },
+    "p09.3": {
+     "text": "As an All-American first-teamer, he became the first freshman to finish second in the Heisman Trophy voting."
+    },
+    "p09.4": {
+     "text": "Peterson concluded his college football career as the third-best rusher of all time for the Sooners."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "id",
+   "units": {
+    "p09.title": {
+     "text": "Adrian Peterson"
+    },
+    "p09.0": {
+     "text": "Adrian Lewis Peterson (lahir pada 21 Maret 1985) adalah seorang running back dalam sepak bola Amerika untuk New Orleans Saints di National Football League (NFL)."
+    },
+    "p09.1": {
+     "text": "Dia bermain sepak bola perguruan tinggi di Oklahoma dan dipilih oleh Minnesota Vikings pada posisi keenam dalam Draft NFL 2007."
+    },
+    "p09.2": {
+     "text": "Peterson menetapkan rekor lari untuk pemain pertama kali di NCAA dengan 1.925 yard sebagai pemain pertama kali sejati selama musim 2004."
+    },
+    "p09.3": {
+     "text": "Sebagai All-American pertama kali yang tidak dapat dibantah, dia menjadi pemain pertama kali yang berhasil masuk kedalam finalisasi Trofi Heisman."
+    },
+    "p09.4": {
+     "text": "Peterson menyelesaikan karir sepak bola perguruan tingginya sebagai salah satu tiga penyerang terbaik sepanjang masa bagi Sooners."
+    }
+   }
+  }
+ },
+ "5a7cad635542996dd594b97f": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Michele Bachmann"
+    },
+    "p05.0": {
+     "text": "Michele Marie Bachmann ( ; born Amble; born April 6, 1956) is an American politician."
+    },
+    "p05.1": {
+     "text": "A Republican, she was an ex-member of the United States House of Representatives, representing the sixth congressional district of Minnesota, a position she held from 2007 to 2015."
+    },
+    "p05.2": {
+     "text": "The district includes several northern suburbs of the Twin Cities, as well as St. Cloud."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "id",
+   "units": {
+    "p05.title": {
+     "text": "Michele Bachmann"
+    },
+    "p05.0": {
+     "text": "Michele Marie Bachmann ( ; \"lahir\" Amble; lahir pada 6 April 1956) adalah seorang politisi Amerika."
+    },
+    "p05.1": {
+     "text": "Republikan, dia adalah mantan anggota Parlemen Amerika Serikat, yang telah mewakili distrik kecongresional keenam Minnesota, jabatan yang ditempati olehnya dari tahun 2007 hingga 2015."
+    },
+    "p05.2": {
+     "text": "Distrik tersebut mencakup berbagai subkota utara Twin Cities, termasuk St. Cloud."
+    }
+   }
+  }
+ },
+ "5a907d1855429933b8a2052a": {
+  "en": {
+   "pid": "p03",
+   "target": "en",
+   "units": {
+    "p03.title": {
+     "text": "Notting Hill"
+    },
+    "p03.0": {
+     "text": "Notting Hill is a British romantic comedy film shot in Notting Hill, London, in 1999, and was released on May 21, 1999."
+    },
+    "p03.1": {
+     "text": "The screenplay was written by Richard Curtis, who had previously created Four Weddings and a Funeral (1994). The film was produced by Duncan Kenworthy and directed by Roger Michell."
+    },
+    "p03.2": {
+     "text": "The lead actors include Hugh Grant, Julia Roberts, Rhys Ifans, Emma Chambers, Tim McInnerny, Gina McKee, and Hugh Bonneville."
+    }
+   }
+  },
+  "q": {
+   "pid": "p03",
+   "target": "it",
+   "units": {
+    "p03.title": {
+     "text": "Notting Hill"
+    },
+    "p03.0": {
+     "text": "诺丁山是一部1999年在伦敦诺丁山拍摄的英国浪漫喜剧电影，于1999年5月21日上映。"
+    },
+    "p03.1": {
+     "text": "剧本由理查德·柯蒂斯撰写，他曾创作过《四个婚礼和一个葬礼》（1994），电影由邓肯·肯沃西制作，罗杰·米歇尔导演。"
+    },
+    "p03.2": {
+     "text": "该片主演包括休·格兰特、朱莉亚·罗伯茨、瑞斯·伊凡斯、艾玛·钱伯斯、蒂姆·麦克内尼、吉娜·麦基和休·博内维尔。"
+    }
+   }
+  }
+ },
+ "5a88f9555542995153361214": {
+  "en": {
+   "pid": "p01",
+   "target": "en",
+   "units": {
+    "p01.title": {
+     "text": "Jeep Wagoneer (SJ)"
+    },
+    "p01.0": {
+     "text": "The Jeep Wagoneer is the first luxury 4x4 sold and produced by Jeep through various models from 1963 to 1991."
+    },
+    "p01.1": {
+     "text": "A \"sport utility vehicle\" (SUV) for decades before the term was created, the Wagoneer 4WD saw only minor mechanical changes during its over 28 years of production, the third longest in U.S. automotive history."
+    }
+   }
+  },
+  "q": {
+   "pid": "p01",
+   "target": "it",
+   "units": {
+    "p01.title": {
+     "text": "Jeep Wagoneer (SJ)"
+    },
+    "p01.0": {
+     "text": "Il Jeep Wagoneer è stato il primo 4x4 di lusso, venduto e prodotto dalla Jeep attraverso diverse marche dal 1963 al 1991."
+    },
+    "p01.1": {
+     "text": "Un \"veicolo utilitario sportivo\" (SUV) per decenni prima che il termine venisse creato, il Wagoneer 4WD ha subito solo piccole modifiche meccaniche durante la sua produzione di oltre 28 anni, la terza più lunga nella storia dell'automobile statunitense."
+    }
+   }
+  }
+ },
+ "5a8bc29a5542995d1e6f1446": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Faith No More Daha Fazla"
+    },
+    "p05.0": {
+     "text": "Faith No More (sometimes abbreviated as FNM) is an American rock band based in San Francisco, California, founded in 1979."
+    },
+    "p05.1": {
+     "text": "Before deciding on their current name, the group performed under the names Sharp Young Men and later Faith No Man."
+    },
+    "p05.2": {
+     "text": "Bassist Billy Gould and drummer Mike Bordin are the longest-serving members of the band since its founding, alongside Faith No More."
+    },
+    "p05.3": {
+     "text": "The group experienced several lineup changes at the beginning of their career and later underwent some significant changes."
+    },
+    "p05.4": {
+     "text": "Faith No More's current lineup consists of Gould, Bordin, keyboardist Roddy Bottum, guitarist Jon Hudson, and vocalist Mike Patton."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "it",
+   "units": {
+    "p05.title": {
+     "text": "Senza Fede Più"
+    },
+    "p05.0": {
+     "text": "Faith No More (bazen FNM olarak kısaltılır) 1979'da kurulan San Francisco, Kaliforniya merkezli bir Amerikan rock grubudur."
+    },
+    "p05.1": {
+     "text": "1982'de mevcut isimlerine karar vermeden önce, grup Sharp Young Men ve daha sonra Faith No Man isimleri altında performans sergiledi."
+    },
+    "p05.2": {
+     "text": "Bas gitarist Billy Gould ve davulcu Mike Bordin, grubun kuruluşundan beri Faith No More ile birlikte olan en uzun süre kalan üyeleridir."
+    },
+    "p05.3": {
+     "text": "Grup, kariyerlerinin başlarında birkaç kadro değişikliği yaşadı ve daha sonra bazı büyük değişiklikler oldu."
+    },
+    "p05.4": {
+     "text": "Faith No More'un mevcut kadrosu Gould, Bordin, klavyeci Roddy Bottum, gitarist Jon Hudson ve vokalist Mike Patton'dan oluşmaktadır."
+    }
+   }
+  }
+ },
+ "5a7fa97d5542994857a767a9": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Here I Am"
+    },
+    "p06.0": {
+     "text": "\"Here I Am\" is the third single from Rick Ross's second album \"Trilla\"."
+    },
+    "p06.1": {
+     "text": "It features Nelly and Avery Storm."
+    },
+    "p06.2": {
+     "text": "The song was produced by Drumma Boy and has a sample from \"Lately\" by Stevie Wonder."
+    },
+    "p06.3": {
+     "text": "In the video, there appear DJ Khaled, Birdman, Pitbull, Dre, Felicia Pearson, Ace Hood, and others."
+    },
+    "p06.4": {
+     "text": "After the song ends, the video cuts to another song by Ross called \"Maybach Music\"."
+    },
+    "p06.5": {
+     "text": "This single debuted at number 99 on the Billboard Hot 100 and peaked at number 41."
+    },
+    "p06.6": {
+     "text": "The original third single was supposed to be \"Luxury Tax\", but it was changed to \"Here I Am\"."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "it",
+   "units": {
+    "p06.title": {
+     "text": "Qui Sono Io"
+    },
+    "p06.0": {
+     "text": "\"Here I Am\" è il terzo singolo dall'album II di Rick Ross \"Trilla\""
+    },
+    "p06.1": {
+     "text": "Contiene Nelly e Avery Storm"
+    },
+    "p06.2": {
+     "text": "La canzone è prodotta da Drumma Boy e include la melodia di \"Lately\" di Stevie Wonder"
+    },
+    "p06.3": {
+     "text": "Nel video compare DJ Khaled, Birdman, Pitbull, Dre, Felicia Pearson, Ace Hood e altri"
+    },
+    "p06.4": {
+     "text": "Dopo la fine della canzone, il video passa a un altro brano di Ross intitolato \"Maybach Music\""
+    },
+    "p06.5": {
+     "text": "Questo singolo ha avuto il numero 99 nella Billboard Hot 100 e ha raggiunto il numero 41"
+    },
+    "p06.6": {
+     "text": "Il terzo singolo originale sarebbe stato \"Luxury Tax\", ma è stato cambiato in \"Here I Am\""
+    }
+   }
+  }
+ },
+ "5a81937e5542995ce29dcc08": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Shia LaBeouf"
+    },
+    "p04.0": {
+     "text": "Shia LaBeouf (Shia Saide LaBeouf; born June 11, 1986) is an American actor, performance artist, and film producer."
+    },
+    "p04.1": {
+     "text": "He became widely known among young audiences for his role as Louis Stevens in the Disney Channel series \"Even Stevens,\" for which he received a Young Artist Award nomination in 2001 and won a Daytime Emmy Award in 2003."
+    },
+    "p04.2": {
+     "text": "He made his debut in the 1998 film \"Christmas in July.\""
+    },
+    "p04.3": {
+     "text": "In 2004, he directed his first short film, \"Let's Split,\" and later directed another short film called \"Insane\" (2011), starring American rappers Cage and Kid Cudi."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "it",
+   "units": {
+    "p04.title": {
+     "text": "Shia LaBeouf"
+    },
+    "p04.0": {
+     "text": "希亚·拉博夫（Shia Saide LaBeouf；1986年6月11日出生）是一位美国演员、表演艺术家和电影制作人。"
+    },
+    "p04.1": {
+     "text": "他因在迪士尼频道系列剧《艾文·史蒂文斯》中饰演路易斯·史蒂文斯而在年轻观众中广为人知，因这一角色，拉博夫在2001年获得了年轻艺术家奖提名，并在2003年赢得了白天艾美奖。"
+    },
+    "p04.2": {
+     "text": "他在1998年的《圣诞之路》中首次亮相。"
+    },
+    "p04.3": {
+     "text": "2004年，他以短片《让我们爱恨交织》首次执导，后来又执导了短片《疯狂》（2011），主演为美国说唱歌手凯奇和基德·库迪。"
+    }
+   }
+  }
+ },
+ "5ac2ae4155429921a00ab030": {
+  "en": {
+   "pid": "p02",
+   "target": "en",
+   "units": {
+    "p02.title": {
+     "text": "Pru Goward"
+    },
+    "p02.0": {
+     "text": "Prudence Jane Goward (was born on September 2, 1952, in Adelaide), is an Australian politician who has been serving as Minister for Family and Community Services and Minister for Social Housing in Berejiklian's government since January 2017, and has been the Minister for Family Violence and Sexual Assault Prevention since 2015."
+    },
+    "p02.1": {
+     "text": "Previously, she served as Minister for Mental Health from April 2015 to January 2017, Minister for Medical Research and Minister for Health from 2011 to January 2017, Minister for Women in the second Baird government, and Minister for Planning between 2014 and 2015."
+    },
+    "p02.2": {
+     "text": "She returned to her previous portfolio of Community Services when the first Berejiklian government took office in 2011, after serving in the O'Farrell and first Baird governments between 2011 and 2014."
+    },
+    "p02.3": {
+     "text": "Goward has been representing Goulburn in the South Australian Legislative Assembly since 2007 for the Australian Liberal Party."
+    }
+   }
+  },
+  "q": {
+   "pid": "p02",
+   "target": "ja",
+   "units": {
+    "p02.title": {
+     "text": "Pru Goward"
+    },
+    "p02.0": {
+     "text": "プルデス・ジェーン・グウォード（1952年9月2日アデレード生まれ）、オーストラリアの政治家で、2017年1月以来、ベレジキリアン政権のニュー・サウス・ウェールズ家族と社会サービス大臣および社会住宅大臣であり、2015年以来は家庭内暴力と性的攻撃予防大臣です。"
+    },
+    "p02.1": {
+     "text": "以前は2015年4月から2017年1月まで心の健康大臣、医療研究大臣、そして保健副大臣を務め、2011年から2017年1月までイーグル・バーディ政権の女性大臣、2014年から2015年まで計画大臣でした。"
+    },
+    "p02.2": {
+     "text": "ベレジキリアン政権の最初の任期では2011年から2014年まで、オ'ファレルと最初のバーディ政権の下で以前担当していた社会サービスポートフォリオに戻りました。"
+    },
+    "p02.3": {
+     "text": "グウォードは2007年以来、ニュー・サウス・ウェールズ議会のゴールデンバーン選挙区でオーストラリア自由党を代表して活動しています。"
+    }
+   }
+  }
+ },
+ "5a83c9e45542992ef85e2361": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Dr. Strangelove"
+    },
+    "p05.0": {
+     "text": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb, often known simply as Dr. Strangelove, is a 1964 black comedy political satire film that mocks the fear of the Cold War about a nuclear conflict between the Soviet Union and the United States."
+    },
+    "p05.1": {
+     "text": "The film was directed, produced, and co-written by Stanley Kubrick, starring Peter Sellers and George C. Scott, with appearances by Sterling Hayden, Keenan Wynn, and Slim Pickens."
+    },
+    "p05.2": {
+     "text": "Production took place in the United Kingdom."
+    },
+    "p05.3": {
+     "text": "The film is based on the thriller novel \"Red Alert\" (1958) by Peter George."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "ja",
+   "units": {
+    "p05.title": {
+     "text": "迷走博士"
+    },
+    "p05.0": {
+     "text": "ドクター・ストレンジローブ、または、私は核兵器を愛する方法で心配から学んだこと、通称ドクター・ストレンジローブは、1964年のブラックコメディ政治諷刺映画で、冷戦中のソビエト連邦とアメリカ間の核戦争衝突を嘲笑了っています。"
+    },
+    "p05.1": {
+     "text": "スタンレー・キュブリックが監督、製作および脚本を共に執筆し、ピーター・セラーズとジョージCスコットが出演し、スターリング・ヘイデン、ケネアン・ウィン、スリム・ピッケンズも出演しています。"
+    },
+    "p05.2": {
+     "text": "製作はイギリスで行われました。"
+    },
+    "p05.3": {
+     "text": "この映画は、ピーター・ジョージの1958年の小説「レッドアラート」に基づいています。"
+    }
+   }
+  }
+ },
+ "5a90991d5542990a9849366b": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Federal Correctional Institution, Terre Haute"
+    },
+    "p06.0": {
+     "text": "The Federal Correctional Institution Terre Haute (FCI Terre Haute) is a medium-security federal prison in Indiana for male inmates."
+    },
+    "p06.1": {
+     "text": "It is part of the Federal Correctional Complex Terre Haute (FCC Terre Haute) and is operated by the Bureau of Prisons, a division of the United States Department of Justice."
+    },
+    "p06.2": {
+     "text": "This facility also has an adjacent minimum-security satellite camp for male inmates."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "ja",
+   "units": {
+    "p06.title": {
+     "text": "統合矯正所テレ・ホート、連邦矯正施設"
+    },
+    "p06.0": {
+     "text": "統合矯正所テレ・ホート（FCIテレ・ホート）はイノンサ州の男性囚人向け中程度の安全性を持つアメリカ連邦刑務所です。"
+    },
+    "p06.1": {
+     "text": "これはテレ・ホート統合矯正所（FCCテレ・ホート）の一部であり、アメリカ連邦矯正局によって運営されています。連邦矯正局は米国司法省の一部です。"
+    },
+    "p06.2": {
+     "text": "この施設はまた、最低安全性の囚人向けに隣接する収容所も有しています。"
+    }
+   }
+  }
+ },
+ "5ae75a5a5542991bbc9761f3": {
+  "en": {
+   "pid": "p03",
+   "target": "en",
+   "units": {
+    "p03.title": {
+     "text": "Raabta (song)"
+    },
+    "p03.0": {
+     "text": "\"Raabta\" (Portuguese: Relation) is a romantic Hindi song from the 2012 Bollywood film \"Agent Vinod\"."
+    },
+    "p03.1": {
+     "text": "Composed by Pritam Chakraborty, the song is sung by Arijit Singh, with lyrics written by Amitabh Bhattacharya."
+    },
+    "p03.2": {
+     "text": "The music video of the track features actors Saif Ali Khan and Kareena Kapoor Khan, and the remix video of the song includes Deepika Padukone, Sushant Singh Rajput, Kriti Sanon, and Jim Sarbh from the film Raabta."
+    }
+   }
+  },
+  "q": {
+   "pid": "p03",
+   "target": "ja",
+   "units": {
+    "p03.title": {
+     "text": "Raabta (カントリー)"
+    },
+    "p03.0": {
+     "text": "\"Raabta\"（ポルトガル語：関係）は、2012年のボリwood映画「Agent Vinod」のヒンディー語のロマンティックな歌です。"
+    },
+    "p03.1": {
+     "text": "Pritam Chakrabortyによって作曲されたこの歌は、Arijit Singhが歌い、Amitabh Bhattacharyaが詞を書きました。"
+    },
+    "p03.2": {
+     "text": "この曲のミュージックビデオには、俳優のSaif Ali KhanとKareena Kapoor Khanが登場し、曲のリミックスビデオには映画「Raabta」のDeepika Padukone、Sushant Singh Rajput、Kriti Sanon、Jim Sarbhが登場します。"
+    }
+   }
+  }
+ },
+ "5a8b86645542997f31a41d62": {
+  "en": {
+   "pid": "p02",
+   "target": "en",
+   "units": {
+    "p02.title": {
+     "text": "Matt Letscher"
+    },
+    "p02.0": {
+     "text": "Matthew \"Matt\" Letscher (born on June 26, 1970) is an American actor and dramatist, known for his roles as Captain Harrison Love in the American adventure film \"The Mask of Zorro\" from 1998 and as Colonel Adelbert Ames in the American film \"Gods and Generals\" from 2003."
+    },
+    "p02.1": {
+     "text": "He played the role of Ambassador J. Christopher Stevens in the Michael Bay film in 2016."
+    },
+    "p02.2": {
+     "text": "He has also portrayed Eobard Thawne/Reverse-Flash in \"The Flash\" and \"Legends of Tomorrow.\""
+    }
+   }
+  },
+  "q": {
+   "pid": "p02",
+   "target": "ja",
+   "units": {
+    "p02.title": {
+     "text": "Matt Letscher"
+    },
+    "p02.0": {
+     "text": "マシュー・マット・レッツチャー（1970年6月26日生まれ）は、アメリカの俳優および劇作家で、1998年のアメリカの冒険映画「ザ・マスク・オブ・ズンロ」でキャプテン・ハーラン・ラブという役を演じたことで知られています。また、2003年のアメリカ映画「神々と将軍たち」ではアデルバート・エムズ少将の役を演じました。"
+    },
+    "p02.1": {
+     "text": "彼は2016年のマイケル・ベイ監督の映画で大使ジェームズ・クリスチャンファー・スティーブンスの役を演じました。"
+    },
+    "p02.2": {
+     "text": "彼は「フラッシュ」と「レジェンドズ・オブ・トゥモorrow」でEobard・スロッスン/リバース・フラッシュを演じています。"
+    }
+   }
+  }
+ },
+ "5ae238375542994d89d5b39a": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Gamers"
+    },
+    "p04.0": {
+     "text": "Gamers is a science fiction action American film released in 2009, written and directed by Mark Neveldin and Bryan Taylor."
+    },
+    "p04.1": {
+     "text": "The film stars Gerard Butler as a participant in an online game where participants can control humans as players, and Logan Leaveman as the player who controls him."
+    },
+    "p04.2": {
+     "text": "Besides Butler and Leaveman, Michael C. Hall, Ludacris, Amber Valletta, Terry Crews, Allison Lohman, John Leguizamo, and Soie Bell also appear in the film."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "ko",
+   "units": {
+    "p04.title": {
+     "text": "게이머"
+    },
+    "p04.0": {
+     "text": "게이머는 2009년 미국의 과학sf 액션 영화로 마크 네빌린과 브라이언 테일러가 각본과 감독을 맡았습니다."
+    },
+    "p04.1": {
+     "text": "이 영화는 조르디 배터럴이 온라인 게임에 참여하는 인물 역과 로건 레먼이 그를 제어하는 플레이어 역을 연기했습니다."
+    },
+    "p04.2": {
+     "text": "배터럴과 레먼 외에도 마이클 시 호일, 루다 크리스, 아메버 발타야, 토리 크루즈, 알리슨 로만, 존 레규사모, 소아 비엘 등이 출연했습니다."
+    }
+   }
+  }
+ },
+ "5ae12f16554299422ee9961f": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "Pusher II"
+    },
+    "p07.0": {
+     "text": "Pusher II (also known as Pusher II: With Blood on My Hands) is a Danish crime film from 2004, written and directed by Nicolas Winding Refn."
+    },
+    "p07.1": {
+     "text": "The film is the second in the \"Pusher\" trilogy, depicting the lives of criminals in Copenhagen."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "ko",
+   "units": {
+    "p07.title": {
+     "text": "Pusher II"
+    },
+    "p07.0": {
+     "text": "Pusher II(이는 또한 Pusher II: 손에 피가 가득)은 2004년에 제작된 덴마크 범죄 영화로 니콜라스 워링 레프너가 작사 및 감독을 맡았습니다."
+    },
+    "p07.1": {
+     "text": "이 영화는 \"Pusher\" trilogy의 두 번째 작품으로, 코펜하겐에서 살인자들의 삶을 묘사하고 있습니다."
+    }
+   }
+  }
+ },
+ "5a84fd085542994c784ddaba": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "Supersuckers"
+    },
+    "p07.0": {
+     "text": "Supersuckers is an American rock band."
+    },
+    "p07.1": {
+     "text": "Following the relative success of their foray into country music in 1997 with the release of \"Must've Been High\", they were also known for performing country shows under various names, including, of course, Supersuckers."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "ko",
+   "units": {
+    "p07.title": {
+     "text": "슈퍼스UCKERS"
+    },
+    "p07.0": {
+     "text": "Supersuckers는 1997년 \"Must've Been High\"를 발표하면서 relatively 성공한 콤비네이션 뮤직으로 알려진 미국의 록 그룹입니다."
+    },
+    "p07.1": {
+     "text": "1997년 콤비네이션 뮤직 장르에서 relatively 성공한 후, 그들은 또한 \"Must've Been High\"를 발표하면서 다양한 이름으로 콤비네이션 음악 공연을 했으며, 당연히 Supersuckers라는 이름도 사용했습니다."
+    }
+   }
+  }
+ },
+ "5ae849cc5542997ec2727798": {
+  "en": {
+   "pid": "p01",
+   "target": "en",
+   "units": {
+    "p01.title": {
+     "text": "Lake Superior"
+    },
+    "p01.0": {
+     "text": "Lake Superior is the largest lake among the Great Lakes of North America."
+    },
+    "p01.1": {
+     "text": "This lake is shared between Ontario in Canada to the north, Minnesota in the United States to the west, and Wisconsin and Upper Peninsula of Michigan to the south."
+    },
+    "p01.2": {
+     "text": "Generally, this lake is considered the largest freshwater lake by surface area in the world."
+    },
+    "p01.3": {
+     "text": "Lake Superior is the third largest freshwater lake in the world by volume and the largest lake by volume in North America."
+    },
+    "p01.4": {
+     "text": "Superior, being the northernmost and westernmost of the Great Lakes, has the highest elevation and drains into the Saint Marys River."
+    }
+   }
+  },
+  "q": {
+   "pid": "p01",
+   "target": "ko",
+   "units": {
+    "p01.title": {
+     "text": "드리아치즈 소페어리어"
+    },
+    "p01.0": {
+     "text": "드리아치즈 소페어리어는 북미 대형 호수들 중 가장 큰 호수입니다."
+    },
+    "p01.1": {
+     "text": "이 호수는 캐나다의 엄터리오 주와 미국의 미네소타 주, 위스콘신 주와 북부 하이 바이시주 사이에 위치해 있습니다."
+    },
+    "p01.2": {
+     "text": "일반적으로, 이 호수는 세계에서 가장 넓은 신선수호 중 하나로 간주됩니다."
+    },
+    "p01.3": {
+     "text": "이 호수는 세계에서 세 번째로 큰 신선수호이며, 북아메리카에서는 가장 큰 수량을 가진 호수입니다."
+    },
+    "p01.4": {
+     "text": "소페어리어는 대형 호수열 중 가장 북쪽과 서쪽에 위치하며, 가장 높은 고도를 가지고 있으며, 세인트 마리스 강으로 흘러갑니다."
+    }
+   }
+  }
+ },
+ "5a8a495055429930ff3c0d6a": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Azienda di Birra Olympia"
+    },
+    "p04.0": {
+     "text": "The Olympia Brewing Company was a brewery in the northwest of the United States, located in Tumwater, Washington, near Olympia."
+    },
+    "p04.1": {
+     "text": "Founded in 1896 by Leopold Friedrich Schmidt, it was acquired by the G. Heileman Brewing Company in 1983."
+    },
+    "p04.2": {
+     "text": "Through a series of consolidations, it was acquired by the Pabst Brewing Company in 1999; the Tumwater brewery was closed in 2003 but the Olympia brand continues, currently produced on contract by MillerCoors in Southern California."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "ko",
+   "units": {
+    "p04.title": {
+     "text": "올림피아 맥주 회사"
+    },
+    "p04.0": {
+     "text": "올림피아 맥주 회사는 미국 북서부 투마터, 워싱턴에 위치해 있었습니다. 이 곳은 오lympia 근처에 있었습니다."
+    },
+    "p04.1": {
+     "text": "1896년 레오폴드 프리드리히 슈미트에 의해 설립되었으며, 1983년 G. 힐레만 맥주 회사에 인수되었습니다."
+    },
+    "p04.2": {
+     "text": "시리즈의 병합을 통해 1999년 파브스트 맥주 회사에 인수되었습니다; 투마터 맥주厂은 2003년 폐쇄되었지만 올림피아 브랜드는 여전히 있으며"
+    }
+   }
+  }
+ },
+ "5abdd8d95542991f6610606a": {
+  "en": {
+   "pid": "p03",
+   "target": "en",
+   "units": {
+    "p03.title": {
+     "text": "The Simpsons (Season 10)"
+    },
+    "p03.0": {
+     "text": "The tenth season of \"The Simpsons\" was broadcast on the Fox Network between August 23, 1998, and May 16, 1999."
+    },
+    "p03.1": {
+     "text": "This season begins with \"Lard of the Dance\" and includes 23 episodes."
+    },
+    "p03.2": {
+     "text": "\"The Simpsons\" is a satirical work that portrays middle-class American lifestyle through the Simpson family named Homer, Marge, Bart, Lisa, and Maggie."
+    },
+    "p03.3": {
+     "text": "Set in the fictional city of Springfield, this show mocks various aspects of American culture, society, television, and human conditions."
+    }
+   }
+  },
+  "q": {
+   "pid": "p03",
+   "target": "nl",
+   "units": {
+    "p03.title": {
+     "text": "Simpson familie (seizoen 10)"
+    },
+    "p03.0": {
+     "text": "De tiende seizoen van 'Simpson familie' werd gedraaid op de Amerikaanse Fox-network van 23 augustus 1998 tot 16 mei 1999."
+    },
+    "p03.1": {
+     "text": "Dit seizoen begint met \"Lard of the Dance\" en bevat 23 afleveringen."
+    },
+    "p03.2": {
+     "text": "'Simpson familie' is een werk dat de levensstijl van het middelklasse Amerikaanse leven prikkelt door de familie Homer, Marge, Bart, Lisa en Maggie."
+    },
+    "p03.3": {
+     "text": "Met de fictieve stad Springfield als achtergrond, prikt deze show in Amerikaanse cultuur, maatschappelijke zaken, televisie en verschillende aspecten van menselijkheid."
+    }
+   }
+  }
+ },
+ "5a808f3f5542992097ad2ffd": {
+  "en": {
+   "pid": "p08",
+   "target": "en",
+   "units": {
+    "p08.title": {
+     "text": "Columbia River Segment"
+    },
+    "p08.0": {
+     "text": "The Columbia River Segment or Columbia River Sub is a rail line that runs approximately 167 miles from Wenatchee to Spokane, Washington."
+    },
+    "p08.1": {
+     "text": "It is operated by BNSF Railway as part of their Western Transcon."
+    },
+    "p08.2": {
+     "text": "The initial segment (which was completed in 1893) became part of the Great Northern Railway's transcontinental railroad under James J. Hill."
+    }
+   }
+  },
+  "q": {
+   "pid": "p08",
+   "target": "nl",
+   "units": {
+    "p08.title": {
+     "text": "Sehemu ya Mto Columbia"
+    },
+    "p08.0": {
+     "text": "Sehemu ya Mto Columbia au Columbia River Sub ni njia ya reli inayopita takriban 167 mila kutoka Wenatchee hadi Spokane, Washington."
+    },
+    "p08.1": {
+     "text": "Inasimamiwa na BNSF Railway kama sehemu ya Transcon yao ya Kaskazini."
+    },
+    "p08.2": {
+     "text": "Njia ya awali (iliyojengwa mwaka 1893) ilijengwa kama sehemu ya njia ya reli ya transcontinental ya Great Northern Railway ya James J. Hill."
+    }
+   }
+  }
+ },
+ "5a71299e5542994082a3e5fe": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Black Pudding"
+    },
+    "p06.0": {
+     "text": "Black pudding is a type of blood sausage that is commonly eaten in the United Kingdom, Ireland, and other parts of Europe."
+    },
+    "p06.1": {
+     "text": "It is usually made from pork or beef fat, blood, and a relatively high proportion of oatmeal, and in some recipes it is mixed with oatmeal and sometimes even oatmeal alone."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "nl",
+   "units": {
+    "p06.title": {
+     "text": "Pudding zwart"
+    },
+    "p06.0": {
+     "text": "Pudding zwart is een soort bloedworst die meestal in het Verenigd Koninkrijk, Ierland en andere delen van Europa gegeten wordt."
+    },
+    "p06.1": {
+     "text": "Dit wordt meestal gemaakt met varkensvet of koeienvet, bloed, en een relatief hoge hoeveelheid rogge, en soms zelfs gerookte rogge, die erin gemengd wordt."
+    }
+   }
+  }
+ },
+ "5ab66a3555429954757d3290": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Klaas-Jan Huntelaar"
+    },
+    "p05.0": {
+     "text": "Dirk Jan Klaas \"Klaas-Jan\" Huntelaar (born on August 12, 1983), known as \"Mwindaji,\" is a footballer who played as a striker from the Netherlands, having played as a forward for Ajax and the Dutch national team."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "nl",
+   "units": {
+    "p05.title": {
+     "text": "Klaas-Jan Huntelaar"
+    },
+    "p05.0": {
+     "text": "Dirk Jan Klaas \"Klaas-Jan\" Huntelaar (geboren op 12 augustus 1983), bekend als \"Mwindaji\", is een voetballer die speelde als aanvaller uit Nederland die zijn carrière heeft geëindigd als speler en trainer bij Ajax en de Nederlandse nationale ploeg."
+    }
+   }
+  }
+ },
+ "5ac17c865542994ab5c67d6a": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Antony Cotton"
+    },
+    "p05.0": {
+     "text": "Anthony Cotton (born Anthony Den; August 5, 1975) is an English actor known for his roles in the original UK versions of \"Coronation Street\" and \"Queer as Folk\"."
+    },
+    "p05.1": {
+     "text": "In March 2013, he won \"Let's Dance for Relief\", defeating finalist Jouddi Pringger."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "nl",
+   "units": {
+    "p05.title": {
+     "text": "Antony Catton"
+    },
+    "p05.0": {
+     "text": "Anthony Catton (geboorte Anthony Dunn; 5 augustus 1975) is een Engels acteur die bekend staat vanwege zijn rollen in de originele UK-versies van \"Coronation Street\" en \"Queer as Folk\"."
+    },
+    "p05.1": {
+     "text": "In maart 2013 won hij 'Let's Dance for Relief', waarbij hij Joudd Prendergast versloeg in de finale."
+    }
+   }
+  }
+ },
+ "5a89e92c5542993b751ca9af": {
+  "en": {
+   "pid": "p02",
+   "target": "en",
+   "units": {
+    "p02.title": {
+     "text": "UEFA Champions League Final 2009"
+    },
+    "p02.0": {
+     "text": "The 2009 UEFA Champions League Final was played on May 27, 2009 at the Olympic Stadium in Rome, Italy."
+    },
+    "p02.1": {
+     "text": "The match determined the winners of the 2008-09 UEFA Champions League season, a tournament for the best football clubs in Europe."
+    },
+    "p02.2": {
+     "text": "The game was won by Barcelona from Spain, which defeated Manchester United from England 2-0."
+    },
+    "p02.3": {
+     "text": "Samuel Eto'o opened the score in the 10th minute, and Lionel Messi added another goal in the 20th minute from the end to secure Barcelona a historic treble of La Liga, the Copa del Rey, and the Champions League, an achievement never before achieved by a Spanish club."
+    },
+    "p02.4": {
+     "text": "The match was officiated by Swiss referee Massimo Busacca."
+    }
+   }
+  },
+  "q": {
+   "pid": "p02",
+   "target": "pl",
+   "units": {
+    "p02.title": {
+     "text": "Finale Ligi Mistrzów UEFA 2009"
+    },
+    "p02.0": {
+     "text": "Finale Ligi Mistrzów UEFA 2009 odbyła się 27 maja 2009 w Stadion Olimpijski w Rzymie, Włochy."
+    },
+    "p02.1": {
+     "text": "mecz wyłonił zwycięzcę sezonu 2008-2009 Ligi Mistrzów UEFA, turnieju dla najlepszych klubów piłkarskich w Europie."
+    },
+    "p02.2": {
+     "text": "mecz wygrał Barcelona z Hiszpanii, pokonując Manchester United z Anglii 2-0."
+    },
+    "p02.3": {
+     "text": "Samuel Eto'o otworzył wynik na 10 minut, a Lionel Messi dodał kolejny gol przed końcem meczu, co pozwoliło Barcelonie zdobyć historyczną triumfalną trofeum La Liga, Puchar Króla i Ligi Mistrzów, osiągnięcie nigdy dotąd nie osiągnięte przez hiszpański klub."
+    },
+    "p02.4": {
+     "text": "mecz sędziował szwajcarski sędzia Massimo Busacca."
+    }
+   }
+  }
+ },
+ "5a8d0d7b55429941ae14df79": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "MGM Grand Las Vegas"
+    },
+    "p07.0": {
+     "text": "MGM Grand Las Vegas (formerly Marina and MGM-Marina) is a hotel and casino located in Paradise, Nevada on the Las Vegas Strip."
+    },
+    "p07.1": {
+     "text": "MGM Grand is the largest single-unit hotel in the United States, with 5,124 rooms."
+    },
+    "p07.2": {
+     "text": "It is the third-largest hotel complex by number of rooms in the world and the second-largest hotel resort complex in the United States after Venetian and Palazzo combined."
+    },
+    "p07.3": {
+     "text": "When it opened in 1993, the MGM Grand was the world's largest hotel complex."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "pl",
+   "units": {
+    "p07.title": {
+     "text": "EMJ Grand Las Vegas"
+    },
+    "p07.0": {
+     "text": "এমজিএম গ্র্যান্ড লাস ভেগাস (পূর্বে মারিনা এবং এমজিএম-মারিনা) একটি হোটেল এবং ক্যাসিনো যা লাস ভেগাস স্ট্রিপে প্যারাডাইসে, নেভাডায় অবস্থিত।  "
+    },
+    "p07.1": {
+     "text": "এমজিএম গ্র্যান্ড যুক্তরাষ্ট্রের সবচেয়ে বড় একক হোটেল, যার ৫,১২৪টি কক্ষ রয়েছে।  "
+    },
+    "p07.2": {
+     "text": "এটি কক্ষের সংখ্যা অনুযায়ী বিশ্বের তৃতীয় বৃহত্তম হোটেল কমপ্লেক্স এবং যুক্তরাষ্ট্রে ভেনিশিয়ান এবং প্যালাজ্জোর সম্মিলিতের পিছনে দ্বিতীয় বৃহত্তম হোটেল রিসোর্ট কমপ্লেক্স।  "
+    },
+    "p07.3": {
+     "text": "এটি ১৯৯৩ সালে খোলার সময়, এমজিএম গ্র্যান্ড ছিল বিশ্বের সবচেয়ে বড় হোটেল কমপ্লেক্স।  "
+    }
+   }
+  }
+ },
+ "5ac531ea5542994611c8b419": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "50 Greatest Players in NBA History"
+    },
+    "p07.0": {
+     "text": "The 50 greatest players in the history of the National Basketball Association (also known as the All-Time NBA Team or the Top 50 of the NBA), were selected in 1996 to celebrate the 50th anniversary of the founding of the National Basketball Association (NBA)."
+    },
+    "p07.1": {
+     "text": "The fifty players were chosen through voting by a committee consisting of media members, former players and coaches, and current and former general managers."
+    },
+    "p07.2": {
+     "text": "Additionally, ten of the greatest coaches and ten teams of the season in NBA history were selected by media members as part of the celebration."
+    },
+    "p07.3": {
+     "text": "The fifty players must have played at least some portion of their careers in the NBA and were selected regardless of the position they played."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "pl",
+   "units": {
+    "p07.title": {
+     "text": "50 największych graczy w historii NBA"
+    },
+    "p07.0": {
+     "text": "ผู้เล่นที่ยิ่งใหญ่ที่สุด 50 คนในประวัติศาสตร์สมาคมบาสเกตบอลแห่งชาติ (ซึ่งเรียกว่า ทีมยอดเยี่ยมตลอดกาลครบรอบ 50 ปีของ NBA หรือ 50 อันดับแรกของ NBA) ถูกเลือกในปี 1996 เพื่อเป็นเกียรติแก่ครบรอบ 50 ปีของการก่อตั้งสมาคมบาสเกตบอลแห่งชาติ (NBA)  "
+    },
+    "p07.1": {
+     "text": "ผู้เล่นทั้งห้าสิบคนถูกเลือกผ่านการลงคะแนนโดยคณะกรรมการที่ประกอบด้วยสมาชิกสื่อ ผู้เล่นและโค้ชเก่า และผู้จัดการทั่วไปปัจจุบันและอดีต  "
+    },
+    "p07.2": {
+     "text": "นอกจากนี้ โค้ชหัวหน้าที่ยอดเยี่ยมสิบคนและทีมที่ยอดเยี่ยมในฤดูกาลเดียวสิบทีมในประวัติศาสตร์ NBA ถูกเลือกโดยสมาชิกสื่อเป็นส่วนหนึ่งของการเฉลิมฉลอง  "
+    },
+    "p07.3": {
+     "text": "ผู้เล่นทั้งห้าสิบคนต้องเคยเล่นอย่างน้อยบางส่วนของอาชีพใน NBA และถูกเลือกโดยไม่คำนึงถึงตำแหน่งที่เล่น  "
+    }
+   }
+  }
+ },
+ "5ab3abe9554299753aec597e": {
+  "en": {
+   "pid": "p08",
+   "target": "en",
+   "units": {
+    "p08.title": {
+     "text": "Tired Taylor"
+    },
+    "p08.0": {
+     "text": "Taylor De'Allo Taylor (born August 3, 1989) is an American football quarterback who plays for the Buffalo Bills in the National Football League (NFL)."
+    },
+    "p08.1": {
+     "text": "He was a starting quarterback for the Virginia Tech Hokies football team from the start of the 2008 college football season until the end of the 2010 college football season."
+    },
+    "p08.2": {
+     "text": "He was drafted in the sixth round of the 2011 NFL Draft by the Baltimore Ravens and worked as a backup to starting quarterback Joe Flacco, playing as a placeholder during the Super Bowl XLVII victory against the San Francisco 49ers."
+    },
+    "p08.3": {
+     "text": "In 2015, Taylor signed as a free agent with the Buffalo Bills and was named the starting quarterback at the beginning of the 2015 NFL season."
+    }
+   }
+  },
+  "q": {
+   "pid": "p08",
+   "target": "pl",
+   "units": {
+    "p08.title": {
+     "text": "Zmartwychwstany Taylor"
+    },
+    "p08.0": {
+     "text": "Zmartwychwstany De'Andrej Taylor (urodzony 3 sierpnia 1989) jest amerykańskim graczem w futbol quartermbacka, który gra dla drużyny Buffalo Bills w ligie national futbol (NFL)."
+    },
+    "p08.1": {
+     "text": "Od początku sezonu 2008 kolégialnego futbolu do końcowego meczu w 2011 roku był głównym quartermbackiem drużyny Virginia Tech, który zakończył sezon kolégialny futbolu w 2010 roku."
+    },
+    "p08.2": {
+     "text": "W 2011 roku został wybrany w szóstym rundzie draftu przez Baltimóre Ravens i pracował jako backup do głównego quartermbacka Joe Flacco, gdy Ravens zdobyli Super Bowl XLVII przeciwko San Francisco 49ers."
+    },
+    "p08.3": {
+     "text": "W 2015 roku podpisując kontrakt jako wolny agent, Taylor został powołany do roli głównego quartermbacka na początku sezonu 2015 NFL dla drużyny Buffalo Bills."
+    }
+   }
+  }
+ },
+ "5ac413ca5542997ea680c9e9": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "Tacoma Lan利十字路口交通中心"
+    },
+    "p07.0": {
+     "text": "The Tacoma Lan利十字路口交通中心 is a bus transit center located in Laurel Park, Maryland."
+    },
+    "p07.1": {
+     "text": "It is situated at the intersection of University Boulevard and New Hampshire Avenue and is the largest bus transfer station in the Washington metropolitan area."
+    },
+    "p07.2": {
+     "text": "It will be a future transfer point for the Purple Line."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "pl",
+   "units": {
+    "p07.title": {
+     "text": "Centrum Transportowe w Tacoma"
+    },
+    "p07.0": {
+     "text": "塔科马兰利十字路口交通中心是位于马里兰州兰利公园的一个公交交通中心。"
+    },
+    "p07.1": {
+     "text": "它位于大学大道和新罕布什尔大道的交叉口，是华盛顿特区大都会区最大的公交专用换乘站。"
+    },
+    "p07.2": {
+     "text": "它是紫线的未来换乘点。"
+    }
+   }
+  }
+ },
+ "5ae554ce55429960a22e02b7": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Lari White"
+    },
+    "p06.0": {
+     "text": "Lari Michele White (born May 13, 1965) is an American country music artist and actress."
+    },
+    "p06.1": {
+     "text": "She first gained national attention in 1988 as the winner of \"You Can Be a Star,\" a talent contest that aired on The Nashville Network."
+    },
+    "p06.2": {
+     "text": "A recording contract with RCA Records Nashville followed a year later, which resulted in three studio albums, a compilation album with her biggest hits, and several chart entries, where three of her singles reached the Top Ten: \"That's My Baby\" and \"That's How You Know (When You're In Love)\" at position 10, and \"Now I Know\" at position 5."
+    },
+    "p06.3": {
+     "text": "A fourth studio album was released in 1998 on Lyric Street Records, followed by two additional releases on White's own record label, Skinny White Girl."
+    },
+    "p06.4": {
+     "text": "White has reached the Billboard country music charts 12 times in total."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "pt",
+   "units": {
+    "p06.title": {
+     "text": "Lari White"
+    },
+    "p06.0": {
+     "text": "Lari Michele White (nascida em 13 de maio de 1965) é uma artista musical country e atriz americana."
+    },
+    "p06.1": {
+     "text": "Ela ganhou atenção nacional pela primeira vez em 1988 como vencedora de \"Você Pode Ser uma Estrela\", um concurso de talentos transmitido pelo The Nashville Network."
+    },
+    "p06.2": {
+     "text": "Um contrato de gravação com a RCA Records Nashville seguiu-se um ano depois, resultando em três álbuns de estúdio, um álbum compilado com os maiores sucessos e várias paradas de sucesso, onde três de suas canções atingiram o Top 10: \"That's My Baby\" e \"That's How You Know (Quando Você Está Em Amor)\" na posição 10, e \"Now I Know\" na posição 5."
+    },
+    "p06.3": {
+     "text": "Um quarto álbum de estúdio foi lançado em 1998 pela Lyric Street Records, seguido por dois lançamentos adicionais através da própria gravadora de White, Skinny White Girl."
+    },
+    "p06.4": {
+     "text": "Ao todo, White atingiu as paradas da Billboard 12 vezes nas listas de música country."
+    }
+   }
+  }
+ },
+ "5abd44d955429933744ab760": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Jefferson Memorial"
+    },
+    "p04.0": {
+     "text": "The Jefferson Memorial is a presidential memorial in Washington, D.C., dedicated to Thomas Jefferson (1743-1826), one of the most important founders of the United States who drafted and wrote the Declaration of Independence, a member of the Continental Congress, governor of the newly independent Virginia Commonwealth, U.S. Minister to King Louis XVI and France, the first U.S. Secretary of State under President George Washington, the second Vice President of the United States under President John Adams, and also the third President (1801-1809), as well as the founder of the University of Virginia in Charlottesville, Virginia."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "pt",
+   "units": {
+    "p04.title": {
+     "text": "Monumento Jefferson"
+    },
+    "p04.0": {
+     "text": "O Monumento Jefferson é um monumento presidencial em Washington, D.C., dedicado a Thomas Jefferson (1743-1826), um dos fundadores mais importantes dos Estados Unidos, que desempenhou papéis como redator e escritor da Declaração de Independência, membro do Congresso Continental, governador do Novo Estado da Virgínia, embaixador dos Estados Unidos na Corte de Luís XVI e da França, primeiro secretário de Estado dos Estados Unidos sob o presidente George Washington, vice-presidente número dois dos Estados Unidos sob o presidente John Adams, e também foi o terceiro presidente dos Estados Unidos (1801-1809), além de ser o fundador da Universidade da Virgínia em Charlottesville, Virgínia."
+    }
+   }
+  }
+ },
+ "5a7fd1515542992e7d278db1": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "Lincoln Diocese"
+    },
+    "p07.0": {
+     "text": "Lincoln Diocese forms a part of the Canterbury province in England."
+    },
+    "p07.1": {
+     "text": "The current diocese spans across the county of Lincolnshire."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "pt",
+   "units": {
+    "p07.title": {
+     "text": "Linkon Diocese"
+    },
+    "p07.0": {
+     "text": "O Diocese de Linkon forma uma parte da província de Canterbury, Inglaterra."
+    },
+    "p07.1": {
+     "text": "A atual diocese está localizada tradicionalmente pelo condado de Linkonshire."
+    }
+   }
+  }
+ },
+ "5ae644c55542992663a4f27e": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Leeds United F.C."
+    },
+    "p05.0": {
+     "text": "Leeds United Football Club is a professional association football club based in West Yorkshire, Leeds, England."
+    },
+    "p05.1": {
+     "text": "The club was founded in 1919 after the Football League dissolved Leeds City F.C. and took over their Elland Road Stadium."
+    },
+    "p05.2": {
+     "text": "They play in the Championship, which is the second tier of the English football league system."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "pt",
+   "units": {
+    "p05.title": {
+     "text": "Lيدز يونايتد إف. سي."
+    },
+    "p05.0": {
+     "text": "O Clube de Futebol Leeds United é um clube profissional de futebol localizado em West Yorkshire, na cidade de Leeds, Inglaterra."
+    },
+    "p05.1": {
+     "text": "A fundação do clube ocorreu em 1919 após a dissolução do Leeds City F.C. pela Football League, que também assumiu o controle do Elland Road Stadium."
+    },
+    "p05.2": {
+     "text": "Eles jogam na Championship, que é a segunda divisão do sistema de ligas de futebol inglesa."
+    }
+   }
+  }
+ },
+ "5a80956e5542996402f6a579": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Caligula"
+    },
+    "p06.0": {
+     "text": "Caligula ( ), born Gaius Julius Caesar Germanicus (August 31, CE 12 – January 24, CE 41), was the Roman emperor from 37–41."
+    },
+    "p06.1": {
+     "text": "Born as Gaius Julius Caesar Germanicus (do not confuse with Julius Caesar), Caligula was a member of the household of rulers, traditionally referred to as the Julio-Claudian dynasty."
+    },
+    "p06.2": {
+     "text": "Caligula's father was Germanicus, and he was the younger brother of the sons of Agrippina the Elder."
+    },
+    "p06.3": {
+     "text": "Young Gaius earned the nickname \"Caligula\" (meaning \"little boot\", the diminutive form of \"caliga\", a military boot) from his father's soldiers when they were in Germany during his father's campaigns and he accompanied them."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "pt",
+   "units": {
+    "p06.title": {
+     "text": "Calígula"
+    },
+    "p06.0": {
+     "text": "Calígula ( ), corretamente chamado Gáio César Germânico (31 de agosto de 12 – 24 de janeiro de 41) foi imperador romano de 37–41."
+    },
+    "p06.1": {
+     "text": "Gáio César Germânico, que nasceu como Gáio César (sem confundir com César), era um membro da corte dos governantes, que historicamente é conhecido como a dinastia juliano-claudiana."
+    },
+    "p06.2": {
+     "text": "Os pais de Calígula eram Germânico, e ele era o filho do general Tibério e da rainha Léia."
+    },
+    "p06.3": {
+     "text": "O jovem Gáio ganhou o apelido \"Calígula\" (que significa \"pequeno caliga\", uma espécie de botina de couro usado pelos soldados, ou \"caliga\" em seu formato menor) dos seus guardas quando estava na Germânia durante as campanhas de seu pai."
+    }
+   }
+  }
+ },
+ "5abaee845542996606241696": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Jarrett Hurd"
+    },
+    "p09.0": {
+     "text": "Jarrett Hurd (born on August 31, 1990) is an American lightweight boxer from Accokeek, Maryland."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "ru",
+   "units": {
+    "p09.title": {
+     "text": "Джаррет Хауд"
+    },
+    "p09.0": {
+     "text": "Джаррет Хауд (родился 31 августа 1990 года) является американским боксером среднего веса из Акокека, Мэриленд."
+    }
+   }
+  }
+ },
+ "5a70ff335542994082a3e49c": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Karina Kapoor's Filmography"
+    },
+    "p09.0": {
+     "text": "Karina Kapoor, also known by her married name Karina Kashyap, is an Indian actress who has appeared in over 50 Bollywood films."
+    },
+    "p09.1": {
+     "text": "In 2000, she played her first role opposite Abhishek Bachchan in the drama \"Panna Melein,\" for which she received the Filmfare Best Female Debut Award."
+    },
+    "p09.2": {
+     "text": "The following year, she appeared in five films, including the romance \"Ek Dharam Ka Parcham,\" the thriller \"Ghareeb,\" and the group melodrama \"Kisi Ki Ye Dil To Hai...\""
+    },
+    "p09.3": {
+     "text": "She was recognized as the highest-grossing Bollywood film at foreign markets up to that point, and the success of these films cemented her position in Bollywood."
+    },
+    "p09.4": {
+     "text": "However, she followed this success with roles in a series of commercial failures, including \"Dosti Mere Saath Karna!\" (2002) and \"Main Prem Ki Diwani Hon\" (2003), where she was recognized as the character from \"Kisi Ki Ye Dil To Hai...\"."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "ru",
+   "units": {
+    "p09.title": {
+     "text": "Фильмография Карине Капур"
+    },
+    "p09.0": {
+     "text": "Карине Капур, также известной под именем Карине Капур Хан, индийская актриса, которая выступила более чем в 50 бollywood фильмах."
+    },
+    "p09.1": {
+     "text": "Капур дебютировала в драме \"Панагион\" против Абхишек Баччана в 2000 году и за это получила премию ФИЛМФЕР за лучшую новичковую актрису."
+    },
+    "p09.2": {
+     "text": "В следующем году она появилась в пяти фильмах, включая роман \"Я должна сказать что-то\", триллер \"Незнакомка\" и музыкальный групповой фильм \"Когда радость, когда грусть...\"."
+    },
+    "p09.3": {
+     "text": "Она была признана самым продаваемым бollywood фильмом на международных рынках до этого времени и успех этих фильмов укрепил её положение в бollywood."
+    },
+    "p09.4": {
+     "text": "Тем не менее, она последовала за этим успехом ряда коммерчески провальных ролей, включая \"Друзья, давай!\" (2002) и \"Я — сумасшедшая, а ты — принц\" (2003), где она снова играла персонаж из фильма \"Когда радость, когда грусть...\"."
+    }
+   }
+  }
+ },
+ "5a7c988755429935c91b524d": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Henry Fielding"
+    },
+    "p05.0": {
+     "text": "Henry Fielding (22 April 1707 – 8 October 1754) was an English novelist and dramatist known for his rich, earthy comedy and satirical skills, and as the author of the picaresque novel \"Tom Jones\"."
+    },
+    "p05.1": {
+     "text": "Additionally, he held an important place in the history of legal reform, as he used his power as a magistrate (along with his sly brother John) to establish what some people called London's first police force, the Bow Street Runners."
+    },
+    "p05.2": {
+     "text": "His younger sister, Sarah, also became a successful writer."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "ru",
+   "units": {
+    "p05.title": {
+     "text": "Хенри Филдинг"
+    },
+    "p05.0": {
+     "text": "Хенри Филдинг (22 апреля 1707 – 8 октября 1754) был английским писателем и драматургом, известным своим богатым, земным юмором и язвительностью, а также как автор пикардского романа \"Том Джонс\"."
+    },
+    "p05.1": {
+     "text": "Кроме того, он занимает важное место в истории развития законодательства, так как используя свои полномочия магистрата (вместе со своим хитрым братом Джоном), он основал то, что некоторые называют первой полицейской силой Лондона — бустрит-раннерс."
+    },
+    "p05.2": {
+     "text": "Его младшая сестра Сара также стала успешной писательницей."
+    }
+   }
+  }
+ },
+ "5ab926bc554299131ca42285": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Román González (boxer)"
+    },
+    "p06.0": {
+     "text": "Román Alberto González Luna (born on June 17, 1987), better known as \"Chocolatito\" González, is a professional boxer from Nicaragua."
+    },
+    "p06.1": {
+     "text": "He is the first boxer from Nicaragua to win world titles in four weight categories, surpassing his mentor, idol, and former world champion in three weight categories, the late Alexis Argüello."
+    },
+    "p06.2": {
+     "text": "González is also the first boxer in history to win world titles in the four smallest weight categories: minimumweight, lightweight, flyweight, and super flyweight."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "ru",
+   "units": {
+    "p06.title": {
+     "text": "Роман Гонzález (боксер)"
+    },
+    "p06.0": {
+     "text": "Роман Альберто Гонzález Луна (родился 17 июня 1987 года), более известный под именем \"Чоколатито\" Гонzález, является профессиональным боксером из Никарагуа."
+    },
+    "p06.1": {
+     "text": "Он первый боксер из Никарагуа, который выиграл мировые титулы в четырех весовых категориях, превзойдя своего наставника, кумиля и бывшего чемпиона мира в трех весовых категориях, покойного Алексиса Аргуэлло."
+    },
+    "p06.2": {
+     "text": "Гонzález также первый боксер в истории, который выиграл мировые титулы в четырех самых малых весовых категориях: минимальный вес, легкий вес, мелкий вес и супермеликий вес."
+    }
+   }
+  }
+ },
+ "5a85f5115542991dd0999ed9": {
+  "en": {
+   "pid": "p03",
+   "target": "en",
+   "units": {
+    "p03.title": {
+     "text": "MS Kronprins Harald"
+    },
+    "p03.0": {
+     "text": "Many ships are named MS Kronprins Harald, which is named after Norway's King Harald V."
+    }
+   }
+  },
+  "q": {
+   "pid": "p03",
+   "target": "ru",
+   "units": {
+    "p03.title": {
+     "text": "ЭМС коронпринц Харальд"
+    },
+    "p03.0": {
+     "text": "Некоторые морские суда названы Коронпринц Харальд в честь Норвегского Харальда Ви."
+    }
+   }
+  }
+ },
+ "5a78d06355429974737f78b4": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Arsenal fans' TV channel"
+    },
+    "p06.0": {
+     "text": "ArsenalFanTV is a football YouTube channel and website for Arsenal supporters."
+    },
+    "p06.1": {
+     "text": "The channel is located in England and was founded in 2012."
+    },
+    "p06.2": {
+     "text": "Their channel includes fan interviews, previews, and comments on Arsenal matches."
+    },
+    "p06.3": {
+     "text": "They have interviewed past and current players including Olivier Giroud, Ian Wright, and Thierry Henry."
+    },
+    "p06.4": {
+     "text": "The founder and host of the channel is Robbie Leal, who won the Best Male Football Blog award for his football blog in 2013."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "sv",
+   "units": {
+    "p06.title": {
+     "text": "Arsenalfans TV"
+    },
+    "p06.0": {
+     "text": "ArsenalFanTV 是一个面向阿森纳支持者的足球 YouTube 频道和网站。  "
+    },
+    "p06.1": {
+     "text": "该频道位于英格兰，成立于 2012 年。  "
+    },
+    "p06.2": {
+     "text": "他们的频道包括球迷采访、阿森纳比赛的预览和评论。  "
+    },
+    "p06.3": {
+     "text": "他们采访过包括奥利维尔·吉鲁、伊恩·赖特和蒂埃里·亨利在内的过去和现役球员。  "
+    },
+    "p06.4": {
+     "text": "该频道的创始人和主持人是罗比·莱尔，他在 2013 年获得了最佳男性足球博客奖的足球博客奖。  "
+    }
+   }
+  }
+ },
+ "5a83155c55429954d2e2ec0e": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "America (Band)"
+    },
+    "p06.0": {
+     "text": "America gained significant popularity in the 1970s and was known for the close harmony of the trio and the light folk rock vocal style."
+    },
+    "p06.1": {
+     "text": "The band released a series of successful albums and songs, many of which were played on pop/soft rock stations."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "sv",
+   "units": {
+    "p06.title": {
+     "text": "Amerika (band)"
+    },
+    "p06.0": {
+     "text": "Ble Amerika populärt på 1970-talet och var känd för sannolikt tjuvtryck och ljudmässigt rok."
+    },
+    "p06.1": {
+     "text": "Utgav bandet ett antal lyckade album och låtar, många av dem fick upphov i pop/soft rock-program."
+    }
+   }
+  }
+ },
+ "5aba7cb455429901930fa7eb": {
+  "en": {
+   "pid": "p00",
+   "target": "en",
+   "units": {
+    "p00.title": {
+     "text": "Albert Lee Yeltschi"
+    },
+    "p00.0": {
+     "text": "Albert Lee \"Al\" Yeltschi (May 15, 1917 – October 18, 2012) is known as the father of modern flight instruction and founded FlightSafety International."
+    },
+    "p00.1": {
+     "text": "Yeltschi was once a personal pilot for Trip Tye and a colleague of Charles Lindbergh."
+    },
+    "p00.2": {
+     "text": "On July 21, 2001, he was inducted into the National Aviation Hall of Fame in Dayton, Ohio, along with test pilot Joe Engle of the U.S. Air Force, AS of the U.S. Air Force Marion Carl, and AS of the U.S. Air Force Robin Olds."
+    },
+    "p00.3": {
+     "text": "In 2013, magazine \"Flight\" placed Yeltschi on the list \"51 Aviation Heroes\" at position 13."
+    }
+   }
+  },
+  "q": {
+   "pid": "p00",
+   "target": "sv",
+   "units": {
+    "p00.title": {
+     "text": "Albert Li Yeltschi"
+    },
+    "p00.0": {
+     "text": "آلبرت لی \"آل\" یلتسچی (15 مه 1917 – 18 اکتبر 2012) به عنوان پدر آموزش پرواز مدرن شناخته می‌شود و بنیان‌گذار FlightSafety International بود."
+    },
+    "p00.1": {
+     "text": "یلتسچی زمانی خلبان شخصی خوان تریپه و همکار چارلز لیندبرگ بود."
+    },
+    "p00.2": {
+     "text": "در 21 ژوئیه 2001، او در دیتون، اوهایو، در کلاس 2001 تالار ملی مشاهیر هوانوردی گنجانده شد، به همراه خلبان آزمایشی جو انگل، آس پرواز نیروی هوایی ایالات متحده ماریون کارل و آس نیروی هوایی ایالات متحده رابین اولدز."
+    },
+    "p00.3": {
+     "text": "در سال 2013، مجله \"پرواز\" یلتسچی را در فهرست \"51 قهرمان هوانوردی\" در رتبه 13 قرار داد."
+    }
+   }
+  }
+ },
+ "5a7db62d5542997cc2c4747c": {
+  "en": {
+   "pid": "p01",
+   "target": "en",
+   "units": {
+    "p01.title": {
+     "text": "Friburgo de Brisgovia"
+    },
+    "p01.0": {
+     "text": "Friburgo de Brisgovia (] ; German: \"Friburg im Brisgau\" [ˈfʁiːb̥əɡ̊] ; French: \"Fribourg-en-Brisgau\") is a city in Baden-Württemberg, Germany, with a population of approximately 220,000."
+    },
+    "p01.1": {
+     "text": "Located in the southwest of the country, it extends along the Dreisam river at the foot of the Schlossberg."
+    },
+    "p01.2": {
+     "text": "Historically, the city has acted as the center of the region of Brisgovia on the western edge of the Black Forest in the Upper Rhine Plain."
+    },
+    "p01.3": {
+     "text": "A famous ancient German university city and archiepiscopal seat, Friburgo was incorporated at the beginning of the 12th century and developed into an important commercial, intellectual, and ecclesiastical center of the Upper Rhine region."
+    },
+    "p01.4": {
+     "text": "The city is known for its medieval cathedral and Renaissance university, as well as its high standard of living and advanced environmental practices."
+    },
+    "p01.5": {
+     "text": "The city is situated in the heart of the important wine-growing region of Baden and serves as the main tourist entry point to the scenic beauty of the Black Forest."
+    },
+    "p01.6": {
+     "text": "According to weather statistics, the city is the sunniest and warmest in Germany and held the record for the highest temperature in Germany from 2003 to 2015."
+    }
+   }
+  },
+  "q": {
+   "pid": "p01",
+   "target": "sv",
+   "units": {
+    "p01.title": {
+     "text": "Friburgo de Brisgovia"
+    },
+    "p01.0": {
+     "text": "Friburgo de Brisgovia (] ; Tysk: \"Friburg im Brisgau\" [ˈfʁiːb̥əɡ̊] ; Franska: \"Fribourg-en-Brisgau\") är en stad i Baden-Württemberg, Tyskland, med en befolkning på ungefär 220 000."
+    },
+    "p01.1": {
+     "text": "I västra delen av landet utvidgar den sig längs floden Dreisam, vid foten av Schlossberg."
+    },
+    "p01.2": {
+     "text": "Historiskt sett har staden fungerat som centrum för regionen Brisgovia i västgränserna av Schwarzwald i Höga Rins dal."
+    },
+    "p01.3": {
+     "text": "En berömd gammal tysk universitetsstad och archiepiskopssäte, Friburgo infogades i början av 1200-talet och utvecklades till ett viktigt handels-, intellektuellt och kyrkligt centrum i Höga Rins region."
+    },
+    "p01.4": {
+     "text": "Staden är känd för sin medeltida domkyrka och renässansens universitet, samt sin höga livskvalitet och avancerade miljömässiga praxis."
+    },
+    "p01.5": {
+     "text": "Staden ligger i centrum av den viktiga vinregionen Baden och fungerar som det huvudsakliga turistväsendet till Schwarzwaldens skogsmiljö."
+    },
+    "p01.6": {
+     "text": "Efter meteorologiska statistik är staden den varmaste och mest soliga i Tyskland och höll rekordet för högst temperatur i Tyskland från 2003 till 2015."
+    }
+   }
+  }
+ },
+ "5ab28a87554299449642c8ec": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "The Shallows"
+    },
+    "p04.0": {
+     "text": "The Shallows: What the Internet Is Doing to Our Brains, United Kingdom: A book published in 2010 by American journalist Nicholas G. Carr."
+    },
+    "p04.1": {
+     "text": "This book expands on the topics raised in \"Is Google Making Us Stupid?\"."
+    },
+    "p04.2": {
+     "text": "Carr's 2008 article in \"The Atlantic\" explores the effects of the internet on the mind."
+    },
+    "p04.3": {
+     "text": "The book claims that research shows \"online reading\" provides less comprehension than reading printed pages."
+    },
+    "p04.4": {
+     "text": "\"The Shallows\" was a finalist for the 2011 Pulitzer Prize in General Nonfiction."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "sv",
+   "units": {
+    "p04.title": {
+     "text": "De Shailoj"
+    },
+    "p04.0": {
+     "text": "द शैलोज़: व्हाट द इंटरनेट इज़ डूइंग टू आवर ब्रेन, यूनाइटेड किंगडम में द शैलोज़: हाउ द इंटरनेट इज़ चेंजिंग द वे वी थिंक, रीड एंड रिमेंबर के रूप में प्रकाशित, 2010 की एक किताब है जो अमेरिकी पत्रकार निकोलस जी. कैर द्वारा लिखी गई है।"
+    },
+    "p04.1": {
+     "text": "यह किताब \"इज़ गूगल मेकिंग अस स्टुपिड?\" में पहले उठाए गए विषयों पर विस्तार करती है।"
+    },
+    "p04.2": {
+     "text": "\", कैर का 2008 का निबंध \"द एटलांटिक\" में है, और इंटरनेट के मस्तिष्क पर प्रभावों की खोज करती है।"
+    },
+    "p04.3": {
+     "text": "यह किताब दावा करती है कि शोध से पता चलता है कि \"ऑनलाइन रीडिंग\" प्रिंटेड पेज पढ़ने की तुलना में कम समझ प्रदान करती है।"
+    },
+    "p04.4": {
+     "text": "\"द शैलोज़\" 2011 के पुलित्जर पुरस्कार के लिए सामान्य गैर-कथा में फाइनलिस्ट था।"
+    }
+   }
+  }
+ },
+ "5a8cc08455429941ae14deea": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Brianne Corrigan"
+    },
+    "p09.0": {
+     "text": "Brianne Corrigan (born May 30, 1965) is an Irish singer."
+    },
+    "p09.1": {
+     "text": "She was the first female singer of The Beautiful South from 1988 to 1992."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "sw",
+   "units": {
+    "p09.title": {
+     "text": "Brianà Corrigan"
+    },
+    "p09.0": {
+     "text": "Brianà Corrigan (jinsi ya kichwama 30 Maya 1965) ni muzikiari wa Uthu Airlish."
+    },
+    "p09.1": {
+     "text": "Waka ni muzikiari wa jina la wateja kwa ajili ya 1988 kwa 1992 kwa Jamii ya Mzikiya za Beautiful South."
+    }
+   }
+  }
+ },
+ "5a8333115542993344745feb": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Syndabockberget"
+    },
+    "p04.0": {
+     "text": "Scapegoat Mountain is a peak in the Scapegoat Wilderness in Lewis and Clark County, Montana, USA."
+    },
+    "p04.1": {
+     "text": "With an elevation of 9186 feet, Scapegoat Mountain is the 443rd highest summit in the state of Montana."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "sw",
+   "units": {
+    "p04.title": {
+     "text": "Syndabockberget"
+    },
+    "p04.0": {
+     "text": "Mwenge wa Syndabock ni njia kubwa katika Scapegoat Wilderness kwenye Lewis na Clark County, Montana, jumla ya kusini wa Amerika."
+    },
+    "p04.1": {
+     "text": "Na kuboreshi kwa 9186 fotu, Mwenge wa Syndabock ni mwenge wa kuboreshi 443 kwenye jumla ya mwenge wa Montana."
+    }
+   }
+  }
+ },
+ "5a88c4175542997e5c09a6ae": {
+  "en": {
+   "pid": "p03",
+   "target": "en",
+   "units": {
+    "p03.title": {
+     "text": "Big Ben"
+    },
+    "p03.0": {
+     "text": "Big Ben is the nickname of the Great Bell of the clock at the north end of the Palace of Westminster in London and is often extended to refer to both the clock and the clock tower."
+    },
+    "p03.1": {
+     "text": "This tower is officially called Elizabeth Tower and was renamed in 2012 to mark the Diamond Jubilee of Elizabeth II; previously, it was simply known as the Clock Tower."
+    }
+   }
+  },
+  "q": {
+   "pid": "p03",
+   "target": "sw",
+   "units": {
+    "p03.title": {
+     "text": "Big Ben"
+    },
+    "p03.0": {
+     "text": "Big Ben ni ubwe wa kichumi cha kichumi uliingi kwenye kikuu wa London kwenye pepe kusini za Cungwe ya Westminster na hii ni kujifunza kwa kila matumizi kwa kichumi na kichumi."
+    },
+    "p03.1": {
+     "text": "Kikuu hii inakusanya kwa kujifunza kama Thapeti Elizabeth kwa muda ya 2012 kwa kujifunza kwa mazingira ya Kimaridhidi ya Elizabeth II; kwa jirani, hii inajifunza kama Thapeti ya Kichumi."
+    }
+   }
+  }
+ },
+ "5a7768cb5542993569682d88": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Shri"
+    },
+    "p09.0": {
+     "text": "Sheeri (born August 18, 1985) is a Guatemalan Latin pop singer and songwriter."
+    },
+    "p09.1": {
+     "text": "She has recorded songs in Spanish and Italian, and has shared stages with international superstars such as Chayanne, Christian Castro, Manuel Mejias, Meggy Bosé, Enric Agell, Vicky Carr, and Alex Sentieix."
+    },
+    "p09.2": {
+     "text": "Two of her original creations (\"Amor es un fantasma\" and \"En la vida y para siempre\") were finalists in the John Lennon Songwriting Contest, which was held in New York City."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "sw",
+   "units": {
+    "p09.title": {
+     "text": "Sheri"
+    },
+    "p09.0": {
+     "text": "Sheri (juliusi 18 Oktoba 1985) ni muzikiyiano la Latin pop wa Gватамиلا na kisheria na maalum za nafasi."
+    },
+    "p09.1": {
+     "text": "Wana riridishwa nguvu katika jua la Hispano na Italia, na kusaidia kwa ajili ya nguvu kwenye miziki kwa jina la Chayanne, Cristian Castro, Manuel Mejias, Megh Beltoise, Enrique Iglesias, Wyclef Jean au Ricky Martin."
+    },
+    "p09.2": {
+     "text": "Ikiwa tukavya kwa ajili ya kawaida (\"Amor es un fantasma\" na \"En la vida y para siempre\") ni wateja wa finali katika sultani ya songwriting ya John Lennon, ambaye inaweza kujulikana kwa New York city."
+    }
+   }
+  }
+ },
+ "5ae628f55542995703ce8b32": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "Antonio Vivaldi"
+    },
+    "p07.0": {
+     "text": "Antonio Lucio Vivaldi (March 4, 1678 - July 28, 1741) was an Italian Baroque composer, violinist, teacher, and priest."
+    },
+    "p07.1": {
+     "text": "He was born in Venice and is recognized as one of the greatest Baroque composers, with his influence spreading throughout Europe during his lifetime."
+    },
+    "p07.2": {
+     "text": "He composed numerous instrumental concertos for violin and other instruments, sacred choral works, and over forty operas. His most well-known work is a set of violin concertos known as \"The Four Seasons.\""
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "sw",
+   "units": {
+    "p07.title": {
+     "text": "Antonio Vivaldi"
+    },
+    "p07.0": {
+     "text": "Antonio Lucio Vivaldi (4 March 1678 - 28 July 1741) ni mawazojumu wa baroko wa Italya, mawazojumu wa biro, mawasilishaji wa biro na mwalimu wa dini."
+    },
+    "p07.1": {
+     "text": "Wanaendea vijana vya Venetia na kwa jumla yake, Vivaldi ni kujulikana kama moja ya wengine wa mawazojumu wa baroko la kifedha kubwa, na maisha yake yaliyofanya kazi kwa kila ajili katika Eropaa."
+    },
+    "p07.2": {
+     "text": "Kuna kazi mawazo kwa biro kwa ajili ya mawasilishaji kwa biro na biashara biasharani mengine, kazi mawazo kwa chakula cha mawasilishaji na 40 mpya wa opera. Kazi mawazo yake yasiyozingatia ni kwenye mizizi kama \"The Four Seasons\" ambalo ni kwenye njia ya kawaida ya mawasilishaji wa biro."
+    }
+   }
+  }
+ },
+ "5ae6069c55429929b0807a67": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "FEMSA"
+    },
+    "p07.0": {
+     "text": "Fomento Económico Mexicano, S.A.B. de C.V., which operates as FEMSA, is a Mexican multinational beverage and retail sales company headquartered in Monterrey, Mexico."
+    },
+    "p07.1": {
+     "text": "It operates the largest independent Coca-Cola bottling network in the world and the largest convenience store chain in Mexico."
+    },
+    "p07.2": {
+     "text": "It is also the second-largest shareholder of Heineken International."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "th",
+   "units": {
+    "p07.title": {
+     "text": "ΦΕΜΣΑ"
+    },
+    "p07.0": {
+     "text": "Fomento Económico Mexicano, S.A.B. de C.V., ซึ่งดำเนินธุรกิจในชื่อ FEMSA, เป็นบริษัทเอกชนของเม็กซิโกที่มีธุรกิจด้านเครื่องดื่มและบรรจุภัณฑ์น้ำดื่ม มีสำนักงานใหญ่ที่เมืองเมอร์เรย์, เม็กซิโก"
+    },
+    "p07.1": {
+     "text": "ดำเนินธุรกิจกับกลุ่มการตลาด Coca-Cola ขนาดใหญ่ที่สุดในโลก และระบบเซเว่นอีเลฟเว่น (convenience store) ขนาดใหญ่ที่สุดในเม็กซิโก"
+    },
+    "p07.2": {
+     "text": "ยังเป็นผู้ถือหุ้นรายที่สองของ Heineken International อีกด้วย"
+    }
+   }
+  }
+ },
+ "5ac4f8705542995c82c4ad8d": {
+  "en": {
+   "pid": "p00",
+   "target": "en",
+   "units": {
+    "p00.title": {
+     "text": "Concentration Camp Mauthausen-Gusen"
+    },
+    "p00.0": {
+     "text": "The concentration camp Mauthausen–Gusen was the center of a group of large German concentration camps built around the villages of Mauthausen and Sankt Georgen an der Gusen (Gusen) in Upper Austria, about 20 km east of the city of Linz."
+    },
+    "p00.1": {
+     "text": "This camp operated since the Anschluss, when Austria was annexed to the Third German Reich at the beginning of 1938, until early May 1945, at the end of World War II."
+    },
+    "p00.2": {
+     "text": "Starting with one camp in Mauthausen, this complex grew over time and by summer 1940, Mauthausen had become one of the largest labor camp complexes in occupied Europe, with four main sub-camps in Mauthausen and nearby Gusen, as well as nearly 100 other sub-camps spread throughout Austria and southern Germany, which were directed from the headquarters in Mauthausen."
+    }
+   }
+  },
+  "q": {
+   "pid": "p00",
+   "target": "th",
+   "units": {
+    "p00.title": {
+     "text": "ค่ายกักกันมัทฮัวเซ่น-กัสเซน"
+    },
+    "p00.0": {
+     "text": "ค่ายกักกันมัทฮัวเซ่น–กัสเซนคือศูนย์กลางของกลุ่มค่ายกักกันใหญ่ในเยอรมนีที่ถูกสร้างขึ้นรอบเมืองมัทฮัวเซ่นและซันคิทจ์แอนด์ดอร์กัสเซน (กัสเซน) ในออสเตรียเหนือ ประมาณ 20 กิโลเมตรทางตะวันออกของเมืองลินซ์"
+    },
+    "p00.1": {
+     "text": "ค่ายนี้ดำเนินการตั้งแต่ช่วงเวลา Anschluss เมื่อออสเตรียถูกยึดเข้าสู่รัฐเยอรมันที่สามในช่วงต้นปี 1938 จนถึงต้นเดือนพฤษภาคม 1945 ณ ตอนท้ายสงครามโลกครั้งที่สอง"
+    },
+    "p00.2": {
+     "text": "เริ่มต้นด้วยค่ายเดียวที่มัทฮัวเซ่น ซับซ้อนนี้ได้พัฒนาขึ้นตามเวลา และในฤดูร้อนปี 1940 มัทฮัวเซ่นได้กลายเป็นหนึ่งในซับซ้อนค่ายแรงงานขนาดใหญ่ที่สำคัญที่สุดในยุโรปที่ถูกปกครองโดยเยอรมัน ด้วยค่ายย่อยหลัก 4 แห่งที่มัทฮัวเซ่นและกัสเซนใกล้เคียง รวมถึงเกือบ 100 ค่ายย่อยอื่นๆ ที่กระจายอยู่ทั่วออสเตรียและภาคใต้เยอรมัน ที่ควบคุมจากสำนักงานใหญ่ที่มัทฮัวเซ่น"
+    }
+   }
+  }
+ },
+ "5a85b2ac5542991dd0999e90": {
+  "en": {
+   "pid": "p01",
+   "target": "en",
+   "units": {
+    "p01.title": {
+     "text": "Kansas City Chiefs"
+    },
+    "p01.0": {
+     "text": "Kansas City Chiefs is an American professional football team based in Kansas City, Missouri."
+    },
+    "p01.1": {
+     "text": "The Chiefs compete in the National Football League (NFL) as a member of the American Football Conference (AFC) West."
+    },
+    "p01.2": {
+     "text": "This team was founded in 1960 as Dallas Texans by owner Lamar Hunt and was one of the founding members of the American Football League (AFL) (they are not related to the Dallas Texans of the NFL, which only played one season in 1952)."
+    },
+    "p01.3": {
+     "text": "In 1963, the team moved to Kansas City and adopted its current name."
+    },
+    "p01.4": {
+     "text": "The Chiefs joined the NFL as a result of the merger in 1970."
+    },
+    "p01.5": {
+     "text": "The value of this team is slightly less than one billion dollars."
+    }
+   }
+  },
+  "q": {
+   "pid": "p01",
+   "target": "th",
+   "units": {
+    "p01.title": {
+     "text": "เคาน์ตส์ซิตี้ ชิฟเวอร์ส"
+    },
+    "p01.0": {
+     "text": "ทีมเคาน์ตส์ซิตี้ ชิฟเวอร์สเป็นทีมฟุตบอลอาชีพอเมริกันที่ตั้งอยู่ในเคาน์ตส์ซิตี้ มิสซูรี"
+    },
+    "p01.1": {
+     "text": "ชิฟเวอร์สแข่งขันในลีกฟุตบอลแห่งชาติ (NFL) เป็นสมาชิกของคอนเฟรนซ์ฟุตบอลอเมริกัน (AFC) ฝ่ายตะวันตก"
+    },
+    "p01.2": {
+     "text": "ทีมนี้ถูกก่อตั้งในปี 1960 โดยนาย lamarr hank และเป็นหนึ่งในสมาชิกของลีกฟุตบอลอเมริกัน (AFL) (ไม่ได้เกี่ยวข้องกับทีมเดลลัส ทีคซันซ์ NFL ที่เล่นเพียงฤดูกาลเดียวในปี 1952)"
+    },
+    "p01.3": {
+     "text": "ในปี 1963 ทีมย้ายไปเคาน์ตส์ซิตี้และได้รับชื่อที่ใช้จนถึงปัจจุบัน"
+    },
+    "p01.4": {
+     "text": "ชิฟเวอร์สเข้าร่วมกับ NFL เป็นผลจากการรวมตัวในปี 1970"
+    },
+    "p01.5": {
+     "text": "ค่าของทีมมีน้อยกว่า 1 พันล้านดอลลาร์"
+    }
+   }
+  }
+ },
+ "5adebea1554299728e26c7b6": {
+  "en": {
+   "pid": "p08",
+   "target": "en",
+   "units": {
+    "p08.title": {
+     "text": "MTV Russia"
+    },
+    "p08.0": {
+     "text": "MTV Russia (Russian: MTV Россия) is a 24-hour music and general entertainment channel broadcasting in the Russian Federation."
+    },
+    "p08.1": {
+     "text": "The channel is operated by Prof Media under a license agreement from Viacom International Media Networks."
+    },
+    "p08.2": {
+     "text": "Since June 2013, VIMN Russia announced that it will take over the operation of the channel following the expiration of the agreement between the two media organizations."
+    },
+    "p08.3": {
+     "text": "VIMN Russia restarted the MTV Russia channel on October 1, 2013, and also provides services through mtv.ru."
+    }
+   }
+  },
+  "q": {
+   "pid": "p08",
+   "target": "th",
+   "units": {
+    "p08.title": {
+     "text": "MTV รัสเซีย"
+    },
+    "p08.0": {
+     "text": "MTV รัสเซีย (รัสเซีย: MTV Россия) เป็นช่องเพลงและบันเทิงทั่วไปที่ออกอากาศในรัสเซียฟีเดอเรชัน 24 ชั่วโมง"
+    },
+    "p08.1": {
+     "text": "ตามข้อตกลงลิสซีที่ได้รับจาก Viacom International Media Networks ช่องนี้ถูกบริหารโดย Prof Media"
+    },
+    "p08.2": {
+     "text": "ตั้งแต่เดือนมิถุนายน 2556, VIMN รัสเซียประกาศว่าจะดำเนินการช่องนี้หลังจากสิ้นสุดข้อตกลงระหว่างสององค์กรสื่อ"
+    },
+    "p08.3": {
+     "text": "VIMN รัสเซียเริ่มต้นช่อง MTV รัสเซียใหม่ในวันที่ 1 ตุลาคม 2556 และยังให้บริการผ่าน mtv.ru อีกด้วย"
+    }
+   }
+  }
+ },
+ "5ab91799554299753720f6ea": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Pon Stars UK"
+    },
+    "p09.0": {
+     "text": "Pon Stars UK is a British reality TV series based on real events, which began airing on the British History Channel on August 26, 2013."
+    },
+    "p09.1": {
+     "text": "This series was filmed in Sleaford, Lincolnshire, Wales, and narrates the daily activities of the Royal Family, portrayed by Mark Andrew Ming, Mark Lewis Hallin, Marko Peter Hallin, Simon Penworth, and Wai Ming."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "th",
+   "units": {
+    "p09.title": {
+     "text": "พอน เอสตาร์ส ยูเค"
+    },
+    "p09.0": {
+     "text": "พอน เอสตาร์ส ยูเค เป็นซีรีส์ทีวีที่พื้นฐานมาจากความจริงของอังกฤษ ซึ่งเริ่มต้นลงช่องไทยเชนของอังกฤษเมื่อวันที่ 26 สิงหาคม 2556"
+    },
+    "p09.1": {
+     "text": "ซีรีส์นี้ถ่ายทำที่ฟลัมไทน์เชอร์ในเวลส์ ณ ไซแลนด์ และเล่าเรื่องการใช้ชีวิตประจำวันของเรจอล พอน ซึ่งแสดงโดย มาร์ค อินดิโอ เมนนิง, มาร์ค ลิวอ์ ฮัลแลนด์, มาร์โค ปีเตอร์ ฮัลแลนด์, ไซมอน เพน วอร์ธ, และ วิค เมนนิง"
+    }
+   }
+  }
+ },
+ "5a7730015542994aec3b7210": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Robocalisse"
+    },
+    "p05.0": {
+     "text": "Robocalypse is a real-time strategy video game developed and published by Vogster Entertainment for the Nintendo DS portable console."
+    },
+    "p05.1": {
+     "text": "It was released only in North America."
+    },
+    "p05.2": {
+     "text": "It was created by Jay Lender and Micah Wright, former writers of \"The Angry Beavers\", \"SpongeBob SquarePants\", and \"Phineas and Ferb\"."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "tr",
+   "units": {
+    "p05.title": {
+     "text": "Robocalisse"
+    },
+    "p05.0": {
+     "text": "Robocalisse bir gerçek zamanlı strateji video oyunu olarak geliştirilmiş ve Nintendo DS consolu için Vogster Entertainment tarafından yayınlanmıştır."
+    },
+    "p05.1": {
+     "text": "Sadece Kuzey Amerika'da yayınlanmıştır."
+    },
+    "p05.2": {
+     "text": "Jay Lender ve Micah Wright tarafından oluşturulmuştur. Bu二人翻译得不好，请继续用英文回答。"
+    }
+   }
+  }
+ },
+ "5a7cff5755429907fabef09d": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Gauntlu John"
+    },
+    "p04.0": {
+     "text": "Lancaster Duke John of Gaunt (6 March 1340 - 3 February 1399) was an English nobleman and a member of the House of Plantagenet, and he was the third surviving son of King Edward III and Hainault's Philippa."
+    },
+    "p04.1": {
+     "text": "The reason he is known as \"John of Gaunt\" is because he was born in Ghent, which has been translated to \"Gaunt\" in English."
+    },
+    "p04.2": {
+     "text": "When his popularity declined in later years, malicious rumors and taunts about him being the son of a small town in Ghent spread, perhaps because he was not present at his father's birth."
+    },
+    "p04.3": {
+     "text": "This story always enraged him."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "tr",
+   "units": {
+    "p04.title": {
+     "text": "Gauntlu John"
+    },
+    "p04.0": {
+     "text": "Lancaster Dükü John of Gaunt (6 Mart 1340 - 3 Şubat 1399), İngiliz bir soylu ve Plantagenet Hanesi üyesiydi, İngiltere Kralı III. Edward ile Hainault'lu Philippa'nın hayatta kalan beş oğlundan üçüncüsüydü.  "
+    },
+    "p04.1": {
+     "text": "\"John of Gaunt\" olarak anılmasının sebebi, Gent'te doğmuş olmasıdır, bu da İngilizceye \"Gaunt\" olarak çevrilmiştir.  "
+    },
+    "p04.2": {
+     "text": "Hayatının ilerleyen dönemlerinde popülerliği azaldığında, aslında bir Gent kasabası kasabının oğlu olduğuna dair kötü niyetli söylentiler ve alaylar yayıldı, belki de III. Edward'ın doğumda bulunmamasından dolayı.  "
+    },
+    "p04.3": {
+     "text": "Bu hikaye her zaman onu öfkeye sürükledi.  "
+    }
+   }
+  }
+ },
+ "5ac5188255429924173fb5a3": {
+  "en": {
+   "pid": "p06",
+   "target": "en",
+   "units": {
+    "p06.title": {
+     "text": "Bet365"
+    },
+    "p06.0": {
+     "text": "Bet365 Group Ltd (stilizzato as \"bet365\") is a gambling company headquartered in the United Kingdom."
+    },
+    "p06.1": {
+     "text": "Bet365 is one of the leading online gambling groups in the world with over 19 million customers in nearly 200 countries."
+    },
+    "p06.2": {
+     "text": "The Group employs over 3,000 people and is the largest private employer in the city of Stoke-on-Trent."
+    }
+   }
+  },
+  "q": {
+   "pid": "p06",
+   "target": "tr",
+   "units": {
+    "p06.title": {
+     "text": "Bet365"
+    },
+    "p06.0": {
+     "text": "Bet365 Grubu Ltd (resmi olarak \"bet365\" olarak stilize edilmiş) Birleşik Krallık merkezli bir kumar şirketidır."
+    },
+    "p06.1": {
+     "text": "Bet365 dünyanın en büyük çevrimiçi kumar gruplarından biri ve neredeyse iki yüz ülkede 19 milyondan fazla müşteriye sahiptir."
+    },
+    "p06.2": {
+     "text": "Grubu 3.000'den fazla çalışanı olan Bet365, Stoke-on-Trent'deki en büyük özel işvereni olup durumda."
+    }
+   }
+  }
+ },
+ "5ae347fb5542992e3233c368": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Chuck Schumer"
+    },
+    "p05.0": {
+     "text": "Charles Ellis Schumer (born November 23, 1950) is an American politician and a member of the United States Senate from New York, and a member of the Democratic Party."
+    },
+    "p05.1": {
+     "text": "He was first elected in 1998, defeating Republican incumbent Al D'Amato by 55% to 44%."
+    },
+    "p05.2": {
+     "text": "Schumer was re-elected in 2004 with 71% of the vote, in 2010 with 66%, and in 2016 with 70%."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "tr",
+   "units": {
+    "p05.title": {
+     "text": "Şakşu Şumer"
+    },
+    "p05.0": {
+     "text": "Şarls Elliss Şumer (23 Kasım 1950 doğdu) Amerikan siyasetçisidir ve New York'tan ABD Senatörü ve Demokrat Parti üyesidir."
+    },
+    "p05.1": {
+     "text": "1998 yılında ilk kez seçilmiştir. O, üç dönem görevdeki Republikan partisi adayı Al Damarato'yu 55% ile 44% puanla mağlup etmiştir."
+    },
+    "p05.2": {
+     "text": "Şumer, 2004 yılında 71% oy alarak yeniden seçilmiştir. 2010'da ise 66% ile, 2016'da da 70% oy oranı ile yeniden seçilmiştir."
+    }
+   }
+  }
+ },
+ "5ac01bb8554299012d1db5a6": {
+  "en": {
+   "pid": "p01",
+   "target": "en",
+   "units": {
+    "p01.title": {
+     "text": "Episode 8 (Twin Peaks)"
+    },
+    "p01.0": {
+     "text": "\"Episode 8\", also known as \"May the Giant Be With You\", is the first episode of the second season of the American mystery television series \"Twin Peaks\"."
+    },
+    "p01.1": {
+     "text": "The episode was written by the series co-creators David Lynch and Mark Frost and directed by Lynch."
+    },
+    "p01.2": {
+     "text": "It features the series regulars Kyle MacLachlan, Michael Ontkean, Ray Wise, and Richard Beymer; as well as guest stars Grace Zabriskie as Sarah Palmer, Chris Mulkey as Hank Jennings, Miguel Ferrer as Albert Rosenfield, Don S. Davis as Major Garland Briggs, and Victoria Catlin as Blackie O'Reilly."
+    }
+   }
+  },
+  "q": {
+   "pid": "p01",
+   "target": "tr",
+   "units": {
+    "p01.title": {
+     "text": "Bölüm 8 (Twin Peaks)"
+    },
+    "p01.0": {
+     "text": "\"Bölüm 8\", aynı zamanda \"Büyük Adam ile Birlikte Olun\" olarak da bilinen, Amerikan gizleme dizisi Twin Peaks'in ikinci sezonunun ilk bölümüdür."
+    },
+    "p01.1": {
+     "text": "Dizi bölümünü David Lynch ve Mark Frost tarafından yazmış ve Lynch tarafından yönetmiştir."
+    },
+    "p01.2": {
+     "text": "Bölümde Kyle MacLachlan, Michael Ontkean, Ray Wise ve Richard Beymer gibi dizinin eski oyuncuları; ayrıca Grace Zabriskie'le Sarah Palmer, Chris Mulkey'le Hank Jennings, Miguel Ferrer'le Albert Rosenfield, Don S. Davis'le Major Garland Briggs ve Victoria Catlin'le Blackie O'Reilly gibi davetli oyuncular görünmektedir."
+    }
+   }
+  }
+ },
+ "5a8f53ad5542992414482a50": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "442. Infantry Regiment (United States)"
+    },
+    "p04.0": {
+     "text": "The 442nd Infantry Regiment is a infantry regiment belonging to the United States Army, part of the Army Reserves."
+    },
+    "p04.1": {
+     "text": "The regiment was a combat unit composed almost entirely of American soldiers of Japanese descent who fought in World War II (mostly from Hawaii)."
+    },
+    "p04.2": {
+     "text": "Most of the mainland Japanese Americans were interned in collection camps within the United States."
+    },
+    "p04.3": {
+     "text": "Formed in 1944, the regiment fought primarily in Europe during World War II, particularly in Italy, southern France, and Germany."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "ur",
+   "units": {
+    "p04.title": {
+     "text": "442. پیادہ ارکانہ (امریکا بنگلادشی)"
+    },
+    "p04.0": {
+     "text": "442. ارکانہ جنگی فوج، امریکا بنگلادشی فوج کے ذریعہ ہونے والے ایک پیادہ ارکانہ ہے، ایمناں کے ایک حصہ ہے۔"
+    },
+    "p04.1": {
+     "text": "ارکانہ، II. دنیا جنگ میں جنگ کرتا تھا، اور اس میں امریکی عسكري کوئی مسلکی کچھ نہیں تھے، ایک جنگی تیم تھا (بہت سے کچھ هائیوی سے)۔"
+    },
+    "p04.2": {
+     "text": "اصل میں، آئینے کے بہت سے جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جنگی جن"
+    },
+    "p04.3": {
+     "text": "1944'te başlayan alay, II. Dünya Savaşı sırasında esas olarak Avrupa'da, özellikle İtalya, güney Fransa ve Almanya'da savaştı.  "
+    }
+   }
+  }
+ },
+ "5a7b55375542995eb53be91f": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Atlanta Hawks Season 1994–95"
+    },
+    "p05.0": {
+     "text": "The 1994–95 NBA season was the 46th season of the Hawks in the National Basketball Association and the 27th season in Atlanta."
+    },
+    "p05.1": {
+     "text": "During the off-season, the Hawks acquired Ken Norman from the Milwaukee Bucks and Tyrone Corbin from the Utah Jazz."
+    },
+    "p05.2": {
+     "text": "At the beginning of the season, they traded Kevin Willis to the Miami Heat for Steve Smith and Grant Long after their first two games."
+    },
+    "p05.3": {
+     "text": "Without Dominique Wilkins, who signed with the Boston Celtics during the off-season, the Hawks struggled, losing their first four games and having a record of 12–19 on January 4."
+    },
+    "p05.4": {
+     "text": "Nevertheless, Lenny Wilkens entered history as the most successful coach in NBA history, surpassing Red Auerbach on January 6 with 939 wins, defeating the Washington Bullets 112–90."
+    },
+    "p05.5": {
+     "text": "The Hawks won seven of their last ten games, finishing fifth in the Central Division with a mediocre record of 42–40, while Mookie Blaylock became the team leader in points, assists, steals, and three-pointers."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "ur",
+   "units": {
+    "p05.title": {
+     "text": "اتلانتا هکس 1994-95 کی سیزون"
+    },
+    "p05.0": {
+     "text": "1994-95 میں نبا کی سیزون 46ویں سیزون تھی اتلانتا هکس کی نبا میں اور 27ویں سیزون اتلانتا میں۔"
+    },
+    "p05.1": {
+     "text": "میوزیونے میں اتلانتا هکس نے میلوکی میں بکس کے کین نورمن کو لے آیا اور یوتا جیز سے تایرون کوربن کو لے آیا۔"
+    },
+    "p05.2": {
+     "text": "سیزون کے اوپر انہوں نے کیوین ویلیس کو میئیمی هیٹ میں بدل کر استفیس سیمپر اور گرنت لانگ کو لے آیا۔"
+    },
+    "p05.3": {
+     "text": "دونوں اولین دو بازیوں کے بعد دومین ڈیموکینس، جس نے میوزیونے میں قرارداد کیا، اتلانتا کی سادگی سے مواجهہ کرتے رہے، پہلی چار بازیوں میں خورشتی کرکے اور 4 جانवار 19 کو 12-19 کے رکارڈ سے پہنچے۔"
+    },
+    "p05.4": {
+     "text": "یہ ہی نہیں، لنی نیلکنس نے تاریخ کی تاریخ میں پہنچا، نبا کے سب سے موفق مربی بن کر ریڈ اور اوربہا کو 6 جانвар 19 سے 939 فائٹنگز میں گرفتار ہوئے، 112-90 کے سکور سے وشینگٹن بلیٹس کے خلاف بازی کرتے ہوئے۔"
+    },
+    "p05.5": {
+     "text": "اتلانتا نے آخری دس بازیوں میں 7 فائٹنگز کرکے پہلے میں پہنچا، وسطی اتحاد کے ڈیویژن میں پہلے میں پہنچا، اور موکی بلیکول کی ٹیم کے سب سے زیادہ پلیرز، ایسیس، کینٹیکس اور ثالث گرڈ پلیرز بن گیا۔"
+    }
+   }
+  }
+ },
+ "5a903b7255429933b8a204ae": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Mary Harron"
+    },
+    "p05.0": {
+     "text": "Mary Harron (born January 12, 1953) is a Canadian film director and screenwriter who is best known for her socially conscious independent films such as \"I Shot Andy Warhol\", \"American Psycho\", and \"The Notorious Bettie Page\"."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "ur",
+   "units": {
+    "p05.title": {
+     "text": "ماری هارون"
+    },
+    "p05.0": {
+     "text": "ماری هارون (12 جانوری 1953ء کو پیدا ہوئی) ایک کینادیسی فلم ریگنسریٹر اور نویں تھی جس کی سب سے زیادہ مشہور تھی اس کے اجتماعی واعظ یونائٹڈ فلمیں جیسے \"ایم آئی شوٹ اندی وارول\"، \"امیکی پیسو\" اور \"ٹیئریورٹیو بیٹی پیج\" کے لیے۔"
+    }
+   }
+  }
+ },
+ "5a7f40de5542992e7d278cc8": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Rick Ducommun"
+    },
+    "p04.0": {
+     "text": "Richard \"Rick\" Ducommun (July 3, 1952 – June 12, 2015) was a Canadian actor, comedian, and writer who appeared in films and television shows."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "ur",
+   "units": {
+    "p04.title": {
+     "text": "ریک دوکمون"
+    },
+    "p04.0": {
+     "text": "ریچارد \"ریک\" دوکمون (3 جولائی، 1952 – 12 جون، 2015) کینیڈا کے ایک بازیکار، کامیاب بازیکار اور ناگاری کار تھے، جنہوں نے فلموں اور تلویزیون میں آپکار کیا تھی۔"
+    }
+   }
+  }
+ },
+ "5a7fb7985542994857a767d2": {
+  "en": {
+   "pid": "p08",
+   "target": "en",
+   "units": {
+    "p08.title": {
+     "text": "Claudio López (footballer)"
+    },
+    "p08.0": {
+     "text": "Claudio Javier López (], born on July 17, 1974) is an emeritus Argentine footballer who played as an attacker."
+    }
+   }
+  },
+  "q": {
+   "pid": "p08",
+   "target": "ur",
+   "units": {
+    "p08.title": {
+     "text": "کلادیو لوبپی (پیلاکر)"
+    },
+    "p08.0": {
+     "text": "کلادیو جاوید لوبپی (], 17 ژولائی 1974 کو پیدا ہوا) ایک سابق آرگنٹینی کے پیلاکر ہے، جس نے ناپاں پوزیشن پر کھیلا۔"
+    }
+   }
+  }
+ },
+ "5ae358c05542990afbd1e10f": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "The 1972 Massacre in Lithuania"
+    },
+    "p07.0": {
+     "text": "The 1972 massacre in the Lithuanian SSR, also known as the Kaunas事件，我需要你将这段文本翻译成英文。请保留所有专有名词、数字、日期和确切事实不变。格式上，标题需要保持不变，每个句子独占一行，行首以数字加圆括号的方式呈现，译文紧随其后。注意不要解释或添加任何额外信息，直接进行翻译即可。"
+    },
+    "p07.1": {
+     "text": "在此过程中，年轻犯人被关押在Kaunas的Laisvės alėja街道上，直到5月19日，在此期间他们遭受了酷刑。"
+    },
+    "p07.2": {
+     "text": "Kama matokeo, maelfu ya waandamanaji vijana walikusanyika katika mtaa wa katikati wa Kaunas, Laisvės alėja katika maandamano ya kupinga serikali yaliyodumu kuanzia tarehe 18 Mei hadi tarehe 19.  "
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "vi",
+   "units": {
+    "p07.title": {
+     "text": "Machafuko ya 1972 nchini Lithuania"
+    },
+    "p07.0": {
+     "text": "Machafuko ya 1972 katika SSR ya Lithuania, mara nyingine yanaitwa Mchango wa Kaunas, yalitokea tarehe 18-19 Mei, 1972, katika Kaunas, Lithuania, Umoja wa Kisovyeti."
+    },
+    "p07.1": {
+     "text": "Yalianzishwa na kujichoma kwa mwanafunzi mwenye umri wa miaka 19 aitwaye Romas Kalanta na marufuku ya kushiriki katika mazishi ya Kalanta na maafisa."
+    },
+    "p07.2": {
+     "text": "Kama matokeo, maelfu ya waandamanaji vijana walikusanyika katika mtaa wa katikati wa Kaunas, Laisvės alėja katika maandamano ya kupinga serikali yaliyodumu kuanzia tarehe 18 Mei hadi tarehe 19."
+    }
+   }
+  }
+ },
+ "5ab7f78f5542991d322237e6": {
+  "en": {
+   "pid": "p02",
+   "target": "en",
+   "units": {
+    "p02.title": {
+     "text": "Les Simpson (season 15)"
+    },
+    "p02.0": {
+     "text": "The fifteenth season of \"The Simpsons\" began on Sunday, November 2, 2003, with \"Treehouse of Horror XIV\"."
+    }
+   }
+  },
+  "q": {
+   "pid": "p02",
+   "target": "vi",
+   "units": {
+    "p02.title": {
+     "text": "Les Simpson (saison 15)"
+    },
+    "p02.0": {
+     "text": "Mùa thứ 15 của \"Les Simpson\" đã bắt đầu vào Chủ nhật ngày 2 tháng 11 năm 2003, với \"Treehouse of Horror XIV\"."
+    }
+   }
+  }
+ },
+ "5ae55d1e55429960a22e02cb": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Graham Norton"
+    },
+    "p05.0": {
+     "text": "Graham Walker (born April 4, 1963), known as Graham Norton, is an Irish television and radio host, DJ, comedian, actor, and writer."
+    },
+    "p05.1": {
+     "text": "He has won five BAFTA Television Awards for his comedy talk show \"The Graham Norton Show\"."
+    },
+    "p05.2": {
+     "text": "It was previously broadcast on BBC Two, but in 2010, he took over the prestigious Friday night slot from \"Jonathan Ross\" on BBC One."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "vi",
+   "units": {
+    "p05.title": {
+     "text": "グレアム・ノートン"
+    },
+    "p05.0": {
+     "text": "Grahanam Walker (sinh ngày 4 tháng 4 năm 1963), thường được gọi là Graham Norton, là một người dẫn chương trình truyền hình và phát thanh, DJ, diễn viên hài, diễn viên và tác giả của Ireland."
+    },
+    "p05.1": {
+     "text": "Anh đã giành chiến thắng 5 giải BAFTA Television cho chương trình hài nói chuyện \"The Graham Norton Show\"."
+    },
+    "p05.2": {
+     "text": "Trước đây, nó được phát sóng trên BBC Two, nhưng từ năm 2010, anh đã kế thừa khung thời gian tối thứ Sáu hàng tuần từ chương trình \"Jonathan Ross Show\" trên BBC One."
+    }
+   }
+  }
+ },
+ "5abe79c755429976d4830b2a": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Constantine XI Palaiologos"
+    },
+    "p04.0": {
+     "text": "Constantine XI Dragases Palaiologos, translated to Latin as Palaeologus (Born: Κωνσταντῖνος ΙΑ' Δραγάσης Παλαιολόγος, \"Kōnstantinos XI Dragasēs Palaiologos\", Serbian: Константин XI Драгаш Палеолог, \"Konstantin XI Dragaš Paleolog\"; 8 February 1405 – 29 May 1453) was the last emperor of Byzantium, bearing the family name Palaiologos from 1449 until his death during the fall of Constantinople."
+    },
+    "p04.1": {
+     "text": "After his death, he became a figure in Greek mythology known as \"The Emperor Constantine\" and was credited with saving the world and Constantinople from the Ottomans."
+    },
+    "p04.2": {
+     "text": "His reign marked the end of the Eastern Roman Empire, which had been trying to recover its territories in Asia since 977 after the fall of the Byzantine Empire to the Ottomans."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "vi",
+   "units": {
+    "p04.title": {
+     "text": "Konstantino XI Palaiologos"
+    },
+    "p04.0": {
+     "text": "Konstantinos XI Dragases Palaiologos, aliyetafsiriwa kwa Kilatini kama Palaeologus (Kigiriki: Κωνσταντῖνος ΙΑ' Δραγάσης Παλαιολόγος, \"Kōnstantinos XI Dragasēs Palaiologos\", Kiserbia: Константин XI Драгаш Палеолог, \"Konstantin XI Dragaš Paleolog\"; 8 Februari 1405 – 29 Mei 1453) alikuwa mfalme wa mwisho wa Byzantine, akitawala kama mwanachama wa nasaba ya Palaiologos kuanzia 1449 hadi kifo chake kwenye vita wakati wa kuanguka kwa Konstantinopoli."
+    },
+    "p04.1": {
+     "text": "Baada ya kifo chake, alikua mtu wa hadithi katika hadithi za Kigiriki kama \"Mfalme wa Marumaru\" ambaye angeamka na kurejesha Ufalme na Konstantinopoli kutoka kwa Waturuki."
+    },
+    "p04.2": {
+     "text": "Kifo chake kilihitimisha Ufalme wa Kirumi, ambao ulikuwa unaendelea Mashariki kwa miaka 977 baada ya kuanguka kwa Ufalme wa Kirumi wa Magharibi."
+    }
+   }
+  }
+ },
+ "5a88a35c554299206df2b316": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "British Overseas Territories"
+    },
+    "p04.0": {
+     "text": "The 14 British Overseas Territories (BOT) are territories under the jurisdiction and sovereignty of the United Kingdom."
+    },
+    "p04.1": {
+     "text": "They are parts of the British Empire that have not been granted independence or voted to remain British territories."
+    },
+    "p04.2": {
+     "text": "These territories are not part of the United Kingdom and, with the exception of Gibraltar, are not part of the European Union."
+    },
+    "p04.3": {
+     "text": "Most inhabited territories are internally autonomous, with the United Kingdom maintaining responsibility for defense and foreign relations."
+    },
+    "p04.4": {
+     "text": "The remainder is either uninhabited or has a transient population of military or scientific personnel."
+    },
+    "p04.5": {
+     "text": "They share the British monarch (Elizabeth II) as their head of state."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "vi",
+   "units": {
+    "p04.title": {
+     "text": "Các Đảo Thuộc Ô Quyền Anh Quốc"
+    },
+    "p04.0": {
+     "text": "Có 14 Đảo Thuộc Ô Quyền Anh Quốc (BOT) là các khu vực nằm dưới quyền quản lý và chủ quyền của Vương quốc Anh."
+    },
+    "p04.1": {
+     "text": "Chúng là phần của Đế chế Anh không được độc lập hay bỏ phiếu để trở thành các khu vực Anh Quốc."
+    },
+    "p04.2": {
+     "text": "Những khu vực này không thuộc Vương quốc Anh và ngoại trừ Gibraltar, chúng cũng không thuộc Liên minh châu Âu."
+    },
+    "p04.3": {
+     "text": "Phần lớn các khu vực có người ở tự trị nội bộ, với Vương quốc Anh giữ trách nhiệm về quốc phòng và quan hệ quốc tế."
+    },
+    "p04.4": {
+     "text": "Phần còn lại hoặc hoang vắng hoặc có dân số lưu động là nhân viên quân sự hoặc khoa học."
+    },
+    "p04.5": {
+     "text": "Họ chia sẻ vị vua Anh (Elizabeth II) làm lãnh đạo nhà nước."
+    }
+   }
+  }
+ },
+ "5a89d36e554299515336132a": {
+  "en": {
+   "pid": "p03",
+   "target": "en",
+   "units": {
+    "p03.title": {
+     "text": "Quadrophenia (film)"
+    },
+    "p03.0": {
+     "text": "Quadrophenia is a British dramatic film from 1979, loosely based on the 1973 rock opera of the same name by the band The Who."
+    },
+    "p03.1": {
+     "text": "It was directed by Franc Roddam in his debut as a feature film director."
+    },
+    "p03.2": {
+     "text": "Unlike the adaptation of \"Tommy,\" \"Quadrophenia\" is not a musical film, and the band does not appear live in the movie."
+    }
+   }
+  },
+  "q": {
+   "pid": "p03",
+   "target": "zh",
+   "units": {
+    "p03.title": {
+     "text": "四分音符（电影）"
+    },
+    "p03.0": {
+     "text": "四分音符是一部1979年的英国戏剧电影，大致基于1973年同名摇滚歌剧乐队The Who的作品。"
+    },
+    "p03.1": {
+     "text": "该片由Franc Roddam执导，这是他首次执导长片。"
+    },
+    "p03.2": {
+     "text": "与《汤米》的改编不同，“四分音符”并不是一部音乐电影，乐队也没有在电影中现场演出。"
+    }
+   }
+  }
+ },
+ "5a8782f25542996e4f308818": {
+  "en": {
+   "pid": "p05",
+   "target": "en",
+   "units": {
+    "p05.title": {
+     "text": "Come On Together"
+    },
+    "p05.0": {
+     "text": "\"'Come On Together' is a song by The Beatles written mainly by John Lennon and credited to Lennon-McCartney.\""
+    },
+    "p05.1": {
+     "text": "The song is the opening track on the album 'Abbey Road' and was also released as a single associated with 'Something'."
+    },
+    "p05.2": {
+     "text": "The song reached number one on the charts in the United States and peaked at fourth place in the United Kingdom."
+    }
+   }
+  },
+  "q": {
+   "pid": "p05",
+   "target": "zh",
+   "units": {
+    "p05.title": {
+     "text": "来吧，一起"
+    },
+    "p05.0": {
+     "text": "“来吧，一起”是一首披头士乐队的歌曲，主要由约翰·列侬创作，并归功于列侬-麦卡特尼。"
+    },
+    "p05.1": {
+     "text": "这首歌是专辑“佩珀军士的孤独心脏乐队”的开场曲，也被作为与“某些东西”相关的单曲发行。"
+    },
+    "p05.2": {
+     "text": "这首歌在美国达到了排行榜的顶端，在英国则达到了第四名。"
+    }
+   }
+  }
+ },
+ "5abc8d00554299700f9d78fd": {
+  "en": {
+   "pid": "p09",
+   "target": "en",
+   "units": {
+    "p09.title": {
+     "text": "Murwillumbah"
+    },
+    "p09.0": {
+     "text": "Murwillumbah is a city in the northeast of New South Wales, Australia, in the Tweed municipality, on the banks of the Tweed River, 848 km northeast of Sydney, 13 km south of the border with Queensland, and 132 km south of Brisbane."
+    },
+    "p09.1": {
+     "text": "In the 2011 census, Murwillumbah had a population of 8,523 people."
+    },
+    "p09.2": {
+     "text": "The name of the city is often abbreviated as M'bah or Murbah."
+    }
+   }
+  },
+  "q": {
+   "pid": "p09",
+   "target": "zh",
+   "units": {
+    "p09.title": {
+     "text": "墨尔威伦巴"
+    },
+    "p09.0": {
+     "text": "墨尔威伦巴是澳大利亚新南威尔士州东北部的一个城市，位于塔威德市政区内，坐落在塔威德河畔，距离悉尼市东北848公里，距离昆士兰州边界以南13公里，距离布里斯班以南132公里。"
+    },
+    "p09.1": {
+     "text": "在2011年人口普查中，墨尔威伦巴的人口为8,523人。"
+    },
+    "p09.2": {
+     "text": "这座城市的名称通常缩写为M'bah或Murbah。"
+    }
+   }
+  }
+ },
+ "5abbdf8055429931dba145bb": {
+  "en": {
+   "pid": "p07",
+   "target": "en",
+   "units": {
+    "p07.title": {
+     "text": "Norman Reedus"
+    },
+    "p07.0": {
+     "text": "Norman Mark Reedus (born on January 6, 1969) is an American actor and model, best known for his role as Daryl Dixon in the AMC drama-horror series \"The Walking Dead,\" and as Murphy MacManus in \"The Boondock Saints.\""
+    },
+    "p07.1": {
+     "text": "He has also appeared in numerous films, made appearances and created various videos, provided voiceovers for video games, and served as a model for various designers (particularly Prada in the 1990s)."
+    }
+   }
+  },
+  "q": {
+   "pid": "p07",
+   "target": "zh",
+   "units": {
+    "p07.title": {
+     "text": "布兰登·诺曼·瑞杜斯"
+    },
+    "p07.0": {
+     "text": "布兰登·诺曼·瑞杜斯（生于1969年1月6日）是一位美国演员和模特，因在AMC电视剧《行尸走肉》中饰演戴尔·迪克逊而闻名，并且在《邦德神父兄弟》中饰演墨菲·麦曼斯而为人所知。"
+    },
+    "p07.1": {
+     "text": "他还出演过多部电影，在多个视频中出现并创作了多个视频，为电子游戏配音，并为多位设计师做过模特（特别是在90年代为普拉达做模特）。"
+    }
+   }
+  }
+ },
+ "5ab31adc554299233954ff0a": {
+  "en": {
+   "pid": "p04",
+   "target": "en",
+   "units": {
+    "p04.title": {
+     "text": "Boudougate"
+    },
+    "p04.0": {
+     "text": "Boudougate is a political scandal in Argentina involving Vice President Amado Boudou and the printing company Ciccone Calcográfica."
+    },
+    "p04.1": {
+     "text": "The Argentine Federal Tax Administration (AFIP) requested the bankruptcy of Ciccone in July 2010; but AFIP reversed its decision on September 24, 2010, and canceled the bankruptcy request."
+    },
+    "p04.2": {
+     "text": "A shell company called \"Old Fund\" represented by Alejandro Vandenbroele gave Ciccone 2.3 million pesos; as a result, Vandenbroele became the president of this organization."
+    },
+    "p04.3": {
+     "text": "Boudou, who was then serving as Minister of Economy, directed AFIP to grant Ciccone a special extension to re-finance its debt."
+    },
+    "p04.4": {
+     "text": "Boudou denied any relationship with Vandenbroele or even knowing about him, but it was later confirmed that Vandenbroele had paid rent and cable TV bills for an apartment belonging to Boudou."
+    }
+   }
+  },
+  "q": {
+   "pid": "p04",
+   "target": "zh",
+   "units": {
+    "p04.title": {
+     "text": "布杜Gate"
+    },
+    "p04.0": {
+     "text": "布杜Gate是阿根廷的一起政治丑闻，涉及副总统阿马多·布杜和印刷公司Ciccone Calcográfica。"
+    },
+    "p04.1": {
+     "text": "阿根廷税务局AFIP在2010年7月要求Ciccone破产；但AFIP于2010年9月24日撤销了这一决定并取消了破产要求。"
+    },
+    "p04.2": {
+     "text": "一家名为“旧基金”的壳公司由Alejandro Vandenbroele代表，向Ciccone提供了230万比索；Vandenbroele因此成为该组织的主席。"
+    },
+    "p04.3": {
+     "text": "当时担任经济部长的布杜指示税务局为Ciccone提供特别延期偿还债务的时间。"
+    },
+    "p04.4": {
+     "text": "布杜否认与Vandenbroele有任何关系，甚至不知道他，但后来证实Vandenbroele曾支付了属于布杜的一套公寓的租金和有线电视账单。"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1221 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>证据译向与预算</title>
+  <style>
+:root {
+  color-scheme: light;
+  --sheet: #fff;
+  --header: #e8f2f3;
+  --wash: #f2f7f8;
+  --ink: #203438;
+  --muted: #516269;
+  --line: #cbd7db;
+  --fine: #e1e9eb;
+  --accent: #b63f33;
+  --accent-ink: #982f26;
+  --accent-wash: #fff1ef;
+  --green: #246451;
+  --green-wash: #ebf6f1;
+  --sans: "Instrument Sans", "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --serif: "Instrument Serif", "Noto Serif SC", "Songti SC", SimSun, serif;
+  --mono: "IBM Plex Mono", Consolas, ui-monospace, monospace;
+  font: 16px/1.6 var(--sans);
+  color: var(--ink);
+  background: var(--sheet);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+h1, h2, h3, h4, p, dl, dd { margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+button, select { cursor: pointer; }
+button:disabled { cursor: default; }
+button, select, summary { transition: background-color .16s ease, border-color .16s ease, color .16s ease; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { color: var(--ink); background: #cfe7e9; }
+
+.masthead { background: var(--header); border-bottom: 1px solid var(--line); }
+
+.masthead-inner, .workspace, .tour-inner {
+  width: min(100% - 72px, 1264px);
+  margin-inline: auto;
+}
+
+.masthead-inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 32px;
+  min-height: 75px;
+}
+
+.wordmark {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font: 700 clamp(18px, 2vw, 24px)/1.25 var(--serif);
+  white-space: nowrap;
+}
+
+.wordmark-icon {
+  position: relative;
+  width: 27px;
+  height: 31px;
+  border: 1px solid currentColor;
+  background: linear-gradient(currentColor, currentColor) 6px 10px / 12px 1px no-repeat,
+              linear-gradient(currentColor, currentColor) 6px 16px / 9px 1px no-repeat;
+  transform: rotate(-6deg);
+}
+
+.wordmark-icon::after {
+  content: "";
+  position: absolute;
+  right: -3px;
+  bottom: 3px;
+  width: 9px;
+  height: 9px;
+  background: var(--accent);
+  border: 2px solid var(--header);
+}
+
+.tabs { display: flex; align-self: stretch; gap: 24px; }
+.tabs button {
+  position: relative;
+  min-height: 46px;
+  padding: 0 12px;
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.tabs button[aria-selected="true"] { color: var(--ink); }
+.tabs button[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 7px 0;
+  height: 4px;
+  background: var(--accent);
+}
+.tabs button:hover { color: var(--accent-ink); background: #ffffff80; }
+.masthead :focus-visible { outline-offset: 1px; }
+
+.tour-start {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px;
+  min-height: 40px;
+  border: 1px solid #9fafb5;
+  background: var(--sheet);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.tour-start:hover, .tour-start[aria-expanded="true"] { border-color: var(--accent); color: var(--accent-ink); }
+.play-icon {
+  width: 0;
+  height: 0;
+  border: solid transparent;
+  border-width: 5px 0 5px 8px;
+  border-left-color: var(--accent);
+}
+
+.tour {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  background: var(--wash);
+  border-bottom: 1px solid var(--line);
+}
+.tour-inner {
+  display: grid;
+  grid-template-columns: max-content 1fr max-content;
+  align-items: center;
+  gap: 18px;
+  min-height: 60px;
+  padding-block: 7px;
+}
+.tour-count {
+  color: var(--accent-ink);
+  border-right: 1px solid var(--line);
+  padding-right: 16px;
+  font: 650 16px var(--mono);
+  white-space: nowrap;
+}
+.tour-caption { font-size: clamp(14px, 1.2vw, 17px); font-weight: 650; }
+.tour-controls { display: flex; gap: 5px; align-items: stretch; }
+.tour-controls button {
+  min-height: 36px;
+  padding: 4px 10px;
+  background: transparent;
+  border: 1px solid transparent;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.tour-controls .icon-button { min-width: 32px; font: 24px/1 var(--mono); }
+.tour-controls .tour-toggle { color: var(--accent-ink); border-color: var(--line); min-width: 56px; }
+.tour-controls button:hover:not(:disabled) { background: var(--sheet); border-color: var(--line); }
+.tour-controls button:disabled { opacity: .42; }
+#tour-progress {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 3px;
+  border: 0;
+  color: var(--accent);
+  background: transparent;
+}
+#tour-progress::-webkit-progress-bar { background: transparent; }
+#tour-progress::-webkit-progress-value { background: var(--accent); }
+#tour-progress::-moz-progress-bar { background: var(--accent); }
+
+.workspace { padding-block: clamp(20px, 3.6vh, 36px) 20px; }
+.view-meta { display: flex; gap: 16px; justify-content: space-between; align-items: center; }
+.case-picker { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+.case-picker label, .provenance, .batch-meta { color: var(--muted); }
+.case-picker select {
+  min-height: 36px;
+  max-width: 100%;
+  padding: 4px 8px;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  font-weight: 600;
+}
+.case-picker select:hover { border-color: #91a4a9; }
+.provenance {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.provenance::before { content: ""; width: 5px; height: 5px; background: var(--green); }
+.question {
+  margin-block: 15px 19px;
+  max-width: 31em;
+  font: 750 clamp(25px, 2.8vw, 42px)/1.33 var(--serif);
+  text-wrap: balance;
+}
+.mode-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 177px));
+  gap: 7px;
+  margin-bottom: 19px;
+}
+.mode-strip button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 42px;
+  padding: 6px 13px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 670;
+  white-space: nowrap;
+}
+.mode-strip button:hover { background: var(--wash); border-color: #91a4a9; }
+.mode-strip button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-wash);
+  color: var(--accent-ink);
+}
+.mode-strip [data-mode-cost] { font: 600 13px/1.3 var(--mono); }
+
+.case-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.95fr) minmax(330px, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+.evidence-sheet, .answer-sheet { min-width: 0; background: var(--sheet); border: 1px solid var(--line); }
+.evidence-sheet { grid-area: 1 / 1; border-top: 3px solid var(--ink); }
+.section-heading {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.section-heading h3, .answer-sheet h3 { font-size: 16px; font-weight: 750; }
+.section-heading > span { color: var(--muted); font-size: 12px; }
+.evidence-list {
+  height: clamp(340px, calc(100dvh - 441px), 560px);
+  overflow: auto;
+  scrollbar-color: #a4b5ba transparent;
+  scrollbar-width: thin;
+  overscroll-behavior-y: contain;
+}
+.paragraph { border-bottom: 1px solid var(--fine); }
+.paragraph:last-child { border-bottom: 0; }
+.paragraph > summary {
+  display: grid;
+  grid-template-columns: 3.1ch minmax(0, 1fr) auto 12px;
+  align-items: center;
+  gap: 13px;
+  min-height: 47px;
+  padding: 8px 18px;
+  list-style: none;
+  cursor: pointer;
+}
+.paragraph > summary::-webkit-details-marker { display: none; }
+.paragraph > summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: translateY(-2px) rotate(45deg);
+  justify-self: end;
+}
+.paragraph[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+.paragraph[open] > summary { background: var(--wash); }
+.paragraph > summary:hover { background: var(--header); }
+.paragraph > summary:focus-visible { outline-offset: -3px; }
+.paragraph-id, .sentence-id { font: 600 13px/1.45 var(--mono); color: var(--muted); }
+.paragraph-title { font-size: 16px; font-weight: 700; overflow-wrap: anywhere; unicode-bidi: isolate; }
+.translation-state { color: var(--green); font-size: 12px; white-space: nowrap; }
+.paragraph-body { padding: 4px 12px 9px; }
+.sentence {
+  display: grid;
+  grid-template-columns: 5.4ch minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  margin: 4px 0;
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-left-width: 3px;
+  scroll-margin-top: 130px;
+}
+.sentence + .sentence { border-top-color: var(--fine); }
+.sentence:focus-visible { outline-offset: 0; }
+.sentence-id { padding-top: 4px; }
+.sentence-text { max-width: 100%; overflow-wrap: anywhere; font-size: 15px; line-height: 1.66; }
+.sentence-text[lang="ur"], .sentence-text[lang="fa"], .sentence-text[lang="ar"] {
+  font-family: "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.54;
+}
+.key-text { font-weight: 800; }
+.sentence[data-cited] { border-left-color: var(--accent); }
+.sentence[data-cited] .sentence-id { color: var(--accent-ink); }
+.sentence[data-gold="missing"] { border-left: 3px dashed var(--green); }
+.sentence-tag {
+  display: inline-block;
+  margin: 2px 0 1px;
+  color: var(--green);
+  font: 650 12px/1.45 var(--sans);
+}
+.sentence-tag + .sentence-tag { margin-inline-start: 11px; }
+.sentence[data-cited] .model-tag { color: var(--accent-ink); }
+.sentence.is-spotlit {
+  border-color: var(--accent);
+  background: var(--accent-wash);
+  animation: settle-highlight .52s ease-out;
+}
+.sentence.is-spotlit[data-gold="missing"] { border-color: var(--green); background: var(--green-wash); }
+.sentence.is-spotlit .key-text { box-shadow: inset 0 -.38em #f8c9c4; }
+.sentence.is-spotlit[data-gold="missing"] .key-text { box-shadow: inset 0 -.38em #bde7d7; }
+@keyframes settle-highlight {
+  from { box-shadow: 0 0 0 4px #a345352e; }
+  to { box-shadow: 0 0 0 0 transparent; }
+}
+.source-version { margin-top: 2px; color: var(--muted); }
+.source-version summary { width: fit-content; font-size: 12px; text-decoration: underline dotted; cursor: pointer; }
+.source-version summary:hover { color: var(--accent-ink); }
+.source-version p { margin-top: 6px; }
+
+.answer-sheet { grid-area: 1 / 2; border-top: 3px solid var(--accent); padding: 14px 19px 15px; }
+.answer-sheet h3 { color: var(--muted); }
+.case-answer {
+  margin-block: 6px 15px;
+  padding-block: 3px;
+  overflow-wrap: anywhere;
+  font: 750 clamp(23px, 2.6vw, 36px)/1.25 var(--serif);
+}
+.case-answer[data-result="match"] { color: var(--accent-ink); }
+.case-answer.is-spotlit { background: var(--accent-wash); outline: 1px solid var(--accent); outline-offset: 2px; }
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding-block: 9px 10px;
+  border-block: 1px solid var(--line);
+}
+.metrics > div + div { padding-left: 12px; border-left: 1px solid var(--fine); }
+.metrics dt, .budget-total dt { font-size: 12px; color: var(--muted); }
+.metrics dd { margin-top: 2px; font: 600 clamp(21px, 2.4vw, 35px)/1.2 var(--mono); }
+.citation-block { margin-top: 12px; }
+.citation-block h4 { margin-bottom: 5px; font-weight: 700; font-size: 13px; }
+.citation-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.citation {
+  min-height: 34px;
+  padding: 3px 8px;
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  background: var(--accent-wash);
+  color: var(--accent-ink);
+  font: 650 13px/1.2 var(--mono);
+}
+.citation:hover { color: var(--sheet); background: var(--accent-ink); }
+.citation.reference { color: var(--green); border-color: var(--green); background: var(--green-wash); }
+.citation.reference[data-cited="false"] { border-style: dashed; }
+.citation.reference:hover { color: var(--sheet); background: var(--green); }
+.citation-status { margin-left: 6px; font: 650 11px var(--sans); }
+.disclosure {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 0 0;
+  margin-top: 12px;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--fine);
+  color: var(--green);
+  font-size: 13px;
+  text-align: left;
+  font-weight: 700;
+}
+.disclosure:hover { background: var(--green-wash); text-decoration: underline; }
+.disclosure-icon { width: 10px; height: 10px; border: 1px solid; transform: rotate(45deg); }
+.disclosure[aria-expanded="true"] .disclosure-icon { background: var(--green); }
+.gold-panel { padding-top: 9px; }
+.gold-panel p { display: flex; gap: 10px; align-items: baseline; margin-bottom: 8px; font-size: 13px; }
+.gold-panel p > span { color: var(--muted); }
+
+.batch-meta { font-size: 13px; }
+.batch-description { margin: -9px 0 20px; color: var(--muted); font-size: 15px; }
+.budget-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.95fr) minmax(240px, 1fr);
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--ink);
+}
+.budget-control { padding: 14px 22px 12px; }
+.budget-label { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; font-weight: 700; }
+.budget-shortcuts { display: flex; gap: 7px; }
+.budget-shortcuts button {
+  min-height: 33px;
+  padding: 3px 11px;
+  border: 1px solid var(--line);
+  background: transparent;
+  font: 650 14px var(--mono);
+}
+.budget-shortcuts button[aria-pressed="true"], .budget-shortcuts button:hover { color: var(--accent-ink); background: var(--accent-wash); border-color: var(--accent); }
+.budget-value { display: flex; align-items: baseline; gap: 11px; margin-block: 2px 6px; }
+.budget-value output { color: var(--accent-ink); font: 650 49px/1.05 var(--mono); }
+.budget-value span, .range-labels { color: var(--muted); font-size: 13px; }
+#budget { display: block; width: 100%; margin: 7px 0 2px; accent-color: var(--accent); min-height: 23px; cursor: pointer; }
+.range-labels { display: flex; justify-content: space-between; font-family: var(--mono); }
+.budget-total { padding: 18px 22px; border-inline-start: 1px solid var(--fine); }
+.budget-total dd { font: 650 clamp(31px, 4.5vw, 56px)/1.2 var(--mono); }
+.budget-total .batch-baseline { margin-top: 11px; }
+.budget-total .batch-baseline dd { margin-top: 2px; font-size: 18px; color: var(--muted); }
+.batch-results { border: 1px solid var(--line); margin-top: 19px; background: var(--sheet); }
+#batch-verdict { color: var(--accent-ink); font-size: 13px; font-weight: 700; }
+.comparison { width: 100%; border-collapse: collapse; table-layout: fixed; font-variant-numeric: tabular-nums; }
+.comparison th, .comparison td { text-align: left; padding: 11px 18px; }
+.comparison thead th { font-size: 13px; color: var(--muted); background: var(--wash); }
+.comparison tbody tr { border-top: 1px solid var(--fine); }
+.comparison tbody th { font-size: 15px; }
+.comparison td { font: 550 17px var(--mono); }
+.comparison .is-leader { color: var(--accent-ink); background: var(--accent-wash); }
+.comparison .is-leader th { box-shadow: inset 3px 0 var(--accent); }
+.comparison .is-spotlit { outline: 1px solid var(--accent); outline-offset: -1px; animation: settle-highlight .52s ease-out; }
+.comparison .is-leader .score-number { font-weight: 800; }
+.score-track { display: block; width: 100%; max-width: 108px; height: 3px; margin-top: 6px; background: var(--fine); }
+.score-fill { display: block; height: 100%; background: var(--green); }
+.is-leader .score-fill { background: var(--accent); }
+
+.source-line {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.tour-pointer, .click-halo {
+  position: fixed;
+  inset: 0 auto auto 0;
+  pointer-events: none;
+  z-index: 4;
+}
+.tour-pointer {
+  width: 23px;
+  height: 29px;
+  filter: drop-shadow(0 2px 2px #20343845);
+  transition: translate .52s cubic-bezier(.25, .7, .25, 1);
+}
+.tour-pointer::before, .tour-pointer::after {
+  content: "";
+  position: absolute;
+  clip-path: polygon(0 0, 98% 59%, 59% 65%, 76% 92%, 55% 100%, 37% 72%, 9% 93%);
+}
+.tour-pointer::before { inset: 0; background: var(--ink); }
+.tour-pointer::after { inset: 3px 4px 5px 3px; background: white; }
+.click-halo { width: 34px; height: 34px; border: 2px solid var(--accent); border-radius: 50%; opacity: 0; }
+
+@media (min-width: 721px) {
+  .tour:not([hidden]) + .workspace { padding-top: 19px; }
+  .tour:not([hidden]) + .workspace .question {
+    max-width: none;
+    margin-block: 11px 15px;
+    font-size: clamp(26px, 2.15vw, 32px);
+    line-height: 1.23;
+  }
+  .tour:not([hidden]) + .workspace .evidence-list { height: clamp(340px, calc(100dvh - 408px), 590px); }
+  .tour:not([hidden]) + .workspace .paragraph > summary { min-height: 40px; padding-block: 6px; }
+  .tour:not([hidden]) + .workspace .sentence { margin-block: 3px; padding-block: 5px; }
+  .tour:not([hidden]) + .workspace .source-version { line-height: 1.35; }
+}
+
+@media (max-width: 900px) {
+  .masthead-inner, .workspace, .tour-inner { width: calc(100% - 40px); }
+  .masthead-inner { gap: 16px; }
+  .tabs { gap: 8px; }
+  .case-grid { grid-template-columns: minmax(0, 1.45fr) minmax(280px, 1fr); gap: 14px; }
+  .answer-sheet { padding-inline: 14px; }
+}
+
+@media (max-width: 720px) {
+  button, summary, select { -webkit-tap-highlight-color: #9a362a22; }
+  .masthead-inner, .workspace, .tour-inner { width: calc(100% - 32px); }
+  .masthead-inner { grid-template-columns: minmax(0, 1fr) max-content; gap: 6px 10px; padding-top: 10px; }
+  .wordmark { gap: 10px; font-size: 19px; }
+  .wordmark-icon { width: 22px; height: 26px; }
+  .tabs { grid-column: 1 / -1; grid-row: 2; gap: 16px; }
+  .tabs button { min-height: 43px; padding-inline: 6px; font-size: 14px; }
+  .tour-start { min-height: 36px; padding: 5px 9px; font-size: 13px; }
+  .tour-inner { grid-template-columns: max-content minmax(0, 1fr); gap: 5px 10px; padding-block: 7px; }
+  .tour-caption { min-height: 2.7em; display: flex; align-items: center; }
+  .tour-count { padding-right: 8px; font-size: 14px; }
+  .tour-controls { grid-column: 2; }
+  .tour-controls button { min-height: 30px; }
+  .workspace { padding-top: 14px; }
+  .view-meta { align-items: baseline; flex-wrap: wrap; gap: 6px 12px; }
+  .question { margin-block: 11px 14px; }
+  .mode-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; margin-bottom: 12px; }
+  .mode-strip button { justify-content: center; flex-wrap: wrap; gap: 0 6px; padding: 5px; font-size: 13px; }
+  .case-grid { grid-template-columns: minmax(0, 1fr); }
+  .answer-sheet, .evidence-sheet { grid-area: auto; }
+  .metrics dd { font-size: 25px; }
+  .evidence-list { height: auto; overflow: visible; }
+  .paragraph > summary { padding-inline: 10px; gap: 8px; }
+  .paragraph-body { padding-inline: 5px; }
+  .sentence { padding-inline: 6px; gap: 7px; }
+  .sentence-text { font-size: 14px; }
+  .source-line { margin-top: 10px; }
+  .batch-description { margin: -5px 0 12px; }
+  .budget-panel { grid-template-columns: minmax(0, 1fr); }
+  .budget-control { padding-inline: 13px; }
+  .budget-total { display: flex; flex-wrap: wrap; gap: 0 21px; border-inline-start: 0; border-top: 1px solid var(--fine); padding: 10px 13px; }
+  .budget-total dd { font-size: 30px; }
+  .budget-total .batch-baseline { margin-top: 0; }
+  .batch-results { margin-top: 12px; }
+  .section-heading { padding-inline: 12px; }
+  .comparison th, .comparison td { padding: 8px 6px; overflow-wrap: anywhere; }
+  .comparison thead th { font-size: 11px; }
+  .comparison tbody th, .comparison td { font-size: 12px; }
+  #batch-verdict { font-size: 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .tour-pointer, .click-halo { display: none; }
+}
+</style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1 class="wordmark"><span class="wordmark-icon" aria-hidden="true"></span>证据译向与预算</h1>
+      <nav class="tabs" role="tablist" aria-label="实验视图">
+        <button id="tab-case" role="tab" type="button" aria-selected="true" aria-controls="view-case">单题追踪</button>
+        <button id="tab-batch" role="tab" type="button" aria-selected="false" aria-controls="view-batch" tabindex="-1">批次预算</button>
+      </nav>
+      <button id="tour-start" type="button" class="tour-start" aria-expanded="false" aria-controls="tour"><span class="play-icon" aria-hidden="true"></span>一键讲解</button>
+    </div>
+  </header>
+
+  <aside id="tour" class="tour" aria-label="自动讲解" hidden>
+    <div class="tour-inner">
+      <span id="tour-count" class="tour-count"></span>
+      <p id="tour-caption" class="tour-caption" aria-live="polite"></p>
+      <div class="tour-controls">
+        <button id="tour-prev" type="button" class="icon-button" aria-label="上一步" title="上一步">‹</button>
+        <button id="tour-toggle" type="button" class="tour-toggle">暂停</button>
+        <button id="tour-next" type="button" class="icon-button" aria-label="下一步" title="下一步">›</button>
+        <button id="tour-exit" type="button" class="tour-exit">退出</button>
+      </div>
+    </div>
+    <progress id="tour-progress" max="52" value="0" aria-label="讲解进度"></progress>
+  </aside>
+
+  <main class="workspace">
+    <noscript>请在支持 JavaScript 的浏览器中打开演示。</noscript>
+    <section id="view-case" role="tabpanel" aria-labelledby="tab-case">
+      <div class="view-meta">
+        <div class="case-picker">
+          <label for="case-select">案例</label>
+          <select id="case-select">
+            <option value="822">第 822 题 · 俱乐部成立日期</option>
+            <option value="245">第 245 题 · 物理学家的研究领域</option>
+          </select>
+        </div>
+        <p class="provenance">冻结预测回放</p>
+      </div>
+      <h2 id="case-question" class="question"></h2>
+      <div class="mode-strip" role="group" aria-label="翻译策略">
+        <button id="mode-original" type="button" aria-pressed="true"><span>原文</span><span data-mode-cost></span></button>
+        <button id="mode-selected" type="button" aria-pressed="false"><span>首遍引用选译</span><span data-mode-cost></span></button>
+        <button id="mode-full" type="button" aria-pressed="false"><span>全译</span><span data-mode-cost></span></button>
+      </div>
+
+      <div class="case-grid">
+        <section class="answer-sheet" aria-labelledby="answer-heading">
+          <h3 id="answer-heading">阅读器答案</h3>
+          <p id="case-answer" class="case-answer" dir="auto"></p>
+          <dl class="metrics">
+            <div><dt>源词元</dt><dd id="case-cost"></dd></div>
+            <div><dt>答案 F1</dt><dd id="answer-f1"></dd></div>
+            <div><dt>支持句 F1</dt><dd id="support-f1"></dd></div>
+          </dl>
+          <div class="citation-block">
+            <h4>模型引用</h4>
+            <div id="citations" class="citation-list"></div>
+          </div>
+          <button id="gold-toggle" type="button" class="disclosure" aria-expanded="false" aria-controls="gold-panel">
+            <span class="disclosure-icon" aria-hidden="true"></span><span>查看标准证据</span>
+          </button>
+          <div id="gold-panel" class="gold-panel" hidden>
+            <p><span>参考答案</span><strong id="reference-answer" dir="auto"></strong></p>
+            <div id="gold-refs" class="citation-list" aria-label="标准证据句"></div>
+          </div>
+        </section>
+
+        <section class="evidence-sheet" aria-labelledby="evidence-heading">
+          <header class="section-heading"><h3 id="evidence-heading">候选证据</h3><span>点击引用可定位原句</span></header>
+          <div id="evidence" class="evidence-list" aria-labelledby="evidence-heading" tabindex="0"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-batch" role="tabpanel" aria-labelledby="tab-batch" hidden>
+      <div class="view-meta batch-meta">
+        <p><strong id="batch-size">960</strong> 道题共用预算</p>
+        <p class="provenance">冻结预测回放</p>
+      </div>
+      <h2 class="question">翻译预算怎么分？</h2>
+      <p class="batch-description">入选题按首遍引用选译，其余保留首遍的答案。调整额度，比较三种规则的覆盖与得分。</p>
+
+      <div class="budget-panel">
+        <div class="budget-control">
+          <div class="budget-label">
+            <label for="budget">每题平均额度</label>
+            <div id="budget-shortcuts" class="budget-shortcuts" role="group" aria-label="预算快捷档">
+              <button type="button" data-budget="100" aria-label="预算 100" aria-pressed="true">100</button>
+              <button type="button" data-budget="150" aria-label="预算 150" aria-pressed="false">150</button>
+            </div>
+          </div>
+          <div class="budget-value"><output id="budget-value" for="budget">100</output><span>源词元 / 题</span></div>
+          <input id="budget" type="range" min="0" max="300" step="1" value="100">
+          <div class="range-labels" aria-hidden="true"><span>0</span><span>100</span><span>200</span><span>300</span></div>
+        </div>
+        <dl class="budget-total">
+          <div><dt>整批可用源词元</dt><dd id="budget-total"></dd></div>
+          <div class="batch-baseline"><dt>原文答案 F1</dt><dd id="batch-baseline"></dd></div>
+        </dl>
+      </div>
+
+      <section class="batch-results" aria-labelledby="batch-heading">
+        <header class="section-heading">
+          <h3 id="batch-heading">同预算下的结果</h3>
+          <p id="batch-verdict" aria-live="polite"></p>
+        </header>
+        <table class="comparison">
+          <thead><tr><th scope="col">调度策略</th><th scope="col">二次阅读题数</th><th scope="col">已用源词元</th><th scope="col">答案 F1</th></tr></thead>
+          <tbody id="batch-rows"></tbody>
+        </table>
+      </section>
+    </section>
+
+    <footer class="source-line">
+      <span>数据集 XHotpotQA V1.1（审核版）</span>
+      <span>阅读器 Mistral-7B-Instruct-v0.3</span>
+    </footer>
+  </main>
+  <div id="click-halo" class="click-halo" aria-hidden="true"></div>
+  <div id="tour-pointer" class="tour-pointer" aria-hidden="true" hidden></div>
+  <script id="demo-data" type="application/json">{"case_order":[822,245],"cases":{"822":{"index":822,"id":"5adc2e3d554299438c868d6b","question":"耶稣·道特是一名墨西哥职业足球运动员，他是从哪个日期成立的俱乐部租借来的？","language":"zh","reference_answer":"1945年6月28日","reference_support":["p00.0","p00.1","p07.0"],"paragraphs":[{"id":"p00","language":"ur","title":"سی ایف مونٹیری","translated_title":"蒙特利","sentences":[{"id":"p00.0","text":"کلب ڈی فٹ بال مونٹیری ایک میکسیکن فٹ بال کلب ہے جو مونٹیری، نیوو لیون سے ہے۔","translation":"蒙特利德足球俱乐部是一家来自蒙特利,新利昂的墨西哥足球俱乐部."},{"id":"p00.1","text":"28 جون 1945 کو قائم ہونے والا، یہ میکسیکو کے شمالی حصے میں پیشہ ورانہ ڈویژن میں سب سے قدیم فعال ٹیم ہے، اور فی الحال لیگا ایم ایکس میں کھیلتی ہے۔","translation":"成立于1945年6月28日,它是墨西哥北部职业分局最古老的活跃球队,目前在Liga MX中比赛."},{"id":"p00.2","text":"کلب کی ملکیت FEMSA کے پاس ہے، جو لاطینی امریکہ کی سب سے بڑی بوتل سازی کی کمپنی ہے۔","translation":"该俱乐部由拉丁美洲最大的瓶装公司FEMSA拥有."},{"id":"p00.3","text":"اس کے گھریلو میچز 2015 سے اسٹیڈیو بی بی وی اے بنکومر میں کھیلے جا رہے ہیں۔","translation":"它的家居比赛自2015年以来一直在BBVA班克默体育馆举行."}]},{"id":"p01","language":"sv","title":"Jesús Manuel Corona","translated_title":"马苏维埃","sentences":[{"id":"p01.0","text":"Jesús Manuel Corona Ruíz (född 6 januari 1993) är en mexikansk professionell fotbollsspelare som spelar som ytter för den portugisiska klubben Porto och det mexikanska landslaget.","translation":"胡塞斯·曼努埃尔·科罗纳·鲁伊兹 (出生于1993年1月6日) 是一名墨西哥职业足球运动员,他担任葡萄牙俱乐部波尔图和墨西哥国家队的外围球员."}]},{"id":"p02","language":"ko","title":"헤수스 두에냐스","translated_title":"赫塞斯·杜耶纳斯","sentences":[{"id":"p02.0","text":"헤수스 알베르토 두에냐스 만조(1989년 3월 16일)는 멕시코의 프로 축구 선수로, 리가 MX 클럽 티그레스 UANL과 멕시코 국가대표팀에서 활약하고 있다.","translation":"赫索斯·阿尔伯托·杜埃尼亚斯·曼佐 (*1989年3月16日) 是墨西哥职业足球运动员,在Liga MX俱乐部Tigrés UANL和墨西哥国家队中."}]},{"id":"p03","language":"es","title":"Jesús Veyna","translated_title":"基督是伟大的","sentences":[{"id":"p03.0","text":"Jesús Zaid Veyna Montes (nacido el 17 de marzo de 1995 en la Ciudad de Zacatecas, Zacatecas), conocido como Jesús Veyna, es un futbolista profesional mexicano que juega para el Club Necaxa en la primera división mexicana.","translation":"杰萨德·维纳·蒙特斯 (西加泰克斯市1995年3月17日出生),也被称为杰萨德·维纳,是一名墨西哥职业足球运动员,他在墨西哥一级联赛中为Negaxa俱乐部打球."},{"id":"p03.1","text":"Anteriormente jugó para el club Atlético San Luis de Ascenso MX y el Club América de Liga MX.","translation":"他曾为阿森索MX的圣路易斯竞技俱乐部和MX联赛的美国俱乐部打球."}]},{"id":"p04","language":"sw","title":"Yesu Urbina","translated_title":"耶稣是个子","sentences":[{"id":"p04.0","text":"Jesús Yair Urbina Núñez (alizaliwa Machi 3, 1983) ni mchezaji wa soka wa kitaaluma kutoka Mexico anayechezia Morelia kwa mkopo kutoka UANL wa Liga MX.","translation":"耶索斯·雅尔·乌尔巴纳·努涅兹 (出生于1983年3月3日) 是一位墨西哥职业足球运动员."}]},{"id":"p05","language":"nl","title":"Enrique Cedillo","translated_title":"爱尔基·塞迪洛","sentences":[{"id":"p05.0","text":"Enrique de Jesús Cedillo Ortíz (geboren op 8 april 1996) is een Mexicaanse professionele voetballer die als verdediger speelt voor de Liga MX-club América.","translation":"恩里克·德·赫索斯·塞迪洛·奥尔蒂兹 (生于1996年4月8日) 是一名墨西哥职业足球运动员,他担任甲级MX俱乐部美洲的防守球员."}]},{"id":"p06","language":"bn","title":"অ্যালান পুগা","translated_title":"艾伦·普加","sentences":[{"id":"p06.0","text":"অ্যালান ডে জেসুস পুগা ওলিভারেস (জন্ম ৮ এপ্রিল ১৯৯৫, সান ফ্রান্সিসকো ডেল রিনকন, গুয়ানাজুয়াতো) একজন মেক্সিকান পেশাদার ফুটবলার যিনি ক্লাব লিওন প্রিমিয়ারের জন্য মিডফিল্ডার পজিশনে খেলেন।","translation":"艾伦·德·杰苏斯·普加·奥利瓦雷斯 (出生于1995年4月8日,旧金山德尔里恩科恩,瓜纳祖亚托) 是一名墨西哥职业足球运动员,他曾在俱乐部里昂总理的中场位置上."}]},{"id":"p07","language":"el","title":"Χεσούς Ντάουτ","translated_title":"的杜特","sentences":[{"id":"p07.0","text":"Ο Χεσούς Ντάουτ είναι ένας Μεξικανός επαγγελματίας ποδοσφαιριστής που παίζει για την Ταπατσούλα της Άσενσο ΜΧ με δανεισμό από την Μοντερέι.","translation":"赫索斯·达特是一位墨西哥职业足球运动员,他为阿森索MX的塔帕丘拉球队借钱."}]},{"id":"p08","language":"vi","title":"Edgar Alaffita","translated_title":"艾德加·阿拉菲塔","sentences":[{"id":"p08.0","text":"Edgar Jahir Alaffita García (sinh ngày 18 tháng 10 năm 1996) là một cầu thủ bóng đá chuyên nghiệp người Mexico chơi ở vị trí hậu vệ cho câu lạc bộ Mexico Club Necaxa, đang cho mượn từ San Luis.","translation":"艾德加·贾希尔·阿拉菲塔·加西亚 (Mexico) (born 18 October 1996) 是一名墨西哥职业足球运动员,他为墨西哥俱乐部Necaxa的后卫,并借钱从圣路易斯."}]},{"id":"p09","language":"fr","title":"José de Jesús Godínez","translated_title":"乔西·德·赫索斯·戈迪内斯","sentences":[{"id":"p09.0","text":"José de Jesús Godínez Navarro (né le 20 janvier 1997) est un footballeur professionnel mexicain qui joue comme attaquant pour le club de Liga MX C.D. Guadalajara.","translation":"胡塞·德·赫塞斯·戈迪内斯·纳瓦罗 (出生于1997年1月20日) 是一名墨西哥职业足球运动员,他为Liga MX俱乐部C.D.瓜达拉哈拉球."}]}],"modes":{"original":{"answer":"从2015年以来","answer_f1":44.4444,"support_f1":0.0,"source_tokens":0,"translated_paragraphs":[],"citations":["p00.3"]},"selected":{"answer":"1945年6月28日","answer_f1":100.0,"support_f1":50.0,"source_tokens":141,"translated_paragraphs":["p00"],"citations":["p00.1"]},"full":{"answer":"从2015年以来","answer_f1":44.4444,"support_f1":0.0,"source_tokens":719,"translated_paragraphs":["p00","p01","p02","p03","p04","p05","p06","p07","p08","p09"],"citations":["p00.3"]}}},"245":{"index":245,"id":"5a8dff3f5542995085b37370","question":"一位以几何表示法命名的瑞士物理学家在哪个领域工作？","language":"zh","reference_answer":"量子力学","reference_support":["p01.0","p09.0"],"paragraphs":[{"id":"p00","language":"ru","title":"Модуль Хариша-Чандры","translated_title":"哈里希-查德拉模块","sentences":[{"id":"p00.0","text":"В математике, в частности в теории представлений групп Ли, модуль Хариша-Чандры, названный в честь индийского математика и физика Хариша-Чандры, является представлением вещественной группы Ли, связанным с общим представлением, с условиями регулярности и конечности.","translation":"在数学,特别是李组的表现理论中,哈里希-查德拉模块,以印度数学家和物理学家哈里希-查德拉命名,是与一般的表现,规律性和终极性条件相关的李实体组的表现."},{"id":"p00.1","text":"Когда связанное представление является модулем формулы_1, тогда его модуль Хариша-Чандры является представлением с желательными свойствами факторизации.","translation":"当一个相关的表示是_1公式的模块时,它的哈里希-德拉模块是具有可选的因果化特性的表示."}]},{"id":"p01","language":"fa","title":"کره بلوخ","translated_title":"的","sentences":[{"id":"p01.0","text":"در مکانیک کوانتومی، کره بلوخ یک نمایش هندسی از فضای حالت خالص یک سیستم مکانیکی کوانتومی دو سطحی (کیوبیت) است که به نام فیزیکدان فلیکس بلوخ نامگذاری شده است.","translation":"在量子力学中,Bloach的圆是两个层次的量子力学系统 (量子比特) 的纯状态空间的几何表示,以物理学家FlixBloach命名."}]},{"id":"p02","language":"zh","title":"孔拉德·布鲁勒","translated_title":null,"sentences":[{"id":"p02.0","text":"康拉德·布鲁勒（1912年9月23日，赫尔佐根布赫塞 – 1992年1月1日，科尼希斯温特）是一位瑞士物理学家，专注于理论粒子物理学和量子场论领域。","translation":null},{"id":"p02.1","text":"他因在光子的量子化以及古普塔-布鲁勒形式主义方面的工作而闻名。","translation":null}]},{"id":"p03","language":"ru","title":"Николас Жизен","translated_title":"尼古拉斯·森","sentences":[{"id":"p03.0","text":"Николас Гизин (родился в 1952 году) — швейцарский физик и профессор Женевского университета, работающий в области квантовой информации и связи, а также над основами квантовой механики.","translation":"尼古拉斯·吉辛 (出生于1952年) 是一位瑞士物理学家和日内瓦大学教授,在量子信息和通信领域,以及量子力学基础上工作."},{"id":"p03.1","text":"Его работа включает как экспериментальную, так и теоретическую физику.","translation":"他的工作包括实验和理论物理."},{"id":"p03.2","text":"Он сделал значительный вклад в области экспериментальной квантовой криптографии и квантовой связи на большие расстояния в стандартных оптических волокнах связи.","translation":"他对实验量子密码学和标准光纤长距离量子通信做出了重大贡献."},{"id":"p03.3","text":"Как теоретик, Гизин внес глубокие идеи в квантовую механику.","translation":"作为一个理论家,吉将深入的想法引入了量子力学."},{"id":"p03.4","text":"Он также стал первым, кто развил технологии квантовой информации до такого уровня, что впервые стало возможным вывести их из лаборатории в коммерческий мир: он стал соучредителем компании IDQuantique, спин-оффа, который быстро развился в одного из мировых лидеров в области технологий квантовой информации и связи.","translation":"他也是第一个将量子信息技术发展到一个能够从实验室中引入商业领域的水平的第一位:他是IDQuantique的创始人,这是一个快速发展成为量子信息和通信技术的世界领先公司."}]},{"id":"p04","language":"ar","title":"بولشريريت","translated_title":"波尔什里特","sentences":[{"id":"p04.0","text":"بولشيريتيت، UO(OH)، هو معدن جديد تم تسميته من مجموعة شوبيتي من هيدرات/هيدروكسيدات اليورانيوم سداسي التكافؤ.","translation":"波尔希利化,UO(OH,是新矿物,它是由六合化水化合物/氧化的舒比特集团命名的."},{"id":"p04.1","text":"إنه أحادي الميل، لكن لم يتم تحديد مجموعة الفضاء لأنه لم يتم إجراء دراسة بلورة مفردة.","translation":"它是一英里,但没有确定太空群,因为没有单个体."},{"id":"p04.2","text":"يحدث بولشيريتيت كمنتج مسحوقي ميكروكريستالي باللون الأصفر الكناري بطول حوالي 500 نانومتر.","translation":"波尔希瑞特是一种色黄色微晶粉末,大约500纳米长."},{"id":"p04.3","text":"يتشكل من خلال التجوية والتحول النهائي الزائف للمعادن الحاملة لليورانيوم والرصاص مثل ميتا شوبيتي.","translation":"通过空气化和最终的伪造转化,形成了和含金属,如石头."},{"id":"p04.4","text":"الموقع النوعي لبولشيريتيت هو الأعمال رقم 2، راديوم ريدج بالقرب من جبل بينتر، شمال فليندرز رينجز، أستراليا الجنوبية، وهي منطقة حيث أدى الحرارة الإشعاعية إلى نشاط هيدروحراري لعدة ملايين من السنين.","translation":"波尔切列特的定位是B2号,位于Pinter山附近的Radium Ridge,在南澳大利亚的Flanders Ranges北部,"},{"id":"p04.5","text":"سمي على اسم الفيزيائي السويسري بول شيرر، المشارك في اختراع كاميرا حيود مسحوق الأشعة السينية ديباي-شيرر.","translation":"命名为瑞士物理学家保罗·谢勒,他共同发明了无线射线粉末摄像头,"},{"id":"p04.6","text":"دراسة بولشيريتيت والمعادن ذات الصلة مهمة لفهم حركة اليورانيوم حول مواقع التعدين، بالإضافة إلى تصميم استراتيجيات ناجحة لتخزين الأسلحة النووية واحتواء النفايات النووية.","translation":"研究聚和相关金属是了解矿场的流动,以及设计成功的核武器储存和核废物控制策略的重要."}]},{"id":"p05","language":"sw","title":"Tetractys","translated_title":"鱼","sentences":[{"id":"p05.0","text":"Tetractys (Kigiriki: τετρακτύς), au tetrad, au tetractys ya decad ni picha ya pembetatu inayojumuisha pointi kumi zilizopangwa katika safu nne: moja, mbili, tatu, na nne katika kila safu, ambayo ni uwakilishi wa kijiometri wa nambari ya nne ya pembetatu.","translation":"四角形图像是一个三角形图像,其中有十个分数,分别分为四个列:一,两个,三,四个列,这代表了三角形的四个数."},{"id":"p05.1","text":"Kama alama ya kichawi, ilikuwa muhimu sana kwa ibada ya siri ya Pythagoreanism.","translation":"作为一个魔术标志,它对 pythagorean 秘密崇拜非常重要."},{"id":"p05.2","text":"Kulikuwa na majira manne, na nambari hiyo pia ilihusishwa na harakati za sayari na muziki.","translation":"它们有四个季节,它们也与行星的运动和音乐有关."}]},{"id":"p06","language":"es","title":"Paul Frédéric Culmann","translated_title":"帕尔·弗雷德里克·库尔曼","sentences":[{"id":"p06.0","text":"Paul Frédéric Culmann (23 de febrero de 1860, Zúrich - 27 de noviembre de 1936, París) fue un físico suizo conocido por sus contribuciones en el campo de la briofita.","translation":"普罗·弗雷德里克·库尔曼 (Paul Frédéric Culmann,1860年2月23日,苏黎世 -1936年11月27日,巴黎) 是一位瑞士物理学家,他因在石化领域的贡献而闻名."}]},{"id":"p07","language":"ru","title":"Круг квинт","translated_title":"圆的四分之一","sentences":[{"id":"p07.0","text":"В музыкальной теории круг квинт (или круг квартостей) — это взаимосвязь между 12 тонами хроматической гаммы, их соответствующими ключевыми знаками и связанными мажорными и минорными тональностями.","translation":"在音乐理论中,四旋翼圈 (或四旋翼圈) 是染色的12个音调,它们的关键符号和相关的重和小音调之间的关系."},{"id":"p07.1","text":"Более конкретно, это геометрическое представление взаимосвязей между 12 классами высоты звука хроматической гаммы в пространстве классов высоты звука.","translation":"更具体地说,这是一个对 12 个音高级之间的关系的几何表现,"}]},{"id":"p08","language":"hi","title":"डाइटर पोल","translated_title":"杆","sentences":[{"id":"p08.0","text":"डाइटर पोल (जन्म 1938) एक जर्मन-स्विस भौतिक विज्ञानी हैं।","translation":"戴特·波尔 (出生于1938年) 是一名德国-瑞士物理学家."},{"id":"p08.1","text":"वह विशेष रूप से नैनो-ऑप्टिक्स, निकट क्षेत्र ऑप्टिक्स (NFO), और प्लाज्मोनिक्स में अपने काम के लिए जाने जाते हैं।","translation":"他特别以纳米光学,近距离光学 (NFO) 和光学为业务而闻名."}]},{"id":"p09","language":"ar","title":"فيليكس بلوتش","translated_title":"菲利克斯布洛奇","sentences":[{"id":"p09.0","text":"فيليكس بلوتش (23 أكتوبر 1905 - 10 سبتمبر 1983) كان فيزيائيًا سويسريًا، يعمل بشكل رئيسي في الولايات المتحدة.","translation":"弗利克斯·布洛奇 (1905年10月23日 - 1983年9月10日) 是一名瑞士物理学家,主要在美国工作."},{"id":"p09.1","text":"حصل هو وإدوارد ميلز بورسيل على جائزة نوبل في الفيزياء عام 1952 \"لتطويرهما طرقًا وأساليب جديدة لقياسات المغناطيسية النووية الدقيقة.\"","translation":"他和爱德华·米尔斯·波塞尔在1952年获得了诺贝尔物理学奖\"为开发出新的方法和方法来测量精密的核磁\"."},{"id":"p09.2","text":"في 1954-1955، شغل منصب المدير العام الأول للمنظمة الأوروبية للأبحاث النووية (سيرن) لمدة عام.","translation":"在1954年至1955年,他担任欧洲核研究组织首任总干事."}]}],"modes":{"original":{"answer":"他在几何领域工作","answer_f1":0.0,"support_f1":0.0,"source_tokens":0,"translated_paragraphs":[],"citations":["p05.0","p03.1"]},"selected":{"answer":"他在量子信息和通信领域工作","answer_f1":23.5294,"support_f1":0.0,"source_tokens":358,"translated_paragraphs":["p05","p03"],"citations":["p03.1"]},"full":{"answer":"量子力学","answer_f1":100.0,"support_f1":50.0,"source_tokens":1249,"translated_paragraphs":["p00","p01","p03","p04","p05","p06","p07","p08","p09"],"citations":["p01.0","p03.1"]}}}},"batch":{"size":960,"max_budget":300,"strategies":[{"id":"short","label":"短段优先"},{"id":"mismatch","label":"文字失配优先"},{"id":"uncertain","label":"不确定度优先"}],"budgets":[[{"covered":0,"used":0,"answer_f1":16.7591},{"covered":0,"used":0,"answer_f1":16.7591},{"covered":0,"used":0,"answer_f1":16.7591}],[{"covered":21,"used":948,"answer_f1":16.8194},{"covered":17,"used":941,"answer_f1":16.8316},{"covered":7,"used":953,"answer_f1":16.8374}],[{"covered":37,"used":1902,"answer_f1":16.631},{"covered":30,"used":1902,"answer_f1":16.9879},{"covered":15,"used":1917,"answer_f1":16.81}],[{"covered":51,"used":2858,"answer_f1":16.7073},{"covered":40,"used":2872,"answer_f1":17.0573},{"covered":19,"used":2880,"answer_f1":16.81}],[{"covered":64,"used":3806,"answer_f1":16.7388},{"covered":47,"used":3810,"answer_f1":17.0563},{"covered":23,"used":3835,"answer_f1":16.8357}],[{"covered":76,"used":4727,"answer_f1":16.7742},{"covered":57,"used":4791,"answer_f1":17.1084},{"covered":28,"used":4796,"answer_f1":16.8729}],[{"covered":88,"used":5690,"answer_f1":16.8912},{"covered":64,"used":5747,"answer_f1":17.1084},{"covered":32,"used":5755,"answer_f1":16.9026}],[{"covered":100,"used":6711,"answer_f1":16.9641},{"covered":70,"used":6694,"answer_f1":17.1084},{"covered":38,"used":6704,"answer_f1":16.8673}],[{"covered":110,"used":7625,"answer_f1":17.0476},{"covered":76,"used":7669,"answer_f1":17.1307},{"covered":42,"used":7661,"answer_f1":16.9715}],[{"covered":120,"used":8571,"answer_f1":17.0476},{"covered":83,"used":8606,"answer_f1":17.1568},{"covered":45,"used":8626,"answer_f1":16.9715}],[{"covered":130,"used":9566,"answer_f1":17.0523},{"covered":90,"used":9591,"answer_f1":17.1403},{"covered":50,"used":9596,"answer_f1":17.0696}],[{"covered":139,"used":10511,"answer_f1":17.0523},{"covered":95,"used":10545,"answer_f1":17.1403},{"covered":52,"used":10545,"answer_f1":17.0819}],[{"covered":148,"used":11488,"answer_f1":17.0683},{"covered":99,"used":11507,"answer_f1":17.1403},{"covered":59,"used":11518,"answer_f1":17.1331}],[{"covered":156,"used":12384,"answer_f1":17.1064},{"covered":106,"used":12477,"answer_f1":17.1503},{"covered":64,"used":12474,"answer_f1":17.1641}],[{"covered":165,"used":13425,"answer_f1":17.0454},{"covered":111,"used":13416,"answer_f1":17.2024},{"covered":68,"used":13432,"answer_f1":17.2177}],[{"covered":173,"used":14369,"answer_f1":17.0157},{"covered":116,"used":14381,"answer_f1":17.2024},{"covered":73,"used":14399,"answer_f1":17.2264}],[{"covered":181,"used":15334,"answer_f1":17.0504},{"covered":120,"used":15336,"answer_f1":17.207},{"covered":76,"used":15347,"answer_f1":17.1826}],[{"covered":189,"used":16312,"answer_f1":17.0782},{"covered":124,"used":16320,"answer_f1":17.2431},{"covered":81,"used":16318,"answer_f1":17.2659}],[{"covered":196,"used":17188,"answer_f1":17.0385},{"covered":131,"used":17258,"answer_f1":17.3286},{"covered":85,"used":17270,"answer_f1":17.1851}],[{"covered":204,"used":18215,"answer_f1":17.0616},{"covered":133,"used":18214,"answer_f1":17.3361},{"covered":89,"used":18239,"answer_f1":17.2229}],[{"covered":211,"used":19138,"answer_f1":17.0942},{"covered":140,"used":19193,"answer_f1":17.3909},{"covered":91,"used":19200,"answer_f1":17.2964}],[{"covered":218,"used":20074,"answer_f1":17.1182},{"covered":145,"used":20129,"answer_f1":17.3909},{"covered":94,"used":20157,"answer_f1":17.1923}],[{"covered":225,"used":21022,"answer_f1":17.1343},{"covered":150,"used":21091,"answer_f1":17.3996},{"covered":97,"used":21112,"answer_f1":17.261}],[{"covered":232,"used":21977,"answer_f1":17.1343},{"covered":150,"used":22065,"answer_f1":17.4757},{"covered":102,"used":22071,"answer_f1":17.266}],[{"covered":239,"used":22937,"answer_f1":17.12},{"covered":154,"used":23021,"answer_f1":17.4757},{"covered":104,"used":23037,"answer_f1":17.266}],[{"covered":246,"used":23915,"answer_f1":17.12},{"covered":163,"used":23996,"answer_f1":17.5125},{"covered":106,"used":23992,"answer_f1":17.273}],[{"covered":253,"used":24909,"answer_f1":17.2613},{"covered":165,"used":24929,"answer_f1":17.5599},{"covered":108,"used":24943,"answer_f1":17.2663}],[{"covered":260,"used":25914,"answer_f1":17.3357},{"covered":167,"used":25899,"answer_f1":17.5599},{"covered":114,"used":25910,"answer_f1":17.2698}],[{"covered":266,"used":26781,"answer_f1":17.3495},{"covered":174,"used":26874,"answer_f1":17.5599},{"covered":118,"used":26876,"answer_f1":17.2665}],[{"covered":273,"used":27806,"answer_f1":17.4138},{"covered":175,"used":27819,"answer_f1":17.5599},{"covered":120,"used":27835,"answer_f1":17.2569}],[{"covered":279,"used":28697,"answer_f1":17.4051},{"covered":181,"used":28783,"answer_f1":17.5038},{"covered":129,"used":28799,"answer_f1":17.1883}],[{"covered":286,"used":29747,"answer_f1":17.4146},{"covered":181,"used":29734,"answer_f1":17.5038},{"covered":130,"used":29742,"answer_f1":17.1958}],[{"covered":292,"used":30656,"answer_f1":17.3886},{"covered":187,"used":30713,"answer_f1":17.5269},{"covered":136,"used":30701,"answer_f1":17.2125}],[{"covered":298,"used":31578,"answer_f1":17.3712},{"covered":186,"used":31677,"answer_f1":17.6559},{"covered":141,"used":31678,"answer_f1":17.3337}],[{"covered":304,"used":32510,"answer_f1":17.3355},{"covered":191,"used":32624,"answer_f1":17.6559},{"covered":143,"used":32620,"answer_f1":17.3337}],[{"covered":310,"used":33459,"answer_f1":17.3181},{"covered":196,"used":33594,"answer_f1":17.7768},{"covered":146,"used":33597,"answer_f1":17.3189}],[{"covered":316,"used":34423,"answer_f1":17.3098},{"covered":200,"used":34543,"answer_f1":17.7768},{"covered":149,"used":34552,"answer_f1":17.3189}],[{"covered":322,"used":35398,"answer_f1":17.3441},{"covered":204,"used":35503,"answer_f1":17.7768},{"covered":153,"used":35505,"answer_f1":17.3107}],[{"covered":328,"used":36383,"answer_f1":17.3441},{"covered":207,"used":36432,"answer_f1":17.785},{"covered":158,"used":36471,"answer_f1":17.2909}],[{"covered":334,"used":37384,"answer_f1":17.3857},{"covered":205,"used":37437,"answer_f1":17.791},{"covered":163,"used":37434,"answer_f1":17.2727}],[{"covered":340,"used":38397,"answer_f1":17.4202},{"covered":208,"used":38393,"answer_f1":17.791},{"covered":167,"used":38391,"answer_f1":17.2904}],[{"covered":345,"used":39247,"answer_f1":17.3421},{"covered":211,"used":39356,"answer_f1":17.791},{"covered":175,"used":39359,"answer_f1":17.2825}],[{"covered":351,"used":40273,"answer_f1":17.3144},{"covered":220,"used":40306,"answer_f1":17.791},{"covered":178,"used":40319,"answer_f1":17.2796}],[{"covered":356,"used":41133,"answer_f1":17.3144},{"covered":222,"used":41250,"answer_f1":17.8326},{"covered":181,"used":41273,"answer_f1":17.2602}],[{"covered":362,"used":42172,"answer_f1":17.3144},{"covered":224,"used":42209,"answer_f1":17.8224},{"covered":186,"used":42219,"answer_f1":17.2949}],[{"covered":367,"used":43047,"answer_f1":17.2866},{"covered":226,"used":43177,"answer_f1":17.8224},{"covered":190,"used":43199,"answer_f1":17.2949}],[{"covered":373,"used":44103,"answer_f1":17.363},{"covered":227,"used":44127,"answer_f1":17.8224},{"covered":196,"used":44153,"answer_f1":17.3296}],[{"covered":378,"used":44988,"answer_f1":17.4009},{"covered":228,"used":45099,"answer_f1":17.8224},{"covered":199,"used":45116,"answer_f1":17.3438}],[{"covered":384,"used":46061,"answer_f1":17.3931},{"covered":236,"used":46047,"answer_f1":17.8224},{"covered":203,"used":46070,"answer_f1":17.2645}],[{"covered":389,"used":46964,"answer_f1":17.3931},{"covered":237,"used":47019,"answer_f1":17.8224},{"covered":209,"used":47019,"answer_f1":17.2917}],[{"covered":394,"used":47877,"answer_f1":17.3897},{"covered":236,"used":47972,"answer_f1":17.8571},{"covered":216,"used":47989,"answer_f1":17.3195}],[{"covered":399,"used":48795,"answer_f1":17.4418},{"covered":243,"used":48916,"answer_f1":17.8571},{"covered":216,"used":48936,"answer_f1":17.338}],[{"covered":405,"used":49906,"answer_f1":17.5579},{"covered":242,"used":49893,"answer_f1":17.878},{"covered":221,"used":49900,"answer_f1":17.3369}],[{"covered":410,"used":50839,"answer_f1":17.6829},{"covered":248,"used":50834,"answer_f1":17.878},{"covered":226,"used":50872,"answer_f1":17.32}],[{"covered":415,"used":51775,"answer_f1":17.6903},{"covered":246,"used":51822,"answer_f1":17.9315},{"covered":229,"used":51834,"answer_f1":17.294}],[{"covered":420,"used":52722,"answer_f1":17.6903},{"covered":252,"used":52766,"answer_f1":17.9315},{"covered":233,"used":52800,"answer_f1":17.294}],[{"covered":425,"used":53679,"answer_f1":17.7647},{"covered":257,"used":53734,"answer_f1":17.9315},{"covered":234,"used":53753,"answer_f1":17.2572}],[{"covered":430,"used":54641,"answer_f1":17.848},{"covered":253,"used":54699,"answer_f1":17.9505},{"covered":240,"used":54711,"answer_f1":17.2733}],[{"covered":435,"used":55606,"answer_f1":17.848},{"covered":258,"used":55673,"answer_f1":17.9505},{"covered":242,"used":55666,"answer_f1":17.3186}],[{"covered":440,"used":56583,"answer_f1":17.9395},{"covered":262,"used":56639,"answer_f1":17.9505},{"covered":246,"used":56639,"answer_f1":17.342}],[{"covered":445,"used":57569,"answer_f1":17.9673},{"covered":265,"used":57571,"answer_f1":17.9505},{"covered":253,"used":57598,"answer_f1":17.3278}],[{"covered":449,"used":58364,"answer_f1":17.9673},{"covered":268,"used":58510,"answer_f1":17.9678},{"covered":257,"used":58532,"answer_f1":17.3322}],[{"covered":454,"used":59363,"answer_f1":17.9673},{"covered":271,"used":59500,"answer_f1":17.9678},{"covered":262,"used":59516,"answer_f1":17.3515}],[{"covered":459,"used":60374,"answer_f1":18.0034},{"covered":273,"used":60461,"answer_f1":18.0512},{"covered":263,"used":60472,"answer_f1":17.2935}],[{"covered":464,"used":61390,"answer_f1":17.9696},{"covered":274,"used":61396,"answer_f1":18.0512},{"covered":266,"used":61423,"answer_f1":17.2727}],[{"covered":468,"used":62208,"answer_f1":17.9516},{"covered":275,"used":62388,"answer_f1":18.0512},{"covered":269,"used":62400,"answer_f1":17.3595}],[{"covered":473,"used":63243,"answer_f1":18.0112},{"covered":273,"used":63323,"answer_f1":18.1102},{"covered":274,"used":63343,"answer_f1":17.4125}],[{"covered":478,"used":64288,"answer_f1":18.0372},{"covered":282,"used":64280,"answer_f1":18.2144},{"covered":279,"used":64315,"answer_f1":17.3257}],[{"covered":482,"used":65129,"answer_f1":18.0372},{"covered":290,"used":65264,"answer_f1":18.217},{"covered":283,"used":65273,"answer_f1":17.3261}],[{"covered":487,"used":66190,"answer_f1":18.0655},{"covered":292,"used":66230,"answer_f1":18.217},{"covered":285,"used":66232,"answer_f1":17.3145}],[{"covered":491,"used":67046,"answer_f1":18.0655},{"covered":307,"used":67195,"answer_f1":18.0097},{"covered":290,"used":67194,"answer_f1":17.3189}],[{"covered":496,"used":68121,"answer_f1":18.1338},{"covered":320,"used":68127,"answer_f1":18.1216},{"covered":294,"used":68147,"answer_f1":17.3189}],[{"covered":500,"used":68987,"answer_f1":18.2462},{"covered":332,"used":69051,"answer_f1":18.157},{"covered":300,"used":69105,"answer_f1":17.3189}],[{"covered":505,"used":70074,"answer_f1":18.2648},{"covered":344,"used":70044,"answer_f1":18.1906},{"covered":301,"used":70079,"answer_f1":17.4231}],[{"covered":509,"used":70948,"answer_f1":18.2667},{"covered":354,"used":70948,"answer_f1":18.2047},{"covered":304,"used":71015,"answer_f1":17.4318}],[{"covered":513,"used":71830,"answer_f1":18.225},{"covered":364,"used":71910,"answer_f1":18.2047},{"covered":310,"used":71990,"answer_f1":17.4679}],[{"covered":518,"used":72942,"answer_f1":18.225},{"covered":374,"used":72941,"answer_f1":18.2094},{"covered":316,"used":72941,"answer_f1":17.4158}],[{"covered":522,"used":73839,"answer_f1":18.2438},{"covered":383,"used":73920,"answer_f1":18.2601},{"covered":320,"used":73917,"answer_f1":17.4184}],[{"covered":526,"used":74745,"answer_f1":18.2438},{"covered":391,"used":74836,"answer_f1":18.1708},{"covered":325,"used":74871,"answer_f1":17.5017}],[{"covered":530,"used":75654,"answer_f1":18.2438},{"covered":399,"used":75777,"answer_f1":18.1738},{"covered":328,"used":75812,"answer_f1":17.5017}],[{"covered":535,"used":76796,"answer_f1":18.1989},{"covered":407,"used":76742,"answer_f1":18.2085},{"covered":334,"used":76784,"answer_f1":17.5017}],[{"covered":539,"used":77715,"answer_f1":18.2284},{"covered":415,"used":77728,"answer_f1":18.1842},{"covered":339,"used":77734,"answer_f1":17.4848}],[{"covered":543,"used":78639,"answer_f1":18.2214},{"covered":422,"used":78615,"answer_f1":18.1445},{"covered":341,"used":78709,"answer_f1":17.4848}],[{"covered":547,"used":79569,"answer_f1":18.3105},{"covered":430,"used":79660,"answer_f1":18.2002},{"covered":345,"used":79677,"answer_f1":17.4848}],[{"covered":551,"used":80505,"answer_f1":18.3568},{"covered":437,"used":80595,"answer_f1":18.2002},{"covered":347,"used":80630,"answer_f1":17.4848}],[{"covered":555,"used":81448,"answer_f1":18.3497},{"covered":444,"used":81542,"answer_f1":18.2403},{"covered":352,"used":81585,"answer_f1":17.4922}],[{"covered":559,"used":82403,"answer_f1":18.3193},{"covered":451,"used":82499,"answer_f1":18.1948},{"covered":356,"used":82533,"answer_f1":17.5458}],[{"covered":563,"used":83364,"answer_f1":18.3193},{"covered":458,"used":83480,"answer_f1":18.3673},{"covered":360,"used":83509,"answer_f1":17.5226}],[{"covered":567,"used":84332,"answer_f1":18.3888},{"covered":464,"used":84341,"answer_f1":18.4194},{"covered":366,"used":84458,"answer_f1":17.5226}],[{"covered":571,"used":85304,"answer_f1":18.4107},{"covered":471,"used":85360,"answer_f1":18.4714},{"covered":368,"used":85422,"answer_f1":17.5458}],[{"covered":575,"used":86278,"answer_f1":18.4474},{"covered":478,"used":86400,"answer_f1":18.4974},{"covered":374,"used":86392,"answer_f1":17.5666}],[{"covered":579,"used":87260,"answer_f1":18.3433},{"covered":484,"used":87306,"answer_f1":18.4723},{"covered":379,"used":87359,"answer_f1":17.6205}],[{"covered":583,"used":88257,"answer_f1":18.4474},{"covered":490,"used":88226,"answer_f1":18.4289},{"covered":383,"used":88317,"answer_f1":17.7305}],[{"covered":587,"used":89264,"answer_f1":18.4266},{"covered":496,"used":89158,"answer_f1":18.393},{"covered":387,"used":89257,"answer_f1":17.7662}],[{"covered":590,"used":90029,"answer_f1":18.474},{"covered":502,"used":90118,"answer_f1":18.3152},{"covered":391,"used":90239,"answer_f1":17.8096}],[{"covered":594,"used":91059,"answer_f1":18.474},{"covered":508,"used":91091,"answer_f1":18.4182},{"covered":398,"used":91197,"answer_f1":17.82}],[{"covered":598,"used":92094,"answer_f1":18.4928},{"covered":514,"used":92081,"answer_f1":18.4182},{"covered":400,"used":92129,"answer_f1":17.7679}],[{"covered":601,"used":92874,"answer_f1":18.4928},{"covered":520,"used":93091,"answer_f1":18.4943},{"covered":405,"used":93102,"answer_f1":17.6941}],[{"covered":605,"used":93914,"answer_f1":18.4928},{"covered":525,"used":93941,"answer_f1":18.4162},{"covered":409,"used":94064,"answer_f1":17.7358}],[{"covered":609,"used":94960,"answer_f1":18.4931},{"covered":531,"used":94968,"answer_f1":18.3885},{"covered":414,"used":95026,"answer_f1":17.718}],[{"covered":612,"used":95750,"answer_f1":18.4418},{"covered":536,"used":95830,"answer_f1":18.3885},{"covered":419,"used":95989,"answer_f1":17.6688}],[{"covered":616,"used":96808,"answer_f1":18.4491},{"covered":542,"used":96878,"answer_f1":18.3607},{"covered":423,"used":96955,"answer_f1":17.7208}],[{"covered":620,"used":97883,"answer_f1":18.4491},{"covered":547,"used":97756,"answer_f1":18.4649},{"covered":428,"used":97916,"answer_f1":17.7799}],[{"covered":623,"used":98695,"answer_f1":18.4293},{"covered":553,"used":98818,"answer_f1":18.475},{"covered":433,"used":98852,"answer_f1":17.7363}],[{"covered":627,"used":99780,"answer_f1":18.4293},{"covered":558,"used":99714,"answer_f1":18.4571},{"covered":435,"used":99826,"answer_f1":17.7363}],[{"covered":630,"used":100596,"answer_f1":18.4293},{"covered":563,"used":100625,"answer_f1":18.468},{"covered":440,"used":100792,"answer_f1":17.7374}],[{"covered":634,"used":101702,"answer_f1":18.4079},{"covered":569,"used":101727,"answer_f1":18.551},{"covered":446,"used":101741,"answer_f1":17.9168}],[{"covered":637,"used":102536,"answer_f1":18.3593},{"covered":574,"used":102653,"answer_f1":18.5699},{"covered":449,"used":102712,"answer_f1":17.8937}],[{"covered":641,"used":103657,"answer_f1":18.3593},{"covered":579,"used":103586,"answer_f1":18.6949},{"covered":453,"used":103676,"answer_f1":17.9689}],[{"covered":644,"used":104502,"answer_f1":18.3593},{"covered":584,"used":104526,"answer_f1":18.7023},{"covered":459,"used":104611,"answer_f1":17.9698}],[{"covered":647,"used":105353,"answer_f1":18.3825},{"covered":589,"used":105479,"answer_f1":18.7023},{"covered":464,"used":105576,"answer_f1":17.9698}],[{"covered":651,"used":106493,"answer_f1":18.3806},{"covered":594,"used":106440,"answer_f1":18.86},{"covered":468,"used":106560,"answer_f1":18.0076}],[{"covered":654,"used":107350,"answer_f1":18.366},{"covered":599,"used":107415,"answer_f1":18.9746},{"covered":472,"used":107497,"answer_f1":18.0388}],[{"covered":657,"used":108211,"answer_f1":18.3244},{"covered":604,"used":108404,"answer_f1":18.9746},{"covered":476,"used":108472,"answer_f1":18.0537}],[{"covered":661,"used":109366,"answer_f1":18.4533},{"covered":609,"used":109400,"answer_f1":18.9746},{"covered":478,"used":109433,"answer_f1":18.0537}],[{"covered":664,"used":110236,"answer_f1":18.4533},{"covered":613,"used":110206,"answer_f1":18.9746},{"covered":482,"used":110399,"answer_f1":18.0537}],[{"covered":667,"used":111110,"answer_f1":18.4533},{"covered":618,"used":111225,"answer_f1":18.923},{"covered":488,"used":111358,"answer_f1":18.0745}],[{"covered":671,"used":112280,"answer_f1":18.4844},{"covered":623,"used":112266,"answer_f1":18.923},{"covered":495,"used":112308,"answer_f1":18.0622}],[{"covered":674,"used":113164,"answer_f1":18.4844},{"covered":627,"used":113107,"answer_f1":18.923},{"covered":501,"used":113270,"answer_f1":18.0622}],[{"covered":677,"used":114053,"answer_f1":18.6008},{"covered":632,"used":114171,"answer_f1":18.9438},{"covered":503,"used":114211,"answer_f1":18.1039}],[{"covered":680,"used":114947,"answer_f1":18.6176},{"covered":636,"used":115029,"answer_f1":19.0121},{"covered":506,"used":115182,"answer_f1":18.1398}],[{"covered":684,"used":116143,"answer_f1":18.5945},{"covered":641,"used":116110,"answer_f1":19.0716},{"covered":513,"used":116147,"answer_f1":18.1224}],[{"covered":687,"used":117048,"answer_f1":18.5945},{"covered":645,"used":116981,"answer_f1":19.0902},{"covered":517,"used":117116,"answer_f1":18.244}],[{"covered":690,"used":117957,"answer_f1":18.525},{"covered":649,"used":117863,"answer_f1":19.0486},{"covered":520,"used":118066,"answer_f1":18.1795}],[{"covered":693,"used":118870,"answer_f1":18.5186},{"covered":654,"used":118975,"answer_f1":19.0486},{"covered":526,"used":119039,"answer_f1":18.242}],[{"covered":696,"used":119792,"answer_f1":18.6019},{"covered":658,"used":119875,"answer_f1":19.0674},{"covered":529,"used":119977,"answer_f1":18.3774}],[{"covered":699,"used":120720,"answer_f1":18.6101},{"covered":662,"used":120783,"answer_f1":19.0674},{"covered":532,"used":120957,"answer_f1":18.3319}],[{"covered":702,"used":121653,"answer_f1":18.5941},{"covered":666,"used":121697,"answer_f1":19.0224},{"covered":536,"used":121893,"answer_f1":18.3653}],[{"covered":705,"used":122587,"answer_f1":18.6521},{"covered":671,"used":122850,"answer_f1":19.0363},{"covered":540,"used":122876,"answer_f1":18.4695}],[{"covered":708,"used":123526,"answer_f1":18.6508},{"covered":675,"used":123780,"answer_f1":19.0421},{"covered":545,"used":123818,"answer_f1":18.4297}],[{"covered":712,"used":124789,"answer_f1":18.6638},{"covered":679,"used":124720,"answer_f1":19.0884},{"covered":549,"used":124800,"answer_f1":18.4297}],[{"covered":715,"used":125741,"answer_f1":18.6375},{"covered":683,"used":125680,"answer_f1":19.058},{"covered":553,"used":125734,"answer_f1":18.4297}],[{"covered":718,"used":126697,"answer_f1":18.6375},{"covered":687,"used":126649,"answer_f1":19.1494},{"covered":560,"used":126717,"answer_f1":18.513}],[{"covered":721,"used":127654,"answer_f1":18.6947},{"covered":691,"used":127621,"answer_f1":19.1494},{"covered":566,"used":127675,"answer_f1":18.462}],[{"covered":724,"used":128614,"answer_f1":18.6947},{"covered":695,"used":128599,"answer_f1":19.1494},{"covered":568,"used":128616,"answer_f1":18.5497}],[{"covered":727,"used":129588,"answer_f1":18.6947},{"covered":699,"used":129594,"answer_f1":19.0452},{"covered":572,"used":129580,"answer_f1":18.567}],[{"covered":729,"used":130243,"answer_f1":18.6947},{"covered":702,"used":130345,"answer_f1":19.1285},{"covered":577,"used":130559,"answer_f1":18.4882}],[{"covered":732,"used":131229,"answer_f1":18.6947},{"covered":706,"used":131361,"answer_f1":19.1285},{"covered":581,"used":131502,"answer_f1":18.4302}],[{"covered":735,"used":132219,"answer_f1":18.6947},{"covered":710,"used":132392,"answer_f1":19.1285},{"covered":585,"used":132472,"answer_f1":18.5098}],[{"covered":738,"used":133213,"answer_f1":18.7364},{"covered":714,"used":133430,"answer_f1":19.1474},{"covered":590,"used":133433,"answer_f1":18.5098}],[{"covered":741,"used":134215,"answer_f1":18.7364},{"covered":717,"used":134211,"answer_f1":19.1474},{"covered":595,"used":134397,"answer_f1":18.5619}],[{"covered":744,"used":135223,"answer_f1":18.778},{"covered":721,"used":135259,"answer_f1":19.0963},{"covered":601,"used":135357,"answer_f1":18.614}],[{"covered":747,"used":136235,"answer_f1":18.7678},{"covered":724,"used":136053,"answer_f1":19.1037},{"covered":605,"used":136318,"answer_f1":18.6817}],[{"covered":750,"used":137251,"answer_f1":18.7678},{"covered":728,"used":137135,"answer_f1":19.0839},{"covered":608,"used":137278,"answer_f1":18.6678}],[{"covered":752,"used":137930,"answer_f1":18.7678},{"covered":732,"used":138227,"answer_f1":19.1186},{"covered":613,"used":138232,"answer_f1":18.713}],[{"covered":755,"used":138952,"answer_f1":18.7299},{"covered":735,"used":139059,"answer_f1":19.1186},{"covered":616,"used":139200,"answer_f1":18.765}],[{"covered":758,"used":139978,"answer_f1":18.7299},{"covered":738,"used":139896,"answer_f1":19.07},{"covered":620,"used":140157,"answer_f1":18.713}],[{"covered":761,"used":141010,"answer_f1":18.7299},{"covered":742,"used":141028,"answer_f1":19.0681},{"covered":624,"used":141096,"answer_f1":18.6826}],[{"covered":764,"used":142047,"answer_f1":18.7299},{"covered":745,"used":141883,"answer_f1":19.0681},{"covered":631,"used":142078,"answer_f1":18.781}],[{"covered":766,"used":142742,"answer_f1":18.7299},{"covered":749,"used":143031,"answer_f1":19.0119},{"covered":635,"used":143015,"answer_f1":18.8716}],[{"covered":769,"used":143787,"answer_f1":18.7299},{"covered":752,"used":143897,"answer_f1":19.0119},{"covered":638,"used":143983,"answer_f1":18.8716}],[{"covered":772,"used":144838,"answer_f1":18.7499},{"covered":755,"used":144770,"answer_f1":19.0119},{"covered":642,"used":144953,"answer_f1":18.8716}],[{"covered":775,"used":145891,"answer_f1":18.7499},{"covered":758,"used":145653,"answer_f1":19.0429},{"covered":645,"used":145915,"answer_f1":18.9237}],[{"covered":777,"used":146595,"answer_f1":18.7499},{"covered":762,"used":146838,"answer_f1":19.0552},{"covered":647,"used":146858,"answer_f1":18.9757}],[{"covered":780,"used":147659,"answer_f1":18.8541},{"covered":765,"used":147736,"answer_f1":19.032},{"covered":652,"used":147832,"answer_f1":19.0278}],[{"covered":783,"used":148732,"answer_f1":18.8676},{"covered":768,"used":148646,"answer_f1":18.9626},{"covered":656,"used":148784,"answer_f1":19.0594}],[{"covered":785,"used":149450,"answer_f1":18.8676},{"covered":771,"used":149563,"answer_f1":18.9978},{"covered":662,"used":149747,"answer_f1":19.1115}],[{"covered":788,"used":150533,"answer_f1":18.9206},{"covered":774,"used":150493,"answer_f1":19.0235},{"covered":664,"used":150714,"answer_f1":19.0886}],[{"covered":791,"used":151618,"answer_f1":18.8897},{"covered":777,"used":151427,"answer_f1":19.0742},{"covered":670,"used":151662,"answer_f1":19.0886}],[{"covered":793,"used":152344,"answer_f1":18.9939},{"covered":780,"used":152373,"answer_f1":19.0916},{"covered":673,"used":152638,"answer_f1":19.1407}],[{"covered":796,"used":153438,"answer_f1":18.9982},{"covered":783,"used":153323,"answer_f1":19.0609},{"covered":677,"used":153581,"answer_f1":19.1407}],[{"covered":799,"used":154535,"answer_f1":18.9982},{"covered":786,"used":154279,"answer_f1":19.1181},{"covered":681,"used":154533,"answer_f1":19.2448}],[{"covered":801,"used":155272,"answer_f1":19.062},{"covered":789,"used":155244,"answer_f1":19.1181},{"covered":684,"used":155507,"answer_f1":19.2448}],[{"covered":804,"used":156385,"answer_f1":19.0726},{"covered":792,"used":156227,"answer_f1":19.1181},{"covered":690,"used":156469,"answer_f1":19.2448}],[{"covered":806,"used":157131,"answer_f1":19.0726},{"covered":795,"used":157215,"answer_f1":19.1181},{"covered":696,"used":157424,"answer_f1":19.2647}],[{"covered":809,"used":158253,"answer_f1":19.1752},{"covered":798,"used":158214,"answer_f1":19.1181},{"covered":700,"used":158390,"answer_f1":19.289}],[{"covered":811,"used":159003,"answer_f1":19.1752},{"covered":801,"used":159221,"answer_f1":19.1598},{"covered":703,"used":159335,"answer_f1":19.2369}],[{"covered":814,"used":160131,"answer_f1":19.1752},{"covered":804,"used":160238,"answer_f1":19.1409},{"covered":708,"used":160308,"answer_f1":19.3064}],[{"covered":817,"used":161270,"answer_f1":19.071},{"covered":807,"used":161262,"answer_f1":19.1219},{"covered":710,"used":161266,"answer_f1":19.2543}],[{"covered":819,"used":162036,"answer_f1":19.0895},{"covered":809,"used":161947,"answer_f1":19.1219},{"covered":715,"used":162231,"answer_f1":19.3659}],[{"covered":822,"used":163189,"answer_f1":19.1106},{"covered":812,"used":162982,"answer_f1":19.1219},{"covered":718,"used":163195,"answer_f1":19.2096}],[{"covered":824,"used":163960,"answer_f1":19.0897},{"covered":815,"used":164026,"answer_f1":19.1219},{"covered":721,"used":164125,"answer_f1":19.2909}],[{"covered":826,"used":164738,"answer_f1":19.0897},{"covered":818,"used":165076,"answer_f1":19.1419},{"covered":726,"used":165120,"answer_f1":19.2909}],[{"covered":829,"used":165907,"answer_f1":19.0897},{"covered":820,"used":165780,"answer_f1":19.1419},{"covered":732,"used":166064,"answer_f1":19.2388}],[{"covered":831,"used":166689,"answer_f1":19.147},{"covered":823,"used":166844,"answer_f1":19.2461},{"covered":736,"used":167037,"answer_f1":19.2909}],[{"covered":834,"used":167864,"answer_f1":19.1939},{"covered":826,"used":167917,"answer_f1":19.2596},{"covered":739,"used":167972,"answer_f1":19.2909}],[{"covered":836,"used":168652,"answer_f1":19.1791},{"covered":828,"used":168638,"answer_f1":19.2596},{"covered":743,"used":168958,"answer_f1":19.2909}],[{"covered":839,"used":169838,"answer_f1":19.2326},{"covered":831,"used":169722,"answer_f1":19.247},{"covered":746,"used":169916,"answer_f1":19.2909}],[{"covered":841,"used":170632,"answer_f1":19.2326},{"covered":834,"used":170812,"answer_f1":19.3511},{"covered":749,"used":170867,"answer_f1":19.2998}],[{"covered":844,"used":171826,"answer_f1":19.2326},{"covered":836,"used":171542,"answer_f1":19.3555},{"covered":752,"used":171808,"answer_f1":19.3187}],[{"covered":846,"used":172624,"answer_f1":19.2118},{"covered":839,"used":172640,"answer_f1":19.3624},{"covered":756,"used":172799,"answer_f1":19.4229}],[{"covered":848,"used":173428,"answer_f1":19.2268},{"covered":842,"used":173750,"answer_f1":19.4299},{"covered":761,"used":173750,"answer_f1":19.4402}],[{"covered":851,"used":174648,"answer_f1":19.2268},{"covered":844,"used":174496,"answer_f1":19.4299},{"covered":764,"used":174693,"answer_f1":19.5236}],[{"covered":853,"used":175467,"answer_f1":19.2268},{"covered":847,"used":175621,"answer_f1":19.5325},{"covered":767,"used":175656,"answer_f1":19.5236}],[{"covered":855,"used":176292,"answer_f1":19.2268},{"covered":849,"used":176373,"answer_f1":19.5325},{"covered":773,"used":176604,"answer_f1":19.5652}],[{"covered":858,"used":177543,"answer_f1":19.2458},{"covered":852,"used":177514,"answer_f1":19.4472},{"covered":777,"used":177600,"answer_f1":19.6231}],[{"covered":860,"used":178383,"answer_f1":19.2458},{"covered":854,"used":178281,"answer_f1":19.4467},{"covered":781,"used":178557,"answer_f1":19.6347}],[{"covered":862,"used":179235,"answer_f1":19.2383},{"covered":857,"used":179437,"answer_f1":19.4262},{"covered":784,"used":179519,"answer_f1":19.6347}],[{"covered":864,"used":180095,"answer_f1":19.2383},{"covered":859,"used":180215,"answer_f1":19.4262},{"covered":788,"used":180468,"answer_f1":19.6231}],[{"covered":867,"used":181400,"answer_f1":19.2383},{"covered":862,"used":181388,"answer_f1":19.4834},{"covered":791,"used":181419,"answer_f1":19.6399}],[{"covered":869,"used":182279,"answer_f1":19.2383},{"covered":864,"used":182171,"answer_f1":19.5304},{"covered":796,"used":182398,"answer_f1":19.6399}],[{"covered":871,"used":183161,"answer_f1":19.2383},{"covered":867,"used":183354,"answer_f1":19.5155},{"covered":798,"used":183337,"answer_f1":19.6399}],[{"covered":873,"used":184045,"answer_f1":19.2152},{"covered":869,"used":184147,"answer_f1":19.5155},{"covered":802,"used":184319,"answer_f1":19.6399}],[{"covered":875,"used":184934,"answer_f1":19.2326},{"covered":871,"used":184944,"answer_f1":19.4947},{"covered":806,"used":185271,"answer_f1":19.6872}],[{"covered":877,"used":185835,"answer_f1":19.2326},{"covered":874,"used":186147,"answer_f1":19.5097},{"covered":810,"used":186232,"answer_f1":19.6872}],[{"covered":879,"used":186747,"answer_f1":19.2389},{"covered":876,"used":186960,"answer_f1":19.5097},{"covered":814,"used":187185,"answer_f1":19.6872}],[{"covered":882,"used":188138,"answer_f1":19.2389},{"covered":878,"used":187779,"answer_f1":19.5097},{"covered":819,"used":188131,"answer_f1":19.6872}],[{"covered":884,"used":189076,"answer_f1":19.2389},{"covered":881,"used":189027,"answer_f1":19.5097},{"covered":821,"used":189107,"answer_f1":19.5831}],[{"covered":886,"used":190017,"answer_f1":19.2389},{"covered":883,"used":189873,"answer_f1":19.5023},{"covered":825,"used":190059,"answer_f1":19.5831}],[{"covered":888,"used":190976,"answer_f1":19.3222},{"covered":885,"used":190735,"answer_f1":19.5023},{"covered":830,"used":191031,"answer_f1":19.5831}],[{"covered":890,"used":191949,"answer_f1":19.3222},{"covered":887,"used":191614,"answer_f1":19.5023},{"covered":835,"used":191989,"answer_f1":19.6872}],[{"covered":892,"used":192940,"answer_f1":19.3222},{"covered":890,"used":192958,"answer_f1":19.4791},{"covered":839,"used":192941,"answer_f1":19.6872}],[{"covered":893,"used":193436,"answer_f1":19.3222},{"covered":892,"used":193870,"answer_f1":19.4854},{"covered":842,"used":193903,"answer_f1":19.7058}],[{"covered":895,"used":194431,"answer_f1":19.3222},{"covered":894,"used":194793,"answer_f1":19.4854},{"covered":844,"used":194849,"answer_f1":19.7058}],[{"covered":897,"used":195437,"answer_f1":19.3222},{"covered":896,"used":195731,"answer_f1":19.4854},{"covered":852,"used":195840,"answer_f1":19.6364}],[{"covered":899,"used":196459,"answer_f1":19.2972},{"covered":898,"used":196684,"answer_f1":19.4854},{"covered":856,"used":196788,"answer_f1":19.7406}],[{"covered":901,"used":197507,"answer_f1":19.4014},{"covered":900,"used":197675,"answer_f1":19.4854},{"covered":862,"used":197760,"answer_f1":19.7406}],[{"covered":903,"used":198576,"answer_f1":19.4708},{"covered":902,"used":198668,"answer_f1":19.4854},{"covered":866,"used":198715,"answer_f1":19.8447}],[{"covered":905,"used":199659,"answer_f1":19.5229},{"covered":904,"used":199678,"answer_f1":19.4854},{"covered":871,"used":199677,"answer_f1":19.7614}],[{"covered":906,"used":200202,"answer_f1":19.546},{"covered":905,"used":200194,"answer_f1":19.4604},{"covered":873,"used":200615,"answer_f1":19.7406}],[{"covered":908,"used":201324,"answer_f1":19.546},{"covered":907,"used":201242,"answer_f1":19.5646},{"covered":878,"used":201596,"answer_f1":19.7406}],[{"covered":910,"used":202468,"answer_f1":19.6149},{"covered":909,"used":202311,"answer_f1":19.634},{"covered":883,"used":202539,"answer_f1":19.7614}],[{"covered":911,"used":203047,"answer_f1":19.719},{"covered":911,"used":203413,"answer_f1":19.6861},{"covered":888,"used":203496,"answer_f1":19.7614}],[{"covered":913,"used":204252,"answer_f1":19.719},{"covered":912,"used":203976,"answer_f1":19.6861},{"covered":891,"used":204479,"answer_f1":19.7614}],[{"covered":914,"used":204860,"answer_f1":19.6886},{"covered":914,"used":205160,"answer_f1":19.719},{"covered":897,"used":205428,"answer_f1":19.8447}],[{"covered":916,"used":206086,"answer_f1":19.6626},{"covered":916,"used":206378,"answer_f1":19.6886},{"covered":900,"used":206384,"answer_f1":19.8447}],[{"covered":917,"used":206734,"answer_f1":19.6626},{"covered":917,"used":206994,"answer_f1":19.6626},{"covered":902,"used":207345,"answer_f1":19.8447}],[{"covered":919,"used":208094,"answer_f1":19.6105},{"covered":919,"used":208315,"answer_f1":19.6626},{"covered":907,"used":208316,"answer_f1":19.7935}],[{"covered":920,"used":208800,"answer_f1":19.6105},{"covered":920,"used":209002,"answer_f1":19.6105},{"covered":912,"used":209237,"answer_f1":19.6893}],[{"covered":921,"used":209632,"answer_f1":19.6112},{"covered":921,"used":209708,"answer_f1":19.6105},{"covered":917,"used":210187,"answer_f1":19.6112}],[{"covered":922,"used":210488,"answer_f1":19.6112},{"covered":922,"used":210540,"answer_f1":19.6112},{"covered":922,"used":211124,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}],[{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112},{"covered":923,"used":211396,"answer_f1":19.6112}]]}}</script>
+  <script>
+(() => {
+  'use strict';
+
+  const byId = (id) => document.getElementById(id);
+  const data = JSON.parse(byId('demo-data').textContent);
+  const evidence = byId('evidence');
+  const caseSelect = byId('case-select');
+  const budgetInput = byId('budget');
+  const batchRows = byId('batch-rows');
+  const tourPanel = byId('tour');
+  const tourToggle = byId('tour-toggle');
+  const tourPointer = byId('tour-pointer');
+  const clickHalo = byId('click-halo');
+  const mouseAvailable = matchMedia('(hover: hover) and (pointer: fine)');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const counts = new Intl.NumberFormat('zh-CN');
+  const scores = new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 2 });
+  const languages = new Intl.DisplayNames('zh-CN', { type: 'language' });
+  const tabs = { case: byId('tab-case'), batch: byId('tab-batch') };
+  const modes = {
+    original: byId('mode-original'),
+    selected: byId('mode-selected'),
+    full: byId('mode-full'),
+  };
+
+  const tourLength = 52;
+  const tourSteps = [
+    {
+      start: 0, mode: 'original', refs: ['p00.3'],
+      control: '#mode-original',
+      caption: '原文回答「从2015年以来」，引用说的是主场使用时间。',
+    },
+    {
+      start: 7, mode: 'selected', refs: ['p00.1'],
+      control: '#mode-selected',
+      caption: '选译一段，花 141 个源词元，找到了俱乐部成立日期。',
+    },
+    {
+      start: 16, mode: 'selected', refs: ['p07.0', 'p00.0'], showGold: true,
+      control: '#gold-toggle',
+      caption: '日期答对了，标准证据仍漏引两句，其中一句说明租借关系。',
+    },
+    {
+      start: 25, mode: 'full', refs: ['p00.3'],
+      control: '#mode-full',
+      caption: '全译花 719 个源词元，模型又引用了主场使用时间。',
+    },
+    {
+      start: 32, budget: 100,
+      control: '#tab-batch',
+      caption: '题均预算 100，短段优先覆盖 612 题，答案 F1 在三种策略中最高。',
+    },
+    {
+      start: 42, budget: 150,
+      control: '[data-budget="150"]',
+      caption: '题均预算 150，文字失配优先以 19.0119 的答案 F1 领先。',
+    },
+  ];
+
+  let caseId = data.case_order[0];
+  let mode = 'original';
+  let showGold = false;
+  let tour = null;
+  let frameId = 0;
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function selectView(view) {
+    for (const [name, tab] of Object.entries(tabs)) {
+      const active = name === view;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      byId(`view-${name}`).hidden = !active;
+    }
+  }
+
+  function scrollBehavior() {
+    return reducedMotion.matches ? 'instant' : 'smooth';
+  }
+
+  function revealInPage(targets) {
+    const padding = 12;
+    const visibleTop = (tourPanel.hidden ? 0 : tourPanel.offsetHeight) + padding;
+    const visibleBottom = window.innerHeight - padding;
+    const places = targets.map((target) => target.getBoundingClientRect());
+    const first = Math.min(...places.map((place) => place.top));
+    const last = Math.max(...places.map((place) => place.bottom));
+    const showAll = last - first <= visibleBottom - visibleTop;
+    const top = showAll ? first : places[0].top;
+    const bottom = showAll ? last : places[0].bottom;
+    const offset = Math.min(0, top - visibleTop) || Math.max(0, bottom - visibleBottom);
+    if (offset) window.scrollBy({ top: offset, behavior: scrollBehavior() });
+  }
+
+  function spotlightSentences(refs, focusTarget = false, scroll = true) {
+    for (const marked of evidence.querySelectorAll('.is-spotlit')) {
+      marked.classList.remove('is-spotlit');
+    }
+
+    const sentences = refs.map((ref) => byId(`sentence-${ref}`)).filter(Boolean);
+    if (!sentences.length) return;
+    for (const sentence of sentences) {
+      sentence.closest('.paragraph').open = true;
+      sentence.classList.add('is-spotlit');
+    }
+    if (!scroll) return;
+
+    const primary = sentences[0];
+    if (focusTarget) primary.focus({ preventScroll: true });
+    const behavior = scrollBehavior();
+    if (['auto', 'scroll'].includes(getComputedStyle(evidence).overflowY)) {
+      const bounds = evidence.getBoundingClientRect();
+      const places = sentences.map((sentence) => sentence.getBoundingClientRect());
+      const first = Math.min(...places.map((place) => place.top));
+      const last = Math.max(...places.map((place) => place.bottom));
+      const center = last - first <= evidence.clientHeight - 24
+        ? (first + last) / 2
+        : (places[0].top + places[0].bottom) / 2;
+      evidence.scrollTo({ top: evidence.scrollTop + center - bounds.top - evidence.clientHeight / 2, behavior });
+    } else {
+      const context = tour && !showGold ? [byId('case-answer')] : [];
+      revealInPage([...sentences, ...context]);
+    }
+  }
+
+  function sentenceText(text, language, ref) {
+    const line = element('p', 'sentence-text');
+    line.dir = 'auto';
+    line.lang = language;
+    let term;
+
+    if (caseId === 822 && ref === 'p00.1') {
+      term = text.match(/1945年6月28日|28 جون 1945|1945/)?.[0];
+    } else if (caseId === 822 && ref === 'p00.3') {
+      term = text.match(/2015年|2015/)?.[0];
+    } else if (caseId === 822 && ref === 'p00.0') {
+      term = text.match(/蒙特利德足球俱乐部|کلب ڈی فٹ بال مونٹیری/)?.[0];
+    } else if (caseId === 822 && ref === 'p07.0') {
+      term = text.match(/με δανεισμό από την Μοντερέι|借钱/)?.[0];
+    } else if (caseId === 245 && ref === 'p01.0' && language === 'zh') {
+      term = '量子力学';
+    }
+
+    const start = term ? text.indexOf(term) : -1;
+    if (start < 0) {
+      line.textContent = text;
+    } else {
+      line.append(text.slice(0, start), element('strong', 'key-text', term), text.slice(start + term.length));
+    }
+    return line;
+  }
+
+  function renderSentence(sentence, language, translated, isCited, isGold) {
+    const row = element('div', 'sentence');
+    row.id = `sentence-${sentence.id}`;
+    row.dataset.sentence = sentence.id;
+    row.tabIndex = -1;
+    if (isCited) row.dataset.cited = '';
+    if (isGold) row.dataset.gold = isCited ? 'cited' : 'missing';
+
+    const translation = translated ? sentence.translation : null;
+    const content = element('div', 'sentence-content');
+    content.append(sentenceText(translation ?? sentence.text, translation === null ? language : 'zh', sentence.id));
+
+    if (isCited) content.append(element('span', 'sentence-tag model-tag', '模型引用'));
+    if (isGold) {
+      content.append(element('span', 'sentence-tag reference-tag', isCited ? '标准证据' : '漏引的标准证据'));
+    }
+    if (translation !== null) {
+      const original = element('details', 'source-version');
+      original.append(element('summary', '', '对照原文'), sentenceText(sentence.text, language, sentence.id));
+      content.append(original);
+    }
+
+    row.append(element('span', 'sentence-id', sentence.id), content);
+    return row;
+  }
+
+  function renderEvidence(record, result, refs) {
+    const cited = new Set(result.citations);
+    const gold = new Set(showGold ? record.reference_support : []);
+    const translated = new Set(result.translated_paragraphs);
+    const relevant = [...(refs ?? []), ...cited, ...gold].map((ref) => ref.split('.')[0]);
+    const byParagraph = new Map(record.paragraphs.map((paragraph) => [paragraph.id, paragraph]));
+
+    // Preserve the source IDs while bringing referenced paragraphs into view.
+    const order = new Set([...relevant, ...byParagraph.keys()]);
+    const paragraphs = [];
+
+    for (const id of order) {
+      const paragraph = byParagraph.get(id);
+      if (!paragraph) continue;
+      const isTranslated = translated.has(id);
+      const group = element('details', 'paragraph');
+      group.open = relevant.includes(id) || (!relevant.length && id === record.paragraphs[0].id);
+      group.dataset.paragraph = id;
+      const summary = element('summary');
+      const heading = isTranslated ? paragraph.translated_title : null;
+      const title = element('bdi', 'paragraph-title', heading ?? paragraph.title);
+      title.lang = heading === null ? paragraph.language : 'zh';
+      const language = languages.of(paragraph.language);
+      const status = isTranslated ? `${language} → 中文` : `${language}原文`;
+      summary.append(element('span', 'paragraph-id', id), title, element('span', 'translation-state', status));
+      const body = element('div', 'paragraph-body');
+      for (const sentence of paragraph.sentences) {
+        body.append(renderSentence(sentence, paragraph.language, isTranslated, cited.has(sentence.id), gold.has(sentence.id)));
+      }
+      group.append(summary, body);
+      paragraphs.push(group);
+    }
+
+    evidence.replaceChildren(...paragraphs);
+    evidence.scrollTop = 0;
+  }
+
+  function citation(ref, reference, alreadyCited) {
+    const button = element('button', reference ? 'citation reference' : 'citation', ref);
+    button.type = 'button';
+    button.dataset.sentenceTarget = ref;
+    if (reference) {
+      const label = alreadyCited ? '已引用' : '漏引';
+      button.dataset.cited = String(alreadyCited);
+      button.append(element('span', 'citation-status', label));
+      button.setAttribute('aria-label', `标准证据 ${ref}，${label}`);
+    } else {
+      button.setAttribute('aria-label', `查看模型引用 ${ref}`);
+    }
+    button.addEventListener('click', () => {
+      closeTour();
+      spotlightSentences([ref], true);
+    });
+    return button;
+  }
+
+  function renderCase(refs) {
+    const record = data.cases[caseId];
+    const result = record.modes[mode];
+    const answer = byId('case-answer');
+    caseSelect.value = String(caseId);
+    byId('view-case').dataset.case = String(caseId);
+    byId('view-case').dataset.mode = mode;
+    byId('case-question').textContent = record.question;
+    answer.textContent = result.answer;
+    answer.classList.remove('is-spotlit');
+    answer.dataset.result = result.answer_f1 === 100 ? 'match' : result.answer_f1 > 0 ? 'partial' : 'miss';
+    byId('case-cost').textContent = counts.format(result.source_tokens);
+    byId('answer-f1').textContent = scores.format(result.answer_f1);
+    byId('support-f1').textContent = scores.format(result.support_f1);
+
+    for (const [name, button] of Object.entries(modes)) {
+      button.setAttribute('aria-pressed', String(mode === name));
+      button.querySelector('[data-mode-cost]').textContent = counts.format(record.modes[name].source_tokens);
+    }
+    byId('citations').replaceChildren(...result.citations.map((ref) => citation(ref, false, false)));
+
+    const goldToggle = byId('gold-toggle');
+    goldToggle.setAttribute('aria-expanded', String(showGold));
+    goldToggle.lastElementChild.textContent = showGold ? '收起标准证据' : '查看标准证据';
+    byId('gold-panel').hidden = !showGold;
+    byId('reference-answer').textContent = showGold ? record.reference_answer : '';
+    byId('gold-refs').replaceChildren(...(showGold
+      ? record.reference_support.map((ref) => citation(ref, true, result.citations.includes(ref)))
+      : []));
+
+    renderEvidence(record, result, refs);
+    spotlightSentences(refs ?? result.citations, false, refs !== undefined);
+  }
+
+  function renderBudget(budget, spotlight = false) {
+    const batch = data.batch;
+    budgetInput.value = String(budget);
+    budgetInput.setAttribute('aria-valuetext', `每题 ${budget} 个源词元`);
+    byId('budget-value').textContent = counts.format(budget);
+    byId('budget-total').textContent = counts.format(budget * batch.size);
+    byId('batch-size').textContent = counts.format(batch.size);
+    const baseline = byId('batch-baseline');
+    if (baseline) baseline.textContent = batch.budgets[0][0].answer_f1.toFixed(4);
+
+    for (const button of byId('budget-shortcuts').querySelectorAll('[data-budget]')) {
+      button.setAttribute('aria-pressed', String(Number(button.dataset.budget) === budget));
+    }
+
+    const results = batch.budgets[budget];
+    const bestScore = Math.max(...results.map((result) => result.answer_f1));
+    const leaders = batch.strategies.filter((_, index) => results[index].answer_f1 === bestScore);
+    const rows = batch.strategies.map((strategy, index) => {
+      const result = results[index];
+      const row = element('tr');
+      row.dataset.strategy = strategy.id;
+      if (leaders.length === 1 && leaders[0] === strategy) {
+        row.classList.add('is-leader');
+        if (spotlight) row.classList.add('is-spotlit');
+      }
+
+      const label = element('th', 'strategy-label', strategy.label);
+      label.scope = 'row';
+      const score = element('td', 'score-cell');
+      const track = element('span', 'score-track');
+      const fill = element('span', 'score-fill');
+      fill.style.width = `${result.answer_f1}%`;
+      track.setAttribute('aria-hidden', 'true');
+      track.append(fill);
+      score.append(element('span', 'score-number', result.answer_f1.toFixed(4)), track);
+
+      row.append(label, element('td', 'covered', counts.format(result.covered)), element('td', 'budget-used', counts.format(result.used)), score);
+      return row;
+    });
+    batchRows.replaceChildren(...rows);
+
+    let verdict = '三种策略的答案 F1 相同。';
+    if (leaders.length === 1) {
+      verdict = `${leaders[0].label}的答案 F1 最高。`;
+    } else if (leaders.length !== batch.strategies.length) {
+      verdict = `${leaders.map((strategy) => strategy.label).join('、')}的答案 F1 并列最高。`;
+    }
+    byId('batch-verdict').textContent = verdict;
+
+    const highlighted = batchRows.querySelector('.is-spotlit');
+    if (highlighted && matchMedia('(max-width: 720px)').matches) {
+      revealInPage([highlighted, budgetInput]);
+    }
+  }
+
+  function displayTourStep(index) {
+    const step = tourSteps[index];
+    tour.index = index;
+    byId('tour-count').textContent = `${index + 1} / ${tourSteps.length}`;
+    byId('tour-caption').textContent = step.caption;
+    const previous = byId('tour-prev');
+    const next = byId('tour-next');
+    const focused = document.activeElement;
+    previous.disabled = index === 0;
+    next.disabled = index === tourSteps.length - 1;
+    if ((focused === previous && previous.disabled) || (focused === next && next.disabled)) {
+      tourToggle.focus({ preventScroll: true });
+    }
+
+    if (step.budget === undefined) {
+      caseId = 822;
+      mode = step.mode;
+      showGold = Boolean(step.showGold);
+      selectView('case');
+      renderCase(step.refs);
+      byId('case-answer').classList.toggle('is-spotlit', index === 1);
+    } else {
+      selectView('batch');
+      renderBudget(step.budget, true);
+    }
+  }
+
+  function showTourPlayback() {
+    tourToggle.textContent = tour.started !== null ? '暂停' : tour.elapsed >= tourLength * 1000 ? '重播' : '继续';
+  }
+
+  function showClick(x, y) {
+    if (reducedMotion.matches) return;
+    clickHalo.style.translate = `${x - 17}px ${y - 17}px`;
+    for (const animation of clickHalo.getAnimations()) animation.cancel();
+    clickHalo.animate([
+      { opacity: .85, transform: 'scale(.32)' },
+      { opacity: .72, offset: .32 },
+      { opacity: 0, transform: 'scale(1.16)' },
+    ], { duration: 620, easing: 'ease-out' });
+  }
+
+  function positionTourPointer(target, reading = false, press = false) {
+    const bounds = target.getBoundingClientRect();
+    const x = reading ? bounds.right + 6 : bounds.left + bounds.width * .77;
+    const y = bounds.top + bounds.height * .66;
+    tourPointer.hidden = bounds.width === 0 || x > window.innerWidth - 20 || y < 0 || y > window.innerHeight - 28;
+    if (tourPointer.hidden) return;
+    tourPointer.style.translate = `${x}px ${y}px`;
+    if (press) showClick(x, y);
+  }
+
+  function updateTourPointer(elapsed) {
+    if (!mouseAvailable.matches || reducedMotion.matches) {
+      tourPointer.hidden = true;
+      return;
+    }
+    const step = tourSteps[tour.index];
+    const next = tourSteps[tour.index + 1];
+    const offset = elapsed - step.start;
+    let phase;
+    if (next && elapsed >= next.start - .75) phase = 'next';
+    else if (offset >= 3) phase = 'reading';
+    else if (offset >= 2) phase = 'cite-press';
+    else if (offset >= 1.37) phase = 'cite';
+    else if (offset >= .26) phase = 'press';
+    else phase = 'control';
+
+    if (phase === tour.pointerPhase) return;
+    tour.pointerPhase = phase;
+    const citation = step.showGold ? '#gold-refs .citation:last-child' : '#citations .citation';
+    const shortcut = `[data-budget="${step.budget}"]`;
+    const reading = step.budget === undefined
+      ? `[data-sentence="${step.refs[0]}"] .key-text`
+      : '.comparison .is-leader .score-number';
+    const cues = {
+      next: next?.control,
+      reading,
+      cite: step.budget === undefined ? citation : shortcut,
+      'cite-press': step.budget === undefined ? citation : shortcut,
+      press: step.control,
+      control: step.control,
+    };
+    const target = document.querySelector(cues[phase]);
+    if (target) positionTourPointer(target, phase === 'reading', phase.endsWith('press'));
+  }
+
+  function playFrame(now) {
+    if (tour === null || tour.started === null) return;
+    const elapsed = Math.min(tourLength, (tour.elapsed + now - tour.started) / 1000);
+    const index = tourSteps.findIndex((_, i) => i === tourSteps.length - 1 || elapsed < tourSteps[i + 1].start);
+    byId('tour-progress').value = elapsed;
+    if (index !== tour.index) displayTourStep(index);
+    updateTourPointer(elapsed);
+
+    if (elapsed < tourLength) {
+      frameId = requestAnimationFrame(playFrame);
+    } else {
+      tour.elapsed = tourLength * 1000;
+      tour.started = null;
+      tourPointer.hidden = true;
+      showTourPlayback();
+    }
+  }
+
+  function seekTour(index, playing) {
+    cancelAnimationFrame(frameId);
+    const offset = tourSteps[index].start;
+    tour.elapsed = offset * 1000;
+    tour.started = playing ? performance.now() : null;
+    tour.pointerPhase = null;
+    if (!playing) tourPointer.hidden = true;
+    byId('tour-progress').value = offset;
+    displayTourStep(index);
+    showTourPlayback();
+    if (playing) frameId = requestAnimationFrame(playFrame);
+  }
+
+  function startTour() {
+    tour = { index: 0, elapsed: 0, started: null };
+    tourPanel.hidden = false;
+    byId('tour-start').setAttribute('aria-expanded', 'true');
+    if (mouseAvailable.matches && !reducedMotion.matches) positionTourPointer(byId('tour-start'));
+    seekTour(0, true);
+    tourToggle.focus({ preventScroll: true });
+  }
+
+  function closeTour(restoreFocus = false) {
+    if (tour === null) return;
+    cancelAnimationFrame(frameId);
+    tour = null;
+    tourPanel.hidden = true;
+    tourPointer.hidden = true;
+    byId('tour-start').setAttribute('aria-expanded', 'false');
+    byId('case-answer').classList.remove('is-spotlit');
+    batchRows.querySelector('.is-spotlit')?.classList.remove('is-spotlit');
+    if (restoreFocus) byId('tour-start').focus();
+  }
+
+  function toggleTour() {
+    if (tour.started !== null) {
+      cancelAnimationFrame(frameId);
+      tour.elapsed += performance.now() - tour.started;
+      tour.started = null;
+      tourPointer.hidden = true;
+    } else if (tour.elapsed >= tourLength * 1000) {
+      seekTour(0, true);
+      return;
+    } else {
+      tour.started = performance.now();
+      tour.pointerPhase = null;
+      frameId = requestAnimationFrame(playFrame);
+    }
+    showTourPlayback();
+  }
+
+  for (const [view, tab] of Object.entries(tabs)) {
+    tab.addEventListener('click', () => {
+      closeTour();
+      selectView(view);
+    });
+    tab.addEventListener('keydown', (event) => {
+      const keys = { ArrowLeft: view === 'case' ? 'batch' : 'case', ArrowRight: view === 'case' ? 'batch' : 'case', Home: 'case', End: 'batch' };
+      const next = keys[event.key];
+      if (next === undefined) return;
+      event.preventDefault();
+      closeTour();
+      selectView(next);
+      tabs[next].focus();
+    });
+  }
+
+  caseSelect.addEventListener('change', () => {
+    closeTour();
+    caseId = Number(caseSelect.value);
+    mode = 'original';
+    showGold = false;
+    renderCase();
+  });
+  for (const [name, button] of Object.entries(modes)) {
+    button.addEventListener('click', () => {
+      closeTour();
+      mode = name;
+      renderCase();
+    });
+  }
+  byId('gold-toggle').addEventListener('click', () => {
+    closeTour();
+    showGold = !showGold;
+    const record = data.cases[caseId];
+    const missed = record.reference_support.filter((ref) => !record.modes[mode].citations.includes(ref)).reverse();
+    renderCase(showGold && missed.length ? missed : undefined);
+  });
+
+  budgetInput.max = String(data.batch.max_budget);
+  budgetInput.addEventListener('input', () => {
+    closeTour();
+    renderBudget(budgetInput.valueAsNumber);
+  });
+  for (const button of byId('budget-shortcuts').querySelectorAll('[data-budget]')) {
+    button.addEventListener('click', () => {
+      closeTour();
+      renderBudget(Number(button.dataset.budget));
+    });
+  }
+
+  byId('tour-start').addEventListener('click', startTour);
+  byId('tour-prev').addEventListener('click', () => seekTour(tour.index - 1, tour.started !== null));
+  tourToggle.addEventListener('click', toggleTour);
+  byId('tour-next').addEventListener('click', () => seekTour(tour.index + 1, tour.started !== null));
+  byId('tour-exit').addEventListener('click', () => closeTour(true));
+  document.addEventListener('pointerdown', (event) => {
+    if (event.isPrimary && event.button === 0 && event.target.closest('button:not(:disabled), summary, select, #budget')) {
+      showClick(event.clientX, event.clientY);
+    }
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && tour !== null) closeTour(true);
+  });
+
+  selectView('case');
+  renderCase();
+  renderBudget(100);
+})();
+</script>
+</body>
+</html>

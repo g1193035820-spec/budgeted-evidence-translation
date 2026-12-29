@@ -1,0 +1,35 @@
+{
+  "config": "xhotpotqa_v1_1_audited",
+  "revision": "1d29e7918cf1acc045726c70fddba82371833090",
+  "split": "train",
+  "subset": "remaining_after_pilot01",
+  "disjoint_from": "pilot01",
+  "pilot01_sample_sha": "f69eee7414a942c25957b762ac370f6eccf183621ff03d53ac94e7e9bf8ac0b0",
+  "total": 15661,
+  "en_bridge": 503,
+  "eligibility": {
+    "no_unique_answer_hit": 79,
+    "eligible": 386,
+    "no_translation_needed_on_one_side": 37,
+    "invalid_support": 1
+  },
+  "eligible_by_status": {
+    "accepted": 366,
+    "quarantined": 20
+  },
+  "sample_by_status": {
+    "accepted": 326,
+    "quarantined": 12
+  },
+  "seed": 20261219,
+  "hashes": {
+    "data/xhotpotqa_v1_1_audited/train-00000.parquet": "bf4be1fe50485604c0dad020a477174434b4194ed0f0f31bada8945f30edefdd",
+    "data/xhotpotqa_v1_1_audited/train-00001.parquet": "60ca6d6a0a94f69bc0c243f85f0e1f81dba8147f6cf6447b69794e652790bd90",
+    "data/xhotpotqa_v1_1_audited/train-00002.parquet": "6f412bb6e82998571cb3e88860d2282cd9ed8c9866092625ec7459b20352dfe7",
+    "data/xhotpotqa_v1_1_audited/train-00003.parquet": "139817d2353a7aa4cb6ff343680cf6885b2ab7edf771e55c34f1b90e0d73c855"
+  },
+  "sample_sha": "2a9a22f1ac6459c236336706c6c85a80f89b3f2d4d564668e6f1286953b7e3c8",
+  "labels_sha": "2e708299cd2472a6481fe116b86d69e4ad971120ed0727ca730441cf5fd1c9d1",
+  "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+  "pyarrow": "23.0.1"
+}

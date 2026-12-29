@@ -1,0 +1,236 @@
+{
+  "overall": {
+    "n": 960,
+    "ans_top1": 33.85,
+    "brg_top1": 40.94,
+    "ans_in_pair": 51.35,
+    "brg_in_pair": 67.92,
+    "both_in_pair": 33.65
+  },
+  "calibration": {
+    "answer_raw_auc": 0.7422,
+    "answer_norm_auc": 0.7532,
+    "answer_norm_ap": 0.3359,
+    "answer_raw_ece": 0.004,
+    "answer_norm_ece": 0.007,
+    "answer_raw_brier": 0.0817,
+    "answer_norm_brier": 0.0818,
+    "bridge_norm_auc": 0.8492,
+    "bridge_norm_ece": 0.0132,
+    "top1_answer_ece": 0.0476,
+    "top1_bridge_ece": 0.0649
+  },
+  "posterior_quartiles": [
+    {
+      "quartile": "Q1",
+      "n": 240,
+      "mean_p_hat": 0.215,
+      "emp_ans_top1": 20.8
+    },
+    {
+      "quartile": "Q2",
+      "n": 240,
+      "mean_p_hat": 0.274,
+      "emp_ans_top1": 25.4
+    },
+    {
+      "quartile": "Q3",
+      "n": 240,
+      "mean_p_hat": 0.338,
+      "emp_ans_top1": 29.2
+    },
+    {
+      "quartile": "Q4",
+      "n": 240,
+      "mean_p_hat": 0.481,
+      "emp_ans_top1": 60.0
+    }
+  ],
+  "stratified": {
+    "All val24": {
+      "n": 960,
+      "ans_top1": 33.85,
+      "brg_top1": 40.94,
+      "ans_in_pair": 51.35,
+      "brg_in_pair": 67.92,
+      "both_in_pair": 33.65
+    },
+    "Non-Latin (11 langs)": {
+      "n": 440,
+      "ans_top1": 31.59,
+      "brg_top1": 37.95,
+      "ans_in_pair": 48.86,
+      "brg_in_pair": 63.18,
+      "both_in_pair": 29.55
+    },
+    "Latin non-EN (12 langs)": {
+      "n": 480,
+      "ans_top1": 34.58,
+      "brg_top1": 43.75,
+      "ans_in_pair": 52.5,
+      "brg_in_pair": 72.92,
+      "both_in_pair": 37.5
+    },
+    "High-resource (10 langs)": {
+      "n": 400,
+      "ans_top1": 36.75,
+      "brg_top1": 43.25,
+      "ans_in_pair": 54.75,
+      "brg_in_pair": 70.0,
+      "both_in_pair": 37.5
+    },
+    "Mid-resource (10 langs)": {
+      "n": 400,
+      "ans_top1": 33.75,
+      "brg_top1": 41.0,
+      "ans_in_pair": 51.5,
+      "brg_in_pair": 66.25,
+      "both_in_pair": 34.0
+    },
+    "Low-resource (3 langs: bn,ur,sw)": {
+      "n": 120,
+      "ans_top1": 19.17,
+      "brg_top1": 33.33,
+      "ans_in_pair": 35.0,
+      "brg_in_pair": 69.17,
+      "both_in_pair": 20.0
+    },
+    "English (en)": {
+      "n": 40,
+      "ans_top1": 50.0,
+      "brg_top1": 40.0,
+      "ans_in_pair": 65.0,
+      "brg_in_pair": 60.0,
+      "both_in_pair": 32.5
+    },
+    "Chinese spotlight (zh)": {
+      "n": 40,
+      "ans_top1": 32.5,
+      "brg_top1": 25.0,
+      "ans_in_pair": 55.0,
+      "brg_in_pair": 40.0,
+      "both_in_pair": 15.0
+    }
+  },
+  "group_importance": {
+    "1-hop E5 Query-Para Sim": {
+      "n_feats": 14,
+      "drop_ans_top1": 1.18,
+      "drop_brg_top1": 32.36,
+      "drop_ans_auc": 0.0152,
+      "drop_brg_auc": 0.246
+    },
+    "2-hop Entity Chain & Joint": {
+      "n_feats": 23,
+      "drop_ans_top1": 23.6,
+      "drop_brg_top1": -3.16,
+      "drop_ans_auc": 0.2043,
+      "drop_brg_auc": 0.0308
+    },
+    "Bridge Entity Title Match": {
+      "n_feats": 2,
+      "drop_ans_top1": 0.52,
+      "drop_brg_top1": 0.06,
+      "drop_ans_auc": 0.0005,
+      "drop_brg_auc": 0.0
+    },
+    "Language & Script Prior": {
+      "n_feats": 6,
+      "drop_ans_top1": 0.91,
+      "drop_brg_top1": 2.48,
+      "drop_ans_auc": 0.0042,
+      "drop_brg_auc": 0.0128
+    },
+    "LUAR PPL & Fertility": {
+      "n_feats": 2,
+      "drop_ans_top1": 0.69,
+      "drop_brg_top1": 0.9,
+      "drop_ans_auc": 0.008,
+      "drop_brg_auc": 0.0042
+    }
+  },
+  "top10_answer_features": [
+    [
+      "z_ent_orig_cent",
+      0.0149
+    ],
+    [
+      "z_ent_mt_cent",
+      0.0081
+    ],
+    [
+      "rk_sim_h2_dyn_joint",
+      0.0062
+    ],
+    [
+      "rk_ent_mt_raw",
+      0.0059
+    ],
+    [
+      "is_ent_mt_best_script_prior",
+      0.0057
+    ],
+    [
+      "z_sim_h2_dyn_joint",
+      0.0047
+    ],
+    [
+      "eq_q_lang",
+      0.0043
+    ],
+    [
+      "z_sim_q_script_prior",
+      0.0041
+    ],
+    [
+      "z_nll_per_char",
+      0.0035
+    ],
+    [
+      "z_sim_q",
+      0.0033
+    ]
+  ],
+  "top10_bridge_features": [
+    [
+      "z_sim_q_centered",
+      0.037
+    ],
+    [
+      "eq_q_lang",
+      0.011
+    ],
+    [
+      "sim_q_centered",
+      0.0095
+    ],
+    [
+      "z_sim_q_script_prior",
+      0.0067
+    ],
+    [
+      "z_sim_h2_dyn_joint",
+      0.005
+    ],
+    [
+      "sim_q",
+      0.0048
+    ],
+    [
+      "z_sim_q",
+      0.0047
+    ],
+    [
+      "z_nll_per_char",
+      0.0036
+    ],
+    [
+      "rk_sim_h2_dyn_joint",
+      0.0035
+    ],
+    [
+      "sim_q_script_prior",
+      0.0023
+    ]
+  ]
+}

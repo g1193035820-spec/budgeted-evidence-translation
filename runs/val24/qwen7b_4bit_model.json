@@ -1,0 +1,10 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "quantization": "bitsandbytes_nf4_double_quant_fp16_compute",
+  "download_manifest_sha": "fba4da05cd2cac1fc5865686b5a80748a015113984075293b32e6b38a3cd24f8",
+  "torch": "2.4.1+cu121",
+  "transformers": "4.46.3",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "sample_sha": "65c1d74bb946cfe45db1ea52b7316d473df9c3a6fbd4486e3c7d713853f7f031"
+}

@@ -1,0 +1,299 @@
+{
+  "builder": {
+    "git_revision": "65e0d29188b6df0219d4e1c7342306e46e4f0300",
+    "script_sha256": "8720f36df1bb6a74dee0f7764b8a20df8df04d907c88f66f64c8befd403f8821",
+    "version": "xhotpotqa-public-v1-builder/1.2.0"
+  },
+  "config_name": "xhotpotqa_v1_1_audited",
+  "environment": {
+    "ijson": "3.4.0.post0",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pyarrow": "21.0.0",
+    "python": "3.12.13",
+    "python_implementation": "CPython"
+  },
+  "files": {
+    "data/xhotpotqa_v1_1_audited/train-00000.parquet": {
+      "bytes": 27950747,
+      "rows": 5000,
+      "sha256": "bf4be1fe50485604c0dad020a477174434b4194ed0f0f31bada8945f30edefdd"
+    },
+    "data/xhotpotqa_v1_1_audited/train-00001.parquet": {
+      "bytes": 28031626,
+      "rows": 5000,
+      "sha256": "60ca6d6a0a94f69bc0c243f85f0e1f81dba8147f6cf6447b69794e652790bd90"
+    },
+    "data/xhotpotqa_v1_1_audited/train-00002.parquet": {
+      "bytes": 28006955,
+      "rows": 5000,
+      "sha256": "6f412bb6e82998571cb3e88860d2282cd9ed8c9866092625ec7459b20352dfe7"
+    },
+    "data/xhotpotqa_v1_1_audited/train-00003.parquet": {
+      "bytes": 3853961,
+      "rows": 661,
+      "sha256": "139817d2353a7aa4cb6ff343680cf6885b2ab7edf771e55c34f1b90e0d73c855"
+    },
+    "data/xhotpotqa_v1_1_audited/validation-00000.parquet": {
+      "bytes": 28119618,
+      "rows": 5000,
+      "sha256": "51dfe09538fdac9a11942e01aafcef98e998bfd24d00b39c152c07d6ad78977d"
+    },
+    "data/xhotpotqa_v1_1_audited/validation-00001.parquet": {
+      "bytes": 13549008,
+      "rows": 2405,
+      "sha256": "5f3c8965684eb1a78e2eb28b5da2be261f1dc8373e4e6c90f5b619f83183e784"
+    }
+  },
+  "inputs": {
+    "ordered_inputs": [
+      {
+        "bytes": 566426227,
+        "name": "hotpot_train_v1.1.json",
+        "ordinal": 0,
+        "role": "train_source",
+        "sha256": "26650cf50234ef5fb2e664ed70bbecdfd87815e6bffc257e068efea5cf7cd316"
+      },
+      {
+        "bytes": 61065698,
+        "name": "hotpot_dev_distractor_v1.json",
+        "ordinal": 0,
+        "role": "validation_source",
+        "sha256": "e3da074df24e8369009918aa5cdbdd254dadcde4c63f7569d36afd6f2268caa8"
+      },
+      {
+        "bytes": 629493158,
+        "name": "hotpot_train_translate_0-1.json",
+        "ordinal": 0,
+        "role": "train_legacy_shard",
+        "sha256": "b15613ae12b9c0da21a0b3fd7ce1ccfdab4c12bc310760dfa664ded52356edf5"
+      },
+      {
+        "bytes": 614848166,
+        "name": "hotpot_train_translate_1-2.json",
+        "ordinal": 1,
+        "role": "train_legacy_shard",
+        "sha256": "4002d7e5bb23712672eff0a662190117d8effec21478367c8317285211be7f82"
+      },
+      {
+        "bytes": 628845384,
+        "name": "hotpot_train_translate_2-3.json",
+        "ordinal": 2,
+        "role": "train_legacy_shard",
+        "sha256": "d5c6898397d111bf702b6cd482101d478c41067275f368a134bc7a4c570c6f78"
+      },
+      {
+        "bytes": 613825214,
+        "name": "hotpot_train_translate_3-4.json",
+        "ordinal": 3,
+        "role": "train_legacy_shard",
+        "sha256": "3e08e0ae3eaffca999f72195f259ab4a7d1138040fef443d159f51b36ca3f96d"
+      },
+      {
+        "bytes": 631766893,
+        "name": "hotpot_train_translate_4-5.json",
+        "ordinal": 4,
+        "role": "train_legacy_shard",
+        "sha256": "b8ee2ae8cb056769e4203499a46efadb1ba68595cf18c99adf14f9469e0bfae7"
+      },
+      {
+        "bytes": 604500669,
+        "name": "hotpot_train_translate_5-6.json",
+        "ordinal": 5,
+        "role": "train_legacy_shard",
+        "sha256": "b7d133af0a39a11fd2092e759ff8dd7a082fefd4af1e9a6c87182157679634f9"
+      },
+      {
+        "bytes": 596310485,
+        "name": "hotpot_train_translate_6-7.json",
+        "ordinal": 6,
+        "role": "train_legacy_shard",
+        "sha256": "f706a08715245990d6cfd2654c7c0a4763f074899220d41591c46d2e36b73f8a"
+      },
+      {
+        "bytes": 634196437,
+        "name": "hotpot_train_translate_7-8.json",
+        "ordinal": 7,
+        "role": "train_legacy_shard",
+        "sha256": "9c6cf05e3f225bf6fb4346e114062ad16ced0a95b14f5f1a974a38adee48c0ff"
+      },
+      {
+        "bytes": 647609488,
+        "name": "hotpot_train_translate_8-end.json",
+        "ordinal": 8,
+        "role": "train_legacy_shard",
+        "sha256": "b276ea065461c21f88746f61c19a885ec74947696cd10806638d297642bb900d"
+      },
+      {
+        "bytes": 15092309,
+        "name": "hotpot_validation_translate_0-1.json",
+        "ordinal": 0,
+        "role": "validation_legacy_shard",
+        "sha256": "78d7980340a9fc7943b099ebe96a0610daf9c1db1c82da960c46d6e486024492"
+      },
+      {
+        "bytes": 14982022,
+        "name": "hotpot_validation_translate_1-2.json",
+        "ordinal": 1,
+        "role": "validation_legacy_shard",
+        "sha256": "efce9dc18b0ed49a39bf7ff54e8abfc2faea2247858056b879b0e4cbc22012ac"
+      },
+      {
+        "bytes": 14967037,
+        "name": "hotpot_validation_translate_2-3.json",
+        "ordinal": 2,
+        "role": "validation_legacy_shard",
+        "sha256": "b116435bf77af9ea87b62ad9756577db16ae4800719a04ed522dee141d5e7ec5"
+      },
+      {
+        "bytes": 14859050,
+        "name": "hotpot_validation_translate_3-4.json",
+        "ordinal": 3,
+        "role": "validation_legacy_shard",
+        "sha256": "ed2f0586b233483ddcbbfb055982d78d39f9cd20e7cd05a756ec43c7dffca295"
+      },
+      {
+        "bytes": 15122788,
+        "name": "hotpot_validation_translate_4-5.json",
+        "ordinal": 4,
+        "role": "validation_legacy_shard",
+        "sha256": "39ea640764f8a15ab23acbbee700863eb32479ac942a0a23bbd04a0580124798"
+      },
+      {
+        "bytes": 14836305,
+        "name": "hotpot_validation_translate_5-6.json",
+        "ordinal": 5,
+        "role": "validation_legacy_shard",
+        "sha256": "9c3bf0158af727d6d3cc7f369391296c90d69616a790e9c3bda6c3de6c037ca8"
+      },
+      {
+        "bytes": 21444136,
+        "name": "hotpot_validation_translate_6-end.json",
+        "ordinal": 6,
+        "role": "validation_legacy_shard",
+        "sha256": "4a6e68b440361d6cee90e02b0fcde0e9ffcfb3792e00422d15e0dd18a9afbfbb"
+      }
+    ]
+  },
+  "notes": [
+    "All 7,405 validation sources are retained; status marks structural quarantine.",
+    "Training selects one deterministic QA-language view from each 24-view source group.",
+    "Every candidate retains its ordered original English source_sentences array.",
+    "No translated text is silently repaired or deleted."
+  ],
+  "release_version": "xhotpotqa-public-v1.1-audited",
+  "total_bytes": 129511915,
+  "total_rows": 23066,
+  "train": {
+    "flag_counts": {
+      "blank_sentence": 68,
+      "duplicate_normalized_translated_title": 15,
+      "paragraph_sentence_shortfall": 853,
+      "paragraph_sentence_surplus": 8,
+      "support_index_out_of_range": 24
+    },
+    "legacy_shard_row_counts": {
+      "hotpot_train_translate_0-1.json": 42192,
+      "hotpot_train_translate_1-2.json": 41808,
+      "hotpot_train_translate_2-3.json": 42048,
+      "hotpot_train_translate_3-4.json": 41064,
+      "hotpot_train_translate_4-5.json": 42072,
+      "hotpot_train_translate_5-6.json": 40656,
+      "hotpot_train_translate_6-7.json": 40320,
+      "hotpot_train_translate_7-8.json": 42480,
+      "hotpot_train_translate_8-end.json": 43224
+    },
+    "parquet_files": [
+      "train-00000.parquet",
+      "train-00001.parquet",
+      "train-00002.parquet",
+      "train-00003.parquet"
+    ],
+    "question_language_counts": {
+      "Arabic": 627,
+      "Bengali": 678,
+      "Dutch": 678,
+      "English": 648,
+      "French": 658,
+      "German": 634,
+      "Greek": 655,
+      "Hindi": 619,
+      "Indonesian": 691,
+      "Italian": 671,
+      "Japanese": 646,
+      "Korean": 644,
+      "Mandarin Chinese": 716,
+      "Persian": 648,
+      "Polish": 650,
+      "Portuguese": 652,
+      "Russian": 654,
+      "Spanish": 666,
+      "Swahili": 645,
+      "Swedish": 640,
+      "Thai": 594,
+      "Turkish": 672,
+      "Urdu": 632,
+      "Vietnamese": 643
+    },
+    "sources": 15661,
+    "status_counts": {
+      "accepted": 14721,
+      "quarantined": 925,
+      "review_required": 15
+    }
+  },
+  "train_selection": "sha256-public-v1",
+  "validation": {
+    "flag_counts": {
+      "blank_sentence": 33,
+      "duplicate_normalized_translated_title": 4,
+      "paragraph_sentence_shortfall": 401,
+      "paragraph_sentence_surplus": 6,
+      "support_index_out_of_range": 9
+    },
+    "legacy_shard_row_counts": {
+      "hotpot_validation_translate_0-1.json": 1000,
+      "hotpot_validation_translate_1-2.json": 1000,
+      "hotpot_validation_translate_2-3.json": 1000,
+      "hotpot_validation_translate_3-4.json": 1000,
+      "hotpot_validation_translate_4-5.json": 1000,
+      "hotpot_validation_translate_5-6.json": 1000,
+      "hotpot_validation_translate_6-end.json": 1405
+    },
+    "parquet_files": [
+      "validation-00000.parquet",
+      "validation-00001.parquet"
+    ],
+    "question_language_counts": {
+      "Arabic": 339,
+      "Bengali": 292,
+      "Dutch": 314,
+      "English": 309,
+      "French": 276,
+      "German": 336,
+      "Greek": 316,
+      "Hindi": 315,
+      "Indonesian": 310,
+      "Italian": 299,
+      "Japanese": 305,
+      "Korean": 315,
+      "Mandarin Chinese": 294,
+      "Persian": 295,
+      "Polish": 316,
+      "Portuguese": 314,
+      "Russian": 333,
+      "Spanish": 289,
+      "Swahili": 304,
+      "Swedish": 306,
+      "Thai": 320,
+      "Turkish": 310,
+      "Urdu": 324,
+      "Vietnamese": 274
+    },
+    "sources": 7405,
+    "status_counts": {
+      "accepted": 6962,
+      "quarantined": 439,
+      "review_required": 4
+    }
+  }
+}

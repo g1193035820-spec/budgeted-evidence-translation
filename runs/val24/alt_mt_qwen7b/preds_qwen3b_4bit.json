@@ -1,0 +1,1206 @@
+{
+ "llm_answer_en": {
+  "5ab5cedf554299488d4d9a34": {
+   "pred_answer": "115",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"115\", \"support\": [\"p08.1\", \"p08.2\", \"p08.3\"]}"
+  },
+  "5ab2342a5542993be8fa98c3": {
+   "pred_answer": "12 ميلاً",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"12 ميلاً\", \"support\": [\"p09.2\"]}"
+  },
+  "5a70f6425542994082a3e44c": {
+   "pred_answer": "C7",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"C7\", \"support\": [\"p09.2\", \"p08.1\"]}"
+  },
+  "5a7d3470554299452d57bb56": {
+   "pred_answer": "Compliance",
+   "parse_ok": true,
+   "raw": "{\"answer\": \" Compliance \", \"support\": [\"p00.0\"]}"
+  },
+  "5ab34a76554299233954ff3f": {
+   "pred_answer": "وولفريت ميثك",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"وولفريت ميثك\", \"support\": [\"p06.0\"]}"
+  },
+  "5adf98215542993344016d19": {
+   "pred_answer": "Kew Gardens",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Kew Gardens\", \"support\": [\"p06.0\", \"p06.1\", \"p06.2\", \"p06.3\"]}"
+  },
+  "5a81d6cd55429903bc27b9e0": {
+   "pred_answer": "Warts en Al",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Warts en Al\", \"support\": [\"p07.0\", \"p07.1\", \"p07.2\", \"p07.3\", \"p07.4\"]}"
+  },
+  "5a83a532554299334474606f": {
+   "pred_answer": "The Dragon School in Oxford",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"The Dragon School in Oxford\", \"support\": [\"p08.1\", \"p08.2\"]}"
+  },
+  "5a8a647b55429930ff3c0dc1": {
+   "pred_answer": "Type 10",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Type 10\", \"support\": [\"p09.1\"]}"
+  },
+  "5abcef9e55429959677d6b52": {
+   "pred_answer": "کارلسبرگ",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"کارلسبرگ\", \"support\": [\"p08.1\"]}"
+  },
+  "5a7eb8f655429934daa2fc50": {
+   "pred_answer": "Long Run",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Long Run\", \"support\": [\"p03.1\", \"p03.2\", \"p05.1\", \"p05.2\", \"p05.3\"]}"
+  },
+  "5abccda855429965836004a4": {
+   "pred_answer": "14:00 Uhr",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"14:00 Uhr\", \"support\": [\"p07.6\", \"p08.2\", \"p08.3\"]}"
+  },
+  "5adf37955542993a75d2642e": {
+   "pred_answer": "2012",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2012\", \"support\": [\"p09.4\", \"p09.5\"]}"
+  },
+  "5a88bd1d554299206df2b357": {
+   "pred_answer": "1957",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1957\", \"support\": [\"p05.0\", \"p05.1\", \"p05.2\", \"p05.3\"]}"
+  },
+  "5a81df7d55429926c1cdadaa": {
+   "pred_answer": "Europacup",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Europacup\", \"support\": [\"p02.0\", \"p02.1\"]}"
+  },
+  "5ab480715542991751b4d798": {
+   "pred_answer": "1941",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1941\", \"support\": [\"p00.0\", \"p07.4\"]}"
+  },
+  "5ac434ed554299204fd21f09": {
+   "pred_answer": "2016",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2016\", \"support\": [\"p09.1\", \"p09.2\"]}"
+  },
+  "5a7f650755429969796c1a2c": {
+   "pred_answer": "Τον Λουίτζι Νόνο",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Τον Λουίτζι Νόνο\", \"support\": [\"p06.4\", \"p06.5\", \"p07.4\"]}"
+  },
+  "5ae5faf555429929b0807a4c": {
+   "pred_answer": "Πίο Καμπανίγιας Γκάλλας και Χοσέ Μαρία ντε Αρεϊλζά",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Πίο Καμπανίγιας Γκάλλας και Χοσέ Μαρία ντε Αρεϊλζά\", \"support\": [\"p00.0\", \"p00.1\", \"p00.2\", \"p00.3\", \"p00.4\", \"p00.5\"]}"
+  },
+  "5ab8750255429934fafe6dd1": {
+   "pred_answer": "Mendocino County",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Mendocino County\", \"support\": [\"p05.2\", \"p07.2\"]}"
+  },
+  "5ab234c65542993be8fa98c6": {
+   "pred_answer": "Luca Guadagnino",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Luca Guadagnino\", \"support\": [\"p09.1\", \"p09.2\", \"p09.0\"]}"
+  },
+  "5abb7d8b5542996cc5e4a006": {
+   "pred_answer": "T.I. vs. T.I.P.",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"T.I. vs. T.I.P.\",\n  \"support\": [\n    \"p04.0\",\n    \"p04.1\"\n  ]\n}"
+  },
+  "5a7a51b95542990783324f0f": {
+   "pred_answer": "Liam Cunningham",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Liam Cunningham\",\n  \"support\": [\n    \"p03.0\",\n    \"p03.1\"\n  ]\n}"
+  },
+  "5a7b88b45542997c3ec97201": {
+   "pred_answer": "Terrence Jones",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Terrence Jones\", \"support\": [\"p00.3\", \"p02.1\"]}"
+  },
+  "5a7a94f155429941d65f26ca": {
+   "pred_answer": "1,000 feet",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1,000 feet\", \"support\": [\"p06.1\", \"p06.4\"]}"
+  },
+  "5a71214d5542994082a3e5b9": {
+   "pred_answer": "Los Angeles Dance Theatre",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Los Angeles Dance Theatre\",\n  \"support\": [\n    \"p06.4\",\n    \"p06.5\",\n    \"p06.6\",\n    \"p06.7\"\n  ]\n}"
+  },
+  "5adce3265542992c1e3a2466": {
+   "pred_answer": "Veslefrikk med fela",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Veslefrikk med fela\", \"support\": [\"p06.1\", \"p06.2\"]}"
+  },
+  "5a7d2aa05542995f4f40221f": {
+   "pred_answer": "UFC 50",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"UFC 50\", \"support\": [\"p07.0\", \"p07.1\"]}"
+  },
+  "5ae7ea695542994a481bbe17": {
+   "pred_answer": "Apsley Cherry-Garrard",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Apsley Cherry-Garrard\", \"support\": [\"p01.1\", \"p02.0\", \"p02.1\"]}"
+  },
+  "5a87b2fc5542996e4f3088d0": {
+   "pred_answer": "J.R.R. Tolkien",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"J.R.R. Tolkien\", \"support\": [\"p02.2\"]}"
+  },
+  "5abeb3525542993fe9a41d03": {
+   "pred_answer": "Asaot اوتگروس به جامعه پیوست مونته وریتا",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Asaot اوتگروس به جامعه پیوست مونته وریتا\",\n  \"support\": [\n    \"p03.0\",\n    \"p03.1\"\n  ]\n}"
+  },
+  "5ae61e7555429929b0807adf": {
+   "pred_answer": "Pride Fighting Championships",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pride Fighting Championships\", \"support\": [\"p06.3\", \"p07.4\"]}"
+  },
+  "5a85fb085542994775f606de": {
+   "pred_answer": "جری گلدسمیت",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"جری گلدسمیت\", \"support\": [\"p03.2\", \"p03.3\", \"p03.4\"]}"
+  },
+  "5ab488bc5542990594ba9c55": {
+   "pred_answer": "بی‌خوابی بخشی از یک همکاری با کلابی است که توسط یک سرمایه‌گذار با چه میراثی تأسیس شده است",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"بی‌خوابی بخشی از یک همکاری با کلابی است که توسط یک سرمایه‌گذار با چه میراثی تأسیس شده است\", \"support\": [\"p05.0\", \"p05.1\", \"p05.2\", \"p05.3\", \"p05."
+  },
+  "5ab55455554299488d4d993b": {
+   "pred_answer": "کوه استیمسون",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"کوه استیمسون\", \"support\": [\"p07.4\"]}"
+  },
+  "5ae2075f5542994d89d5b315": {
+   "pred_answer": "Harvei Bernard",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Harvei Bernard\", \"support\": [\"p01.1\", \"p02.1\", \"p06.1\", \"p06.2\", \"p06.3\"]}"
+  },
+  "5ac2c338554299657fa29039": {
+   "pred_answer": "1.400",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1.400\", \"support\": [\"p04.1\"]}"
+  },
+  "5adf74075542992d7e9f937c": {
+   "pred_answer": "Le RL-83 Blindicide était un dérivé amélioré du bazooka M20A1",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Le RL-83 Blindicide était un dérivé amélioré du bazooka M20A1\", \"support\": [\"p03.2\", \"p03.3\", \"p03.1\"]}"
+  },
+  "5abd8ac25542993062266cc2": {
+   "pred_answer": "1960",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1960\", \"support\": [\"p06.1\", \"p09.3\"]}"
+  },
+  "5a7787b655429949eeb29ed3": {
+   "pred_answer": "The Hand of Thrawn",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"The Hand of Thrawn\", \"support\": [\"p02.3\", \"p04.0\"]}"
+  },
+  "5a8545ba5542997b5ce3ffdd": {
+   "pred_answer": "यह श्रृंखला एक फ़ंक्शन का प्रतिनिधित्व करती है",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"यह श्रृंखला एक फ़ंक्शन का प्रतिनिधित्व करती है\", \"support\": [\"p03.0\", \"p03.2\", \"p03.3\", \"p03.4\", \"p03.5\", \"p03.6\", \"p0"
+  },
+  "5a8b6f9a5542995d1e6f138f": {
+   "pred_answer": "है",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"है\",\n  \"support\": [\n    \"p01.2\",\n    \"p03.1\"\n  ]\n}"
+  },
+  "5ae663b05542992ae0d16316": {
+   "pred_answer": "edithvale",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"edithvale\",\n  \"support\": [\n    \"p09.0\",\n    \"p09.1\"\n  ]\n}"
+  },
+  "5a729cc25542991f9a20c532": {
+   "pred_answer": "Susan Choi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Susan Choi\", \"support\": [\"p03.1\"]}"
+  },
+  "5a78e86f55429974737f78fb": {
+   "pred_answer": "जापान के पहले सम्राट",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"जापान के पहले सम्राट\", \"support\": [\"p09.0\", \"p09.1\", \"p09.2\"]}"
+  },
+  "5a8aeadc55429950cd6afbe0": {
+   "pred_answer": "28 Januari 2010",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"28 Januari 2010\", \"support\": [\"p04.1\"]}"
+  },
+  "5ac4f2235542996feb3fe995": {
+   "pred_answer": "Liesl",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Liesl\", \"support\": [\"p08.1\", \"p09.2\"]}"
+  },
+  "5a860d09554299211dda2a53": {
+   "pred_answer": "1000 Elm Street, Manchester, New Hampshire",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"1000 Elm Street, Manchester, New Hampshire\",\n  \"support\": [\n    \"p07.1\"\n  ]\n}"
+  },
+  "5a80aeff5542996402f6a5eb": {
+   "pred_answer": "pertama sebagai pemain lari",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"pertama sebagai pemain lari\", \"support\": [\"p00.2\", \"p02.5\"]}"
+  },
+  "5a7cad635542996dd594b97f": {
+   "pred_answer": "Tarryl Lynn Clark",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Tarryl Lynn Clark\", \"support\": [\"p00.0\", \"p05.1\", \"p09.0\", \"p09.1\"]}"
+  },
+  "5a907d1855429933b8a2052a": {
+   "pred_answer": "Andrew Lloyd Webber",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Andrew Lloyd Webber\", \"support\": [\"p01.1\"]}"
+  },
+  "5a88f9555542995153361214": {
+   "pred_answer": "1974-1983",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1974-1983\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5a8bc29a5542995d1e6f1446": {
+   "pred_answer": "1982",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1982\", \"support\": [\"p01.1\"]}"
+  },
+  "5a7fa97d5542994857a767a9": {
+   "pred_answer": "Felicia Pearson",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Felicia Pearson\", \"support\": [\"p03.1\"]}"
+  },
+  "5a81937e5542995ce29dcc08": {
+   "pred_answer": "Cage e Kid Cudi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Cage e Kid Cudi\", \"support\": [\"p02.1\", \"p02.2\", \"p02.3\"]}"
+  },
+  "5ac2ae4155429921a00ab030": {
+   "pred_answer": "Pru Goward",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pru Goward\", \"support\": [\"p08.1\"]}"
+  },
+  "5a83c9e45542992ef85e2361": {
+   "pred_answer": "黒いコメディー映画",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"黒いコメディー映画\", \"support\": [\"p05.1\", \"p06.2\"]}"
+  },
+  "5a90991d5542990a9849366b": {
+   "pred_answer": "テレハット",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"テレハット\",\n  \"support\": [\n    \"p05.5\",\n    \"p06.0\",\n    \"p06.1\",\n    \"p06.2\",\n    \"p06.3\"\n  ]\n}"
+  },
+  "5ae75a5a5542991bbc9761f3": {
+   "pred_answer": "ラーブタ",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"ラーブタ\", \"support\": [\"p06.2\", \"p09.1\"]}"
+  },
+  "5a8b86645542997f31a41d62": {
+   "pred_answer": "1970年6月26日",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1970年6月26日\", \"support\": [\"p01.0\"]}"
+  },
+  "5ae238375542994d89d5b39a": {
+   "pred_answer": "Jim Wood",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Jim Wood\", \"support\": [\"p05.1\", \"p05.2\", \"p05.3\", \"p05.4\", \"p05.5\"]}"
+  },
+  "5ae12f16554299422ee9961f": {
+   "pred_answer": "Mads Mikkelsen",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Mads Mikkelsen\", \"support\": [\"p00.2\", \"p00.3\", \"p00.4\", \"p00.5\", \"p00.6\", \"p00.7\"]}"
+  },
+  "5a84fd085542994c784ddaba": {
+   "pred_answer": "Supersuckers",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Supersuckers\", \"support\": [\"p07.1\"]}"
+  },
+  "5ae849cc5542997ec2727798": {
+   "pred_answer": "Michigan",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Michigan\", \"support\": [\"p08.1\", \"p08.2\", \"p08.3\", \"p08.4\", \"p08.5\", \"p08.6\", \"p08.7\"]}"
+  },
+  "5a8a495055429930ff3c0d6a": {
+   "pred_answer": "워싱턴 마을에 위치한 회사에 의해 설립되었습니다.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"워싱턴 마을에 위치한 회사에 의해 설립되었습니다.\", \"support\": [\"p09.1\"]}"
+  },
+  "5abdd8d95542991f6610606a": {
+   "pred_answer": "23",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"23\", \"support\": [\"p03.1\"]}"
+  },
+  "5a808f3f5542992097ad2ffd": {
+   "pred_answer": "The Columbia River Subdivision",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"The Columbia River Subdivision\",\n  \"support\": [\n    \"p02.1\",\n    \"p02.2\",\n    \"p02.3\"\n  ]\n}"
+  },
+  "5a71299e5542994082a3e5fe": {
+   "pred_answer": "Drisheen is een gekookt product",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Drisheen is een gekookt product\", \"support\": [\"p01.2\", \"p01.5\"]}"
+  },
+  "5ab66a3555429954757d3290": {
+   "pred_answer": "Nederlandse",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Nederlandse\", \"support\": [\"p06.2\", \"p06.3\"]}"
+  },
+  "5ac17c865542994ab5c67d6a": {
+   "pred_answer": "Jouddi Pringger",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Jouddi Pringger\",\n  \"support\": [\n    \"p05.1\"\n  ]\n}"
+  },
+  "5a89e92c5542993b751ca9af": {
+   "pred_answer": "Stadio Olimpico w Rzymie",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Stadio Olimpico w Rzymie\", \"support\": [\"p02.0\", \"p02.1\", \"p02.2\", \"p02.3\", \"p02.4\"]}"
+  },
+  "5a8d0d7b55429941ae14df79": {
+   "pred_answer": "MGM Grand",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"MGM Grand\", \"support\": [\"p07.0\", \"p07.1\", \"p07.2\", \"p07.3\"]}"
+  },
+  "5ac531ea5542994611c8b419": {
+   "pred_answer": "Robert Parish",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Robert Parish\",\n  \"support\": [\n    \"p01.0\",\n    \"p01.1\",\n    \"p01.2\"\n  ]\n}"
+  },
+  "5ab3abe9554299753aec597e": {
+   "pred_answer": "Virginia Tech",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Virginia Tech\", \"support\": [\"p08.1\"]}"
+  },
+  "5ac413ca5542997ea680c9e9": {
+   "pred_answer": "Laurel Park",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Laurel Park\", \"support\": [\"p07.0\", \"p07.1\", \"p07.2\"]}"
+  },
+  "5ae554ce55429960a22e02b7": {
+   "pred_answer": "You Can Be a Star",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"You Can Be a Star\", \"support\": [\"p06.1\", \"p06.2\", \"p06.3\", \"p06.4\"]}"
+  },
+  "5abd44d955429933744ab760": {
+   "pred_answer": "Haines Point",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Haines Point\", \"support\": [\"p03.0\", \"p03.1\"]}"
+  },
+  "5a7fd1515542992e7d278db1": {
+   "pred_answer": "Canterbury",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Canterbury\", \"support\": [\"p02.1\", \"p02.2\"]}"
+  },
+  "5ae644c55542992663a4f27e": {
+   "pred_answer": "1982–88",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1982–88\", \"support\": [\"p06.1\", \"p06.2\", \"p06.3\", \"p06.4\"]}"
+  },
+  "5a80956e5542996402f6a579": {
+   "pred_answer": "Caligula",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Caligula\", \"support\": [\"p03.1\"]}"
+  },
+  "5abaee845542996606241696": {
+   "pred_answer": "Абердин",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Абердин\",\n  \"support\": [\n    \"p05.2\",\n    \"p05.1\",\n    \"p05.0\"\n  ]\n}"
+  },
+  "5a70ff335542994082a3e49c": {
+   "pred_answer": "Ашита Бхакти",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Ашита Бхакти\",\n  \"support\": [\n    \"p03.0\",\n    \"p03.1\",\n    \"p03.2\",\n    \"p03.3\"\n  ]\n}"
+  },
+  "5a7c988755429935c91b524d": {
+   "pred_answer": "Том Индиж",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Том Индиж\", \"support\": [\"p05.0\", \"p05.1\", \"p05.2\", \"p04.4\"]}"
+  },
+  "5ab926bc554299131ca42285": {
+   "pred_answer": "Роман Гонсалес",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Роман Гонсалес\", \"support\": [\"p03.1\"]}"
+  },
+  "5a85f5115542991dd0999ed9": {
+   "pred_answer": "MS Kronprins Harald",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"MS Kronprins Harald\", \"support\": [\"p03.0\"]}"
+  },
+  "5a78d06355429974737f78b4": {
+   "pred_answer": "Top 14",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Top 14\", \"support\": [\"p05.1\", \"p05.4\"]}"
+  },
+  "5a83155c55429954d2e2ec0e": {
+   "pred_answer": "Muziki wa Hit pamoja na vituo vya muundo wa Muziki wa Watu Wazima",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Muziki wa Hit pamoja na vituo vya muundo wa Muziki wa Watu Wazima\", \"support\": [\"p07.2\", \"p07.3\", \"p07.4\", \"p07.5\", \"p07.6\"]}"
+  },
+  "5aba7cb455429901930fa7eb": {
+   "pred_answer": "Medaljen för Betydande Hjälmarsättning NASA och Certifikatet för Akreditering JSC",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Medaljen för Betydande Hjälmarsättning NASA och Certifikatet för Akreditering JSC\", \"support\": [\"p00.3\", \"p00.0\"]}"
+  },
+  "5a7db62d5542997cc2c4747c": {
+   "pred_answer": "Baden",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Baden\", \"support\": [\"p01.1\", \"p01.2\", \"p01.3\"]}"
+  },
+  "5ab28a87554299449642c8ec": {
+   "pred_answer": "Pulitzerpriset i allmän nonfiktion",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pulitzerpriset i allmän nonfiktion\", \"support\": [\"p01.3\", \"p01.4\"]}"
+  },
+  "5a8cc08455429941ae14deea": {
+   "pred_answer": "The Beautiful South",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"The Beautiful South\", \"support\": [\"p01.1\", \"p03.1\"]}"
+  },
+  "5a8333115542993344745feb": {
+   "pred_answer": "Helena",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Helena\",\n  \"support\": [\n    \"p08.0\",\n    \"p08.1\",\n    \"p08.2\"\n  ]\n}"
+  },
+  "5a88c4175542997e5c09a6ae": {
+   "pred_answer": "Big Ben",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Big Ben\", \"support\": [\"p03.0\"]}"
+  },
+  "5a7768cb5542993569682d88": {
+   "pred_answer": "El amor es un fantasma",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"El amor es un fantasma\", \"support\": [\"p06.2\", \"p09.1\"]}"
+  },
+  "5ae628f55542995703ce8b32": {
+   "pred_answer": "Antonio Vivaldi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Antonio Vivaldi\", \"support\": [\"p07.1\", \"p07.2\", \"p07.0\"]}"
+  },
+  "5ae6069c55429929b0807a67": {
+   "pred_answer": "Carlos Salazar Lomelín เป็น CEO ของผู้ค้าปลีกเครื่องดื่มข้ามชาติเม็กซิกัน Coca-Cola FEMSA",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"Carlos Salazar Lomelín เป็น CEO ของผู้ค้าปลีกเครื่องดื่มข้ามชาติเม็กซิกัน Coca-Cola FEMSA\", \"support\": [\"p05.0\", \"p01.0\", \"p02.0\", \"p02.1\", \"p02.2\", \"p03.0\", \"p03."
+  },
+  "5ac4f8705542995c82c4ad8d": {
+   "pred_answer": "ค่ายกักกันเมาท์เฮาเซน-กูเซน",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"ค่ายกักกันเมาท์เฮาเซน-กูเซน\", \"support\": [\"p02.1\", \"p02.2\"]}"
+  },
+  "5a85b2ac5542991dd0999e90": {
+   "pred_answer": "Lamar Hunt",
+   "parse_ok": true,
+   "raw": "{\"answer\": \" Lamar Hunt\", \"support\": [\"p01.1\", \"p01.2\", \"p01.3\", \"p01.4\", \"p01.5\"]}"
+  },
+  "5adebea1554299728e26c7b6": {
+   "pred_answer": "บริษัท UTH Russia",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"บริษัท UTH Russia\", \"support\": [\"p00.4\", \"p00.2\"]}"
+  },
+  "5ab91799554299753720f6ea": {
+   "pred_answer": "26 กรกฎาคม 2009",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"26 กรกฎาคม 2009\", \"support\": [\"p06.2\", \"p06.1\"]}"
+  },
+  "5a7730015542994aec3b7210": {
+   "pred_answer": "SpongeBob Kanciastoportego",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"SpongeBob Kanciastoportego\",\n  \"support\": [\n    \"p03.0\",\n    \"p03.1\",\n    \"p03.2\"\n  ]\n}"
+  },
+  "5a7cff5755429907fabef09d": {
+   "pred_answer": "Baron Portal von Hungerford",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Baron Portal von Hungerford\", \"support\": [\"p06.1\", \"p06.2\", \"p06.3\"]}"
+  },
+  "5ac5188255429924173fb5a3": {
+   "pred_answer": "over 3,000",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"over 3,000\", \"support\": [\"p03.1\"]}"
+  },
+  "5ae347fb5542992e3233c368": {
+   "pred_answer": "Chuck Schumer",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Chuck Schumer\", \"support\": [\"p05.1\", \"p05.2\", \"p07.1\", \"p07.3\"]}"
+  },
+  "5ac01bb8554299012d1db5a6": {
+   "pred_answer": "Don S. Davis",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Don S. Davis\", \"support\": [\"p00.0\", \"p01.2\"]}"
+  },
+  "5a8f53ad5542992414482a50": {
+   "pred_answer": "2006",
+   "parse_ok": false,
+   "raw": "{\n  \"answer\": \"2006\",\n  \"support\": [\n    \"p00.0\",\n    \"p00.1\",\n    \"p01.0\",\n    \"p01.1\",\n    \"p01.2\",\n    \"p01.3\",\n    \"p01.4\",\n    \"p01.5\",\n    \"p02.0\",\n    \"p02.1\","
+  },
+  "5a7b55375542995eb53be91f": {
+   "pred_answer": "Τimu Μπρους Λέβενσον",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Τimu Μπρους Λέβενσον\", \"support\": [\"p00.2\", \"p01.2\"]}"
+  },
+  "5a903b7255429933b8a204ae": {
+   "pred_answer": "Mary Harron",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Mary Harron\", \"support\": [\"p05.0\", \"p07.1\", \"p07.0\"]}"
+  },
+  "5a7f40de5542992e7d278cc8": {
+   "pred_answer": "هاال",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"هاال\", \"support\": [\"p02.0\"]}"
+  },
+  "5a7fb7985542994857a767d2": {
+   "pred_answer": "پابلو ایمر",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"پابلو ایمر\", \"support\": [\"p04.2\"]}"
+  },
+  "5ae358c05542990afbd1e10f": {
+   "pred_answer": "Một số người",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Một số người\", \"support\": [\"p07.0\", \"p07.2\"]}"
+  },
+  "5ab7f78f5542991d322237e6": {
+   "pred_answer": "mùa phim truyền hình 'The Simpsons'",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"mùa phim truyền hình 'The Simpsons'\", \"support\": [\"p08.0\", \"p08.1\"]}"
+  },
+  "5ae55d1e55429960a22e02cb": {
+   "pred_answer": "1998",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1998\", \"support\": [\"p03.0\", \"p03.1\"]}"
+  },
+  "5abe79c755429976d4830b2a": {
+   "pred_answer": "1501",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1501\", \"support\": [\"p06.1\", \"p06.2\", \"p06.3\"]}"
+  },
+  "5a88a35c554299206df2b316": {
+   "pred_answer": "Sultan Salahuddin Abdulaziz Shah",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Sultan Salahuddin Abdulaziz Shah\", \"support\": [\"p02.2\", \"p02.5\"]}"
+  },
+  "5a89d36e554299515336132a": {
+   "pred_answer": "Pete Townshend",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pete Townshend\", \"support\": [\"p05.0\", \"p03.1\"]}"
+  },
+  "5a8782f25542996e4f308818": {
+   "pred_answer": "32",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"32\", \"support\": [\"p09.3\", \"p05.2\"]}"
+  },
+  "5abc8d00554299700f9d78fd": {
+   "pred_answer": "848 公里",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"848 公里\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5abbdf8055429931dba145bb": {
+   "pred_answer": "خافيير \"هافي\" غارسيا",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"خافيير \\\"هافي\\\" غارسيا\", \"support\": [\"p03.3\", \"p09.4\"]}"
+  },
+  "5ab31adc554299233954ff0a": {
+   "pred_answer": "2.3 مليون pesos",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2.3 مليون pesos\", \"support\": [\"p03.1\"]}"
+  }
+ },
+ "llm_answer_q": {
+  "5ab5cedf554299488d4d9a34": {
+   "pred_answer": "86 قدمًا",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"86 قدمًا\", \"support\": [\"p00.0\", \"p00.1\"]}"
+  },
+  "5ab2342a5542993be8fa98c3": {
+   "pred_answer": "22,500 فدان",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"22,500 فدان\", \"support\": [\"p06.2\"]}"
+  },
+  "5a70f6425542994082a3e44c": {
+   "pred_answer": "C7",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"C7\", \"support\": [\"p09.2\", \"p07.2\", \"p07.3\"]}"
+  },
+  "5a7d3470554299452d57bb56": {
+   "pred_answer": "كون compliance",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"كون compliance\", \"support\": [\"p00.0\"]}"
+  },
+  "5ab34a76554299233954ff3f": {
+   "pred_answer": "وُحدة ميثك",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"وُحدة ميثك\", \"support\": [\"p06.0\"]}"
+  },
+  "5adf98215542993344016d19": {
+   "pred_answer": "Kew Gardens",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Kew Gardens\", \"support\": [\"p06.3\", \"p06.4\", \"p06.5\", \"p06.6\", \"p06.7\", \"p06.8\", \"p06.9\"]}"
+  },
+  "5a81d6cd55429903bc27b9e0": {
+   "pred_answer": "Warts en Al (سخافی‌های کامل)",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Warts en Al (سخافی‌های کامل)\", \"support\": [\"p06.0\", \"p06.1\", \"p06.2\", \"p06.3\", \"p06.4\", \"p06.5\"]}"
+  },
+  "5a83a532554299334474606f": {
+   "pred_answer": "Wycliffe Hall, Oxford",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Wycliffe Hall, Oxford\", \"support\": [\"p08.2\"]}"
+  },
+  "5a8a647b55429930ff3c0dc1": {
+   "pred_answer": "Type 90",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Type 90\", \"support\": [\"p05.1\", \"p05.2\"]}"
+  },
+  "5abcef9e55429959677d6b52": {
+   "pred_answer": "কার্লসবার্গ",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"কার্লসবার্গ\", \"support\": [\"p08.0\", \"p08.1\", \"p08.2\"]}"
+  },
+  "5a7eb8f655429934daa2fc50": {
+   "pred_answer": "Mr Mulligan",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Mr Mulligan\", \"support\": [\"p01.1\", \"p03.1\", \"p03.2\"]}"
+  },
+  "5abccda855429965836004a4": {
+   "pred_answer": "14:00 Uhr",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"14:00 Uhr\", \"support\": [\"p07.6\", \"p08.1\", \"p08.2\", \"p08.3\"]}"
+  },
+  "5adf37955542993a75d2642e": {
+   "pred_answer": "2012",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2012\", \"support\": [\"p09.4\", \"p09.5\"]}"
+  },
+  "5a88bd1d554299206df2b357": {
+   "pred_answer": "1957",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1957\", \"support\": [\"p05.0\", \"p05.1\", \"p05.2\", \"p05.3\"]}"
+  },
+  "5a81df7d55429926c1cdadaa": {
+   "pred_answer": "Europäischen Meisterspokals",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Europäischen Meisterspokals\", \"support\": [\"p02.0\", \"p03.0\"]}"
+  },
+  "5ab480715542991751b4d798": {
+   "pred_answer": "1941",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1941\", \"support\": [\"p00.0\", \"p09.4\"]}"
+  },
+  "5ac434ed554299204fd21f09": {
+   "pred_answer": "2016",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2016\", \"support\": [\"p09.1\", \"p09.2\"]}"
+  },
+  "5a7f650755429969796c1a2c": {
+   "pred_answer": "{\"answer\": \"Γουέντορο Πέτρι, Λουίζι Νταλαπικολά, Λουίζι Βρίου, Ιλδιμπραντού Πιζέτι και Γιάν Φραντίσκο Μαλπίπιρο",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"Γουέντορο Πέτρι, Λουίζι Νταλαπικολά, Λουίζι Βρίου, Ιλδιμπραντού Πιζέτι και Γιάν Φραντίσκο Μαλπίπιρο"
+  },
+  "5ae5faf555429929b0807a4c": {
+   "pred_answer": "Πίο Καμπανίγιας Γκάλλας και Χοσέ Μαρία ντε Αρεϊλζά",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Πίο Καμπανίγιας Γκάλλας και Χοσέ Μαρία ντε Αρεϊλζά\", \"support\": [\"p00.0\", \"p02.3\"]}"
+  },
+  "5ab8750255429934fafe6dd1": {
+   "pred_answer": "The Sea Ranch'",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"The Sea Ranch'\", \"support\": [\"p05.2\"]}"
+  },
+  "5ab234c65542993be8fa98c6": {
+   "pred_answer": "Luca Guadagnino",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Luca Guadagnino\", \"support\": [\"p09.1\", \"p09.2\", \"p09.0\"]}"
+  },
+  "5abb7d8b5542996cc5e4a006": {
+   "pred_answer": "T.I. vs. T.I.P.",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"T.I. vs. T.I.P.\",\n  \"support\": [\n    \"p04.0\",\n    \"p04.1\"\n  ]\n}"
+  },
+  "5a7a51b95542990783324f0f": {
+   "pred_answer": "Liam Cunningham",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Liam Cunningham\",\n  \"support\": [\n    \"p03.0\",\n    \"p03.1\"\n  ]\n}"
+  },
+  "5a7b88b45542997c3ec97201": {
+   "pred_answer": "Terrence Jones",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Terrence Jones\", \"support\": [\"p00.3\", \"p02.1\"]}"
+  },
+  "5a7a94f155429941d65f26ca": {
+   "pred_answer": "1,000 feet",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1,000 feet\", \"support\": [\"p06.1\", \"p06.4\"]}"
+  },
+  "5a71214d5542994082a3e5b9": {
+   "pred_answer": "Teatro de Danza de Los Ángeles",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Teatro de Danza de Los Ángeles\", \"support\": [\"p06.4\", \"p06.5\", \"p06.6\"]}"
+  },
+  "5adce3265542992c1e3a2466": {
+   "pred_answer": "Veslefrikk med fela",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Veslefrikk med fela\", \"support\": [\"p06.2\"]}"
+  },
+  "5a7d2aa05542995f4f40221f": {
+   "pred_answer": "UFC 50",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"UFC 50\", \"support\": [\"p07.0\", \"p02.0\", \"p02.1\", \"p02.2\", \"p02.3\"]}"
+  },
+  "5ae7ea695542994a481bbe17": {
+   "pred_answer": "Apsley Cherry-Garrard",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Apsley Cherry-Garrard\", \"support\": [\"p01.1\", \"p02.0\", \"p02.1\"]}"
+  },
+  "5a87b2fc5542996e4f3088d0": {
+   "pred_answer": "The Number Twelve Looks Like You",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"The Number Twelve Looks Like You\", \"support\": [\"p02.0\", \"p02.2\"]}"
+  },
+  "5abeb3525542993fe9a41d03": {
+   "pred_answer": "جامعه اسکوینی",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"جامعه اسکوینی\",\n  \"support\": [\n    \"p03.0\",\n    \"p03.1\"\n  ]\n}"
+  },
+  "5ae61e7555429929b0807adf": {
+   "pred_answer": "Pride FC",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pride FC\", \"support\": [\"p05.1\", \"p05.2\", \"p05.3\", \"p05.4\", \"p05.5\"]}"
+  },
+  "5a85fb085542994775f606de": {
+   "pred_answer": "جان هرت",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"جان هرت\", \"support\": [\"p06.1\", \"p06.2\", \"p06.3\", \"p06.4\", \"p06.5\"]}"
+  },
+  "5ab488bc5542990594ba9c55": {
+   "pred_answer": "گو وینچرز",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"گو وینچرز\", \"support\": [\"p05.2\", \"p05.3\", \"p05.4\", \"p05.5\"]}"
+  },
+  "5ab55455554299488d4d993b": {
+   "pred_answer": "10142 پی",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"10142 پی\", \"support\": [\"p07.1\"]}"
+  },
+  "5ae2075f5542994d89d5b315": {
+   "pred_answer": "Harvei Brendan",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Harvei Brendan\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5ac2c338554299657fa29039": {
+   "pred_answer": "1.400",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1.400\", \"support\": [\"p04.1\", \"p04.2\"]}"
+  },
+  "5adf74075542992d7e9f937c": {
+   "pred_answer": "Le RL-83 Blindicide était un dérivé amélioré d'un lanceur d'armes largement déployé par l'armée américaine.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Le RL-83 Blindicide était un dérivé amélioré d'un lanceur d'armes largement déployé par l'armée américaine.\", \"support\": [\"p03.2\", \"p03.3\"]}"
+  },
+  "5abd8ac25542993062266cc2": {
+   "pred_answer": "1964",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1964\", \"support\": [\"p06.1\"]}"
+  },
+  "5a7787b655429949eeb29ed3": {
+   "pred_answer": "Le Trésor de Thrawn",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Le Trésor de Thrawn\", \"support\": [\"p02.3\", \"p02.2\", \"p02.1\", \"p02.0\"]}"
+  },
+  "5a8545ba5542997b5ce3ffdd": {
+   "pred_answer": "टेयर की श्रृंखला",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"टेयर की श्रृंखला\", \"support\": [\"p06.0\"]}"
+  },
+  "5a8b6f9a5542995d1e6f138f": {
+   "pred_answer": "कांस्य",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"कांस्य\",\n  \"support\": [\n    \"p01.2\",\n    \"p03.1\"\n  ]\n}"
+  },
+  "5ae663b05542992ae0d16316": {
+   "pred_answer": "edithvale",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"edithvale\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5a729cc25542991f9a20c532": {
+   "pred_answer": "Σολτύσικ",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Σολτύσικ\", \"support\": [\"p07.0\"]}"
+  },
+  "5a78e86f55429974737f78fb": {
+   "pred_answer": "जापान के पहले सम्राट",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"जापान के पहले सम्राट\", \"support\": [\"p09.0\", \"p09.1\", \"p09.2\"]}"
+  },
+  "5a8aeadc55429950cd6afbe0": {
+   "pred_answer": "28 Januari 2010",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"28 Januari 2010\", \"support\": [\"p04.1\"]}"
+  },
+  "5ac4f2235542996feb3fe995": {
+   "pred_answer": "Liesl",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Liesl\", \"support\": [\"p08.1\", \"p09.2\"]}"
+  },
+  "5a860d09554299211dda2a53": {
+   "pred_answer": "Alamat gedung di U.S. Route 3 yang merupakan gedung tertinggi di New Hampshire saat selesai dibangun pada tahun 1972 adalah 900 Elm Street, Manchester, New Hampshire",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Alamat gedung di U.S. Route 3 yang merupakan gedung tertinggi di New Hampshire saat selesai dibangun pada tahun 1972 adalah 900 Elm Street, Manchester, New Hampshire\",\n  \"support\": [\n    \"p07.0\",\n    \"p07.1\"\n  ]\n}"
+  },
+  "5a80aeff5542996402f6a5eb": {
+   "pred_answer": "pertama kali",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"pertama kali\", \"support\": [\"p00.2\", \"p02.5\"]}"
+  },
+  "5a7cad635542996dd594b97f": {
+   "pred_answer": "Tarryl Lynn Clark",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Tarryl Lynn Clark\", \"support\": [\"p00.0\", \"p05.0\"]}"
+  },
+  "5a907d1855429933b8a2052a": {
+   "pred_answer": "Andrew Lloyd Webber",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Andrew Lloyd Webber\", \"support\": [\"p01.1\"]}"
+  },
+  "5a88f9555542995153361214": {
+   "pred_answer": "1974-1983",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1974-1983\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5a8bc29a5542995d1e6f1446": {
+   "pred_answer": "1982",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1982\", \"support\": [\"p01.1\"]}"
+  },
+  "5a7fa97d5542994857a767a9": {
+   "pred_answer": "Rick Ross",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Rick Ross\", \"support\": [\"p06.0\", \"p06.2\", \"p06.3\"]}"
+  },
+  "5a81937e5542995ce29dcc08": {
+   "pred_answer": "Shia LaBeouf",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Shia LaBeouf\", \"support\": [\"p02.1\", \"p04.1\", \"p04.3\"]}"
+  },
+  "5ac2ae4155429921a00ab030": {
+   "pred_answer": "Pru Goward",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pru Goward\", \"support\": [\"p02.3\", \"p07.1\"]}"
+  },
+  "5a83c9e45542992ef85e2361": {
+   "pred_answer": "ブラックコメディ",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"ブラックコメディ\", \"support\": [\"p05.2\"]}"
+  },
+  "5a90991d5542990a9849366b": {
+   "pred_answer": "テレ・ホート",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"テレ・ホート\",\n  \"support\": [\n    \"p05.5\"\n  ]\n}"
+  },
+  "5ae75a5a5542991bbc9761f3": {
+   "pred_answer": "ラーブタ",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"ラーブタ\", \"support\": [\"p06.2\", \"p03.2\"]}"
+  },
+  "5a8b86645542997f31a41d62": {
+   "pred_answer": "1970年6月26日",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1970年6月26日\", \"support\": [\"p01.0\"]}"
+  },
+  "5ae238375542994d89d5b39a": {
+   "pred_answer": "게이머",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"게이머\", \"support\": [\"p04.0\", \"p04.1\", \"p04.2\"]}"
+  },
+  "5ae12f16554299422ee9961f": {
+   "pred_answer": "Mads Mikkelsen",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Mads Mikkelsen\", \"support\": [\"p00.2\", \"p00.3\", \"p00.4\", \"p00.5\", \"p00.6\", \"p00.7\"]}"
+  },
+  "5a84fd085542994c784ddaba": {
+   "pred_answer": "Supersuckers",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Supersuckers\", \"support\": [\"p07.0\", \"p07.1\"]}"
+  },
+  "5ae849cc5542997ec2727798": {
+   "pred_answer": "Michigan",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Michigan\", \"support\": [\"p08.1\"]}"
+  },
+  "5a8a495055429930ff3c0d6a": {
+   "pred_answer": "워싱턴 마을에 위치한 회사",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"워싱턴 마을에 위치한 회사\", \"support\": [\"p09.0\", \"p09.1\", \"p09.2\", \"p09.3\", \"p09.4\", \"p09.5\"]}"
+  },
+  "5abdd8d95542991f6610606a": {
+   "pred_answer": "23",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"23\", \"support\": [\"p03.1\"]}"
+  },
+  "5a808f3f5542992097ad2ffd": {
+   "pred_answer": "Columbia River Sub",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Columbia River Sub\",\n  \"support\": [\n    \"p02.2\",\n    \"p02.3\",\n    \"p03.0\",\n    \"p03.1\",\n    \"p03.2\",\n    \"p03.3\"\n  ]\n}"
+  },
+  "5a71299e5542994082a3e5fe": {
+   "pred_answer": "Drisheen is een gekookt product",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Drisheen is een gekookt product\", \"support\": [\"p01.2\", \"p01.5\"]}"
+  },
+  "5ab66a3555429954757d3290": {
+   "pred_answer": "Nederlandse",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Nederlandse\", \"support\": [\"p06.2\", \"p06.3\"]}"
+  },
+  "5ac17c865542994ab5c67d6a": {
+   "pred_answer": "Joudd Prendergast",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Joudd Prendergast\", \"support\": [\"p05.1\"]}"
+  },
+  "5a89e92c5542993b751ca9af": {
+   "pred_answer": "Stadio Olimpico w Rzymie",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Stadio Olimpico w Rzymie\", \"support\": [\"p02.0\", \"p02.1\", \"p02.2\", \"p02.3\"]}"
+  },
+  "5a8d0d7b55429941ae14df79": {
+   "pred_answer": "5,124",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"5,124\", \"support\": [\"p07.1\", \"p07.2\", \"p07.3\"]}"
+  },
+  "5ac531ea5542994611c8b419": {
+   "pred_answer": "Robert Parish",
+   "parse_ok": true,
+   "raw": "{\n    \"answer\": \"Robert Parish\",\n    \"support\": [\n        \"[p01.2]\",\n        \"[p01.3]\",\n        \"[p01.4]\",\n        \"[p01.5]\",\n        \"[p01.6]\"\n    ]\n}"
+  },
+  "5ab3abe9554299753aec597e": {
+   "pred_answer": "Virginia Tech",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Virginia Tech\",\n  \"support\": [\n    \"p08.1\"\n  ]\n}"
+  },
+  "5ac413ca5542997ea680c9e9": {
+   "pred_answer": "W obszarze metropolitalnym w Kalifornii",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"W obszarze metropolitalnym w Kalifornii\", \"support\": [\"p01.1\", \"p01.2\", \"p01.3\"]}"
+  },
+  "5ae554ce55429960a22e02b7": {
+   "pred_answer": "Você Pode Ser Uma Estrela",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Você Pode Ser Uma Estrela\", \"support\": [\"p06.1\", \"p06.2\", \"p06.3\", \"p06.4\"]}"
+  },
+  "5abd44d955429933744ab760": {
+   "pred_answer": "Haines Point",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Haines Point\", \"support\": [\"p03.0\", \"p03.1\"]}"
+  },
+  "5a7fd1515542992e7d278db1": {
+   "pred_answer": "Yorkshire",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Yorkshire\", \"support\": [\"p03.1\"]}"
+  },
+  "5ae644c55542992663a4f27e": {
+   "pred_answer": "1881",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1881\", \"support\": [\"p06.0\", \"p06.1\", \"p06.2\", \"p06.3\", \"p06.4\"]}"
+  },
+  "5a80956e5542996402f6a579": {
+   "pred_answer": "Gáio César Germânico",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Gáio César Germânico\", \"support\": [\"p03.0\", \"p06.1\", \"p06.2\", \"p06.3\"]}"
+  },
+  "5abaee845542996606241696": {
+   "pred_answer": "Орегон",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Орегон\",\n  \"support\": [\n    \"p05.2\",\n    \"p05.1\",\n    \"p05.0\"\n  ]\n}"
+  },
+  "5a70ff335542994082a3e49c": {
+   "pred_answer": "Ашита Бхакти",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Ашита Бхакти\",\n  \"support\": [\n    \"p03.0\",\n    \"p03.1\",\n    \"p03.2\",\n    \"p03.3\"\n  ]\n}"
+  },
+  "5a7c988755429935c91b524d": {
+   "pred_answer": "Хенри Филдинг",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Хенри Филдинг\", \"support\": [\"p07.0\", \"p07.1\", \"p07.2\", \"p07.3\"]}"
+  },
+  "5ab926bc554299131ca42285": {
+   "pred_answer": "первым боксером из Никарагуа, который выиграл мировые титулы в четырех весовых категориях",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"первым боксером из Никарагуа, который выиграл мировые титулы в четырех весовых категориях\", \"support\": [\"p06.1\", \"p06.2\"]}"
+  },
+  "5a85f5115542991dd0999ed9": {
+   "pred_answer": "Корабли были названы в честь короля Норвегии Харальда V.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Корабли были названы в честь короля Норвегии Харальда V.\", \"support\": [\"p02.0\", \"p02.1\", \"p02.2\"]}"
+  },
+  "5a78d06355429974737f78b4": {
+   "pred_answer": "YouTube",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"YouTube\", \"support\": [\"p06.4\"]}"
+  },
+  "5a83155c55429954d2e2ec0e": {
+   "pred_answer": "Många av dem fick upphov i pop/soft rock-program",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Många av dem fick upphov i pop/soft rock-program\", \"support\": [\"p08.1\"]}"
+  },
+  "5aba7cb455429901930fa7eb": {
+   "pred_answer": "Medaljen för Betydande Hjälmarsättning NASA och Certifikatet för Akreditering JSC",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Medaljen för Betydande Hjälmarsättning NASA och Certifikatet för Akreditering JSC\", \"support\": [\"p00.3\", \"p00.0\"]}"
+  },
+  "5a7db62d5542997cc2c4747c": {
+   "pred_answer": "Baden",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Baden\", \"support\": [\"p01.1\", \"p01.2\", \"p01.3\"]}"
+  },
+  "5ab28a87554299449642c8ec": {
+   "pred_answer": "Pulitserpriset",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pulitserpriset\", \"support\": [\"p01.6\"]}"
+  },
+  "5a8cc08455429941ae14deea": {
+   "pred_answer": "Uthu Airlish",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Uthu Airlish\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5a8333115542993344745feb": {
+   "pred_answer": "Helena",
+   "parse_ok": true,
+   "raw": "{\n  \"answer\": \"Helena\",\n  \"support\": [\n    \"p08.0\",\n    \"p08.1\",\n    \"p08.2\"\n  ]\n}"
+  },
+  "5a88c4175542997e5c09a6ae": {
+   "pred_answer": "Big Ben",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Big Ben\", \"support\": [\"p03.0\"]}"
+  },
+  "5a7768cb5542993569682d88": {
+   "pred_answer": "El amor es un fantasma",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"El amor es un fantasma\", \"support\": [\"p06.0\", \"p06.3\"]}"
+  },
+  "5ae628f55542995703ce8b32": {
+   "pred_answer": "Antonio Vivaldi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Antonio Vivaldi\", \"support\": [\"p07.1\", \"p07.2\", \"p07.3\"]}"
+  },
+  "5ae6069c55429929b0807a67": {
+   "pred_answer": "Carlos Salazar Lomelín เป็น CEO ของ Coca-Cola FEMSA",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Carlos Salazar Lomelín เป็น CEO ของ Coca-Cola FEMSA\", \"support\": [\"p05.0\", \"p02.2\", \"p02.0\"]}"
+  },
+  "5ac4f8705542995c82c4ad8d": {
+   "pred_answer": "ค่ายกักกันมัทฮัวเซ่น-กัสเซน",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"ค่ายกักกันมัทฮัวเซ่น-กัสเซน\", \"support\": [\"p03.0\", \"p03.1\"]}"
+  },
+  "5a85b2ac5542991dd0999e90": {
+   "pred_answer": "lamarr hank",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"lamarr hank\", \"support\": [\"p01.1\", \"p01.2\", \"p01.3\"]}"
+  },
+  "5adebea1554299728e26c7b6": {
+   "pred_answer": "บริษัท UTH Russia",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"บริษัท UTH Russia\", \"support\": [\"p00.4\", \"p00.0\"]}"
+  },
+  "5ab91799554299753720f6ea": {
+   "pred_answer": "26 กรกฎาคม 2009",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"26 กรกฎาคม 2009\", \"support\": [\"p06.2\", \"p06.1\"]}"
+  },
+  "5a7730015542994aec3b7210": {
+   "pred_answer": "SpongeBob Kanciastoportego",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"SpongeBob Kanciastoportego\", \"support\": [\"p03.0\", \"p03.1\", \"p03.2\"]}"
+  },
+  "5a7cff5755429907fabef09d": {
+   "pred_answer": "Baron Portal von Hungerford",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Baron Portal von Hungerford\", \"support\": [\"p06.1\", \"p06.2\", \"p06.3\"]}"
+  },
+  "5ac5188255429924173fb5a3": {
+   "pred_answer": "34",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"34\", \"support\": [\"p03.1\"]}"
+  },
+  "5ae347fb5542992e3233c368": {
+   "pred_answer": "James E. Murray",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"James E. Murray\", \"support\": [\"p00.0\", \"p00.1\", \"p00.2\", \"p00.3\", \"p03.1\", \"p03.2\", \"p03.3\"]}"
+  },
+  "5ac01bb8554299012d1db5a6": {
+   "pred_answer": "Don S. Davis",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Don S. Davis\", \"support\": [\"p09.4\", \"p00.0\", \"p01.2\"]}"
+  },
+  "5a8f53ad5542992414482a50": {
+   "pred_answer": "2006",
+   "parse_ok": false,
+   "raw": "{\n  \"answer\": \"2006\",\n  \"support\": [\n    \"p00.0\",\n    \"p00.1\",\n    \"p01.0\",\n    \"p01.1\",\n    \"p01.2\",\n    \"p01.3\",\n    \"p01.4\",\n    \"p01.5\",\n    \"p02.0\",\n    \"p02.1\","
+  },
+  "5a7b55375542995eb53be91f": {
+   "pred_answer": "Zaza Pachulia",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Zaza Pachulia\", \"support\": [\"p01.2\", \"p03.1\"]}"
+  },
+  "5a903b7255429933b8a204ae": {
+   "pred_answer": "ماری هارون",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"ماری هارون\", \"support\": [\"p05.0\"]}"
+  },
+  "5a7f40de5542992e7d278cc8": {
+   "pred_answer": "سمانتھا ہال",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"سمانتھا ہال\", \"support\": [\"p02.0\"]}"
+  },
+  "5a7fb7985542994857a767d2": {
+   "pred_answer": "پابلو ایمر",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"پابلو ایمر\", \"support\": [\"p04.2\", \"p05.1\", \"p05.2\"]}"
+  },
+  "5ae358c05542990afbd1e10f": {
+   "pred_answer": "Mwanafunzi mwenye umri wa miaka 19 aitwaye Romas Kalanta",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Mwanafunzi mwenye umri wa miaka 19 aitwaye Romas Kalanta\", \"support\": [\"p06.0\", \"p06.1\", \"p06.2\"]}"
+  },
+  "5ab7f78f5542991d322237e6": {
+   "pred_answer": "mùa phim truyền hình 'The Simpsons'",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"mùa phim truyền hình 'The Simpsons'\", \"support\": [\"p08.0\", \"p08.1\"]}"
+  },
+  "5ae55d1e55429960a22e02cb": {
+   "pred_answer": "1963",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1963\", \"support\": [\"p05.1\", \"p05.2\"]}"
+  },
+  "5abe79c755429976d4830b2a": {
+   "pred_answer": "1501",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1501\", \"support\": [\"p06.1\", \"p06.2\", \"p06.3\", \"p06.4\"]}"
+  },
+  "5a88a35c554299206df2b316": {
+   "pred_answer": "Sultan Al-Malik Abdulaziz Al-Saud",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Sultan Al-Malik Abdulaziz Al-Saud\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5a89d36e554299515336132a": {
+   "pred_answer": "Franc Roddam",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Franc Roddam\", \"support\": [\"p03.1\"]}"
+  },
+  "5a8782f25542996e4f308818": {
+   "pred_answer": "32",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"32\", \"support\": [\"p08.5\", \"p08.4\"]}"
+  },
+  "5abc8d00554299700f9d78fd": {
+   "pred_answer": "848公里",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"848公里\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5abbdf8055429931dba145bb": {
+   "pred_answer": "خافيير \"هافي\" غارسيا",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"خافيير \\\"هافي\\\" غارسيا\", \"support\": [\"p03.3\", \"p09.4\"]}"
+  },
+  "5ab31adc554299233954ff0a": {
+   "pred_answer": "230万比索",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"230万比索\", \"support\": [\"p03.1\"]}"
+  }
+ }
+}

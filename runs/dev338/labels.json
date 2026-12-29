@@ -1,0 +1,4232 @@
+{
+  "5adccffc5542994d58a2f6e0": {
+    "answer_doc": "p07",
+    "bridge_doc": "p00",
+    "answer": "Nokia Theatre",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.1",
+      "p07.0",
+      "p07.1"
+    ],
+    "record_sha256": "22543f2e1e73601eeb57d396900fa613ed9ef0492df7bacd208c5cd63bbd1edb"
+  },
+  "5ae838cf5542997ec272777b": {
+    "answer_doc": "p00",
+    "bridge_doc": "p07",
+    "answer": "Melbourne",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p00.2",
+      "p07.0"
+    ],
+    "record_sha256": "731c58ab1608da291e56402dc8dad15a769f4333523d8f5427877b6eee530b73"
+  },
+  "5a88fea05542997e5c09a6e9": {
+    "answer_doc": "p06",
+    "bridge_doc": "p05",
+    "answer": "Chris Columbus",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.1",
+      "p06.1"
+    ],
+    "record_sha256": "5fd3a51bcfd70649c095877abddb64ed67a3a1d56844200a94037816b37ac31d"
+  },
+  "5ae4f14d5542990ba0bbb1a4": {
+    "answer_doc": "p08",
+    "bridge_doc": "p06",
+    "answer": "Michael Grant",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p08.0"
+    ],
+    "record_sha256": "4f785358f1124697e3e75f2b6f8dda99b70cec3ff96c5244f6156614e01d0c13"
+  },
+  "5a74b41955429929fddd84bf": {
+    "answer_doc": "p03",
+    "bridge_doc": "p00",
+    "answer": "Betty Lynn",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.1",
+      "p03.0",
+      "p03.2"
+    ],
+    "record_sha256": "0d09792b76a640c38696dd86b213a81607458fdc43ddfd249aef65749b6519f6"
+  },
+  "5a9001a755429916514e7404": {
+    "answer_doc": "p00",
+    "bridge_doc": "p01",
+    "answer": "Levi's Stadium",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p00.2",
+      "p01.0",
+      "p01.2"
+    ],
+    "record_sha256": "3e47adfe82d55d4c3d9627d32cec983fb889f5a32a86146d0fdd93794b6f767e"
+  },
+  "5ae6ca1a55429908198fa6be": {
+    "answer_doc": "p09",
+    "bridge_doc": "p04",
+    "answer": "over 300 retailers",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p09.2"
+    ],
+    "record_sha256": "ec2e145e5da9945a2235754718f1ffeabdc5b0df5469f334c1c24c456621f742"
+  },
+  "5adc9f495542994d58a2f682": {
+    "answer_doc": "p01",
+    "bridge_doc": "p08",
+    "answer": "Breachacha Castle",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p08.1"
+    ],
+    "record_sha256": "fc42a02105472053b1052940da5ca240ff89a6e86e3382fd16b9c54ec0e8a3de"
+  },
+  "5a87828f5542996e4f308816": {
+    "answer_doc": "p07",
+    "bridge_doc": "p03",
+    "answer": "James Woods",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.2",
+      "p07.1"
+    ],
+    "record_sha256": "2f427dfc9e27affb01e6826792a81f02bb9390eb7c1d8099072fca40c1ae4c6e"
+  },
+  "5ae6e8a0554299572ea54644": {
+    "answer_doc": "p05",
+    "bridge_doc": "p07",
+    "answer": "Chicken fried steak",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p07.0"
+    ],
+    "record_sha256": "96b60fa76e368b7d0223e79fde3b0db714ea06bc6f7d3680902c9461642537e6"
+  },
+  "5ae0bb88554299603e418452": {
+    "answer_doc": "p02",
+    "bridge_doc": "p00",
+    "answer": "Portsmouth",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.1",
+      "p02.2",
+      "p02.3"
+    ],
+    "record_sha256": "4a6321fbfdefc6937a9716647403c73f43d4ba0f36db25c9e37c08adc5f9a39a"
+  },
+  "5adf61dd5542995ec70e8fdf": {
+    "answer_doc": "p07",
+    "bridge_doc": "p05",
+    "answer": "Giancarlo Giuseppe Alessandro Esposito",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p07.0",
+      "p07.1"
+    ],
+    "record_sha256": "e2f6479ce52025608106b125501439a2a3ae358152fc7cd2e03892bab6d8596a"
+  },
+  "5a8d4d1255429941ae14df98": {
+    "answer_doc": "p07",
+    "bridge_doc": "p06",
+    "answer": "357 km",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.1",
+      "p07.1"
+    ],
+    "record_sha256": "20584fc821c0894bc4a2d976f9811145fb4e6d8b0d4c35d549e7dbd2c5608fdc"
+  },
+  "5a81df03554299676cceb11f": {
+    "answer_doc": "p00",
+    "bridge_doc": "p05",
+    "answer": "1600 ft above sea level",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.3",
+      "p05.2"
+    ],
+    "record_sha256": "7b567d8e8e84509d5d18a4bf5147fc67b7a1ee3666562ab9c1d66205e6beb9f6"
+  },
+  "5abda7165542992ac4f382e5": {
+    "answer_doc": "p01",
+    "bridge_doc": "p04",
+    "answer": "7 January 1966",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.2",
+      "p04.0"
+    ],
+    "record_sha256": "f40bf26214697ad9b40bc0ac615ced8d4f22ba32540b204f7c39328ca71b63a1"
+  },
+  "5ae718e95542995703ce8bd2": {
+    "answer_doc": "p05",
+    "bridge_doc": "p00",
+    "answer": "438,000 acre",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p05.0"
+    ],
+    "record_sha256": "8a2c006a92899acc656352117ef989123c86a3a3a6a83510b23f0c8a8f0843ee"
+  },
+  "5abfc1eb5542997719eab6b3": {
+    "answer_doc": "p04",
+    "bridge_doc": "p02",
+    "answer": "American Las Vegas Sands",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p04.0"
+    ],
+    "record_sha256": "294333743db7645ed9d09b0944b629b5bb92401a14daa712ed0683b9c96e78cf"
+  },
+  "5ab9d14e55429970cfb8ebb9": {
+    "answer_doc": "p08",
+    "bridge_doc": "p05",
+    "answer": "Sinai and Palestine Campaign",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p08.0",
+      "p08.1"
+    ],
+    "record_sha256": "3a8b629a6e446e34e6132516f619d917c692a4bb627bb63349afd0dd836ae020"
+  },
+  "5a77693c5542993735360264": {
+    "answer_doc": "p08",
+    "bridge_doc": "p05",
+    "answer": "Andre Kirk Agassi",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p08.0"
+    ],
+    "record_sha256": "26fa97b471c8ea34eefbc92787610172dad7e3d2913469e2053f256a6a31bf13"
+  },
+  "5ac55cea5542993e66e82355": {
+    "answer_doc": "p00",
+    "bridge_doc": "p01",
+    "answer": "victory odes",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.2",
+      "p01.0"
+    ],
+    "record_sha256": "441e6260fbbfb563f6fe9a38593578c7e5bfa2748b92bc6a29c790f9f9387bad"
+  },
+  "5a737f4d55429908901be2d0": {
+    "answer_doc": "p08",
+    "bridge_doc": "p04",
+    "answer": "Nixon",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p08.2",
+      "p08.3"
+    ],
+    "record_sha256": "01136f794d94f92f09bba35e064b7d14bce294d3461382e726f1a9e1baa2438c"
+  },
+  "5ae0d998554299603e418475": {
+    "answer_doc": "p05",
+    "bridge_doc": "p04",
+    "answer": "the Marsh home address is 260 Avenidas de los Mexicanos",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p05.3"
+    ],
+    "record_sha256": "5f880fa30b9956cf695cedb570c6b722692158cbe834e938734075bd033895d0"
+  },
+  "5ae7a3bc5542993210983ec2": {
+    "answer_doc": "p00",
+    "bridge_doc": "p03",
+    "answer": "Murphy Brown",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p03.3"
+    ],
+    "record_sha256": "ed8840d49215440d58ae878bbb814c329333b1fb6a9f109ad1d99b7e0999f8ea"
+  },
+  "5adbcc1b5542996e6852523d": {
+    "answer_doc": "p04",
+    "bridge_doc": "p09",
+    "answer": "Lincolnshire",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p09.0",
+      "p09.1"
+    ],
+    "record_sha256": "e940af6181ba987c9a2b91d34aa920f91e9289a3e874b7ecafd0457314eecf39"
+  },
+  "5ae3bf425542990afbd1e1c2": {
+    "answer_doc": "p00",
+    "bridge_doc": "p01",
+    "answer": "Robert Pattinson",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.3",
+      "p01.2"
+    ],
+    "record_sha256": "4afaf85696a6709c53bb62717e644834661f97ee5b68a20dab532857649b81ff"
+  },
+  "5a7fe4165542994857a7682b": {
+    "answer_doc": "p01",
+    "bridge_doc": "p02",
+    "answer": "Mary Frances Thompson",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.2",
+      "p02.0",
+      "p02.4"
+    ],
+    "record_sha256": "71e0f281d76a0e41da0b10692c724fbfac1ab8dda24dbf2659438deb0b6fc48b"
+  },
+  "5a78a5ac5542990784727709": {
+    "answer_doc": "p02",
+    "bridge_doc": "p03",
+    "answer": "Yuri Dmitriyevich Kasparyan",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p03.1",
+      "p03.2"
+    ],
+    "record_sha256": "d8bb3323ff3945454f64e7dca4aa14359a35868fc68ccbe65251d2df4fcfc37e"
+  },
+  "5ade884b5542997c77adee48": {
+    "answer_doc": "p02",
+    "bridge_doc": "p01",
+    "answer": "Bob Stoops",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.2",
+      "p02.0",
+      "p02.1"
+    ],
+    "record_sha256": "f6c16a19126e6ab8ae75c3cb90596bdae267efb80cb54bc1ed9efdfe2a912256"
+  },
+  "5adf514b5542993a75d264bb": {
+    "answer_doc": "p01",
+    "bridge_doc": "p09",
+    "answer": "Virgin Atlantic",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.2",
+      "p09.0"
+    ],
+    "record_sha256": "ac33b6aa49c8f5fb6cf31d9581e69e79ff4e0aa55491cab5f23b1d5ef8216a65"
+  },
+  "5aded678554299728e26c7d4": {
+    "answer_doc": "p06",
+    "bridge_doc": "p05",
+    "answer": "over 1600000 sqft",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p06.0",
+      "p06.1"
+    ],
+    "record_sha256": "e5cd5206c66804f6f2dbdb9180bb2c7aa19365105c4af73f4044e87168109c04"
+  },
+  "5a81ae905542995ce29dcc2a": {
+    "answer_doc": "p07",
+    "bridge_doc": "p01",
+    "answer": "June 24, 1947",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p07.0",
+      "p07.1"
+    ],
+    "record_sha256": "a441bd7c278b047a882ad3505c39c2650a7ab17bda1dab54a6276d41bb6881ea"
+  },
+  "5a88d2935542993b751ca864": {
+    "answer_doc": "p07",
+    "bridge_doc": "p02",
+    "answer": "Stewart Robert \"Bob\" Einstein",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p02.2",
+      "p02.3",
+      "p07.0",
+      "p07.1"
+    ],
+    "record_sha256": "21980572de01c94e194ac427a6bed58ba237195758cdab9c0757775f5b31cc18"
+  },
+  "5ac2c6465542990b17b15495": {
+    "answer_doc": "p06",
+    "bridge_doc": "p09",
+    "answer": "115 lb",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p09.1"
+    ],
+    "record_sha256": "ed7dfa23d806f500060938d6b2326800b203eb02726498a14d73b983a39ae32d"
+  },
+  "5ae3bd3a5542992f92d8235f": {
+    "answer_doc": "p08",
+    "bridge_doc": "p02",
+    "answer": "1967",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p08.0"
+    ],
+    "record_sha256": "a74ae88286b6881568784d672f3c1b58b279a43017db07bcd926855064c642f7"
+  },
+  "5a7d4a765542990b8f503977": {
+    "answer_doc": "p03",
+    "bridge_doc": "p00",
+    "answer": "59th",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.4",
+      "p00.5",
+      "p03.0"
+    ],
+    "record_sha256": "94d01622159141bc21346c14bae14ec93429f984ef53cd586d3f4c5efbb9705b"
+  },
+  "5abd589f55429933744ab781": {
+    "answer_doc": "p07",
+    "bridge_doc": "p03",
+    "answer": "Bea Arthur",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.1",
+      "p07.1"
+    ],
+    "record_sha256": "c959b075ff309729632b05609434ce5c19fa2f2214df53d3de356a8cc5550752"
+  },
+  "5ae770985542997b22f6a763": {
+    "answer_doc": "p08",
+    "bridge_doc": "p04",
+    "answer": "Aysén Region",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p08.0"
+    ],
+    "record_sha256": "01c514e52d30457f363eb865aba72b40f04123c120dbaea1b51cef6d25783fff"
+  },
+  "5ae1664e5542990adbacf782": {
+    "answer_doc": "p02",
+    "bridge_doc": "p08",
+    "answer": "June 27, 1999",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p08.0",
+      "p08.4"
+    ],
+    "record_sha256": "ee9fc02310b629a52bc8e7cb90921e68eba1115960de38b745c833ef5e9ed673"
+  },
+  "5ae3185c5542990afbd1e0ac": {
+    "answer_doc": "p06",
+    "bridge_doc": "p07",
+    "answer": "Donald Franklin Stewart",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p07.0"
+    ],
+    "record_sha256": "1910c291454c81d2f128d8a82cff028184bb93cbecef2a0aa39fecb92123518c"
+  },
+  "5ab78ef155429928e1fe387f": {
+    "answer_doc": "p07",
+    "bridge_doc": "p03",
+    "answer": "Mac and Bloo",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p03.1",
+      "p07.3"
+    ],
+    "record_sha256": "6a76e246cbc9055c258e21591116fe070b2e2f5f670c6a700c2761a01461d7e6"
+  },
+  "5a7f61905542992097ad2f49": {
+    "answer_doc": "p06",
+    "bridge_doc": "p04",
+    "answer": "National Football League Draft",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p06.0",
+      "p06.6"
+    ],
+    "record_sha256": "2a8bf3e709bd16ac4016409cb107fa83b522536c079925e1976ea77f09c3a27a"
+  },
+  "5ab470ed5542991751b4d773": {
+    "answer_doc": "p04",
+    "bridge_doc": "p05",
+    "answer": "National Register of Historic Places",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.2",
+      "p05.0"
+    ],
+    "record_sha256": "8ff8340f7c0982702c7841454ce91ea06c784dce61b6c5a7167b96bfd9ea1132"
+  },
+  "5a88f29b5542997e5c09a6d6": {
+    "answer_doc": "p09",
+    "bridge_doc": "p03",
+    "answer": "west of the Mississippi River",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.1",
+      "p09.0"
+    ],
+    "record_sha256": "5f41b9720ff9b2b7909a5136697f4240a6eaa5111ec114fa24554684d2a97f49"
+  },
+  "5add2c865542992c1e3a2553": {
+    "answer_doc": "p01",
+    "bridge_doc": "p07",
+    "answer": "the defense of women's rights",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.2",
+      "p07.0"
+    ],
+    "record_sha256": "f140d0a8251b1387f693cab032087e219a38ddccebe980f6cd7000e087e66f42"
+  },
+  "5a77c1335542992a6e59dfb9": {
+    "answer_doc": "p05",
+    "bridge_doc": "p09",
+    "answer": "Ronnie Walter Cunningham",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p05.2",
+      "p05.3",
+      "p09.0"
+    ],
+    "record_sha256": "af096f6789c6c67646dfd034d5c0b0d7125661487413a9baa61781882ecb6cbc"
+  },
+  "5ac020415542992a796dec9b": {
+    "answer_doc": "p02",
+    "bridge_doc": "p01",
+    "answer": "Brad Ausmus",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p02.0",
+      "p02.1"
+    ],
+    "record_sha256": "73749cc9a6a4d6c42778543be3dd68b14cde582522824a6b7dd2070283933fe2"
+  },
+  "5a8c03f15542995e66a4752b": {
+    "answer_doc": "p02",
+    "bridge_doc": "p01",
+    "answer": "derived from folklore, primarily Greek mythology, but also British and Scandinavian folklore",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p02.3"
+    ],
+    "record_sha256": "a46c73883d4efd5a36839c025dca42536c3764714f75465af0fd2c474e093f98"
+  },
+  "5adf747c5542992d7e9f937f": {
+    "answer_doc": "p09",
+    "bridge_doc": "p02",
+    "answer": "2K Games",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p02.1",
+      "p09.0"
+    ],
+    "record_sha256": "8fae9990edd061cf77020d7f876fc3f33f638db1413024185377f90e9420c900"
+  },
+  "5a8f85055542995b4424205d": {
+    "answer_doc": "p06",
+    "bridge_doc": "p05",
+    "answer": "Marc Louis \"Eckō\" Milecofsky",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p06.0",
+      "p06.1"
+    ],
+    "record_sha256": "0b4ed8158bd4631de3178b4e46662d134daf5487b3c9fccdb2d1b69af9c223fd"
+  },
+  "5a7265bf5542997f827839a5": {
+    "answer_doc": "p01",
+    "bridge_doc": "p05",
+    "answer": "MonsterVerse is an American media franchise",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p05.0"
+    ],
+    "record_sha256": "b70432611d36fbb10e6deceae89af2dd9e3724e6030856345ea1d9db708610a6"
+  },
+  "5a87ddea5542997e5c09a580": {
+    "answer_doc": "p09",
+    "bridge_doc": "p00",
+    "answer": "Gepps Cross",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p09.1"
+    ],
+    "record_sha256": "3c2960697f0aa177f5295d08620cce6ec6cb5d9827fc87583f66c4a8ff60e074"
+  },
+  "5ab445e15542991779162c51": {
+    "answer_doc": "p08",
+    "bridge_doc": "p01",
+    "answer": "Hashemite",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p08.1"
+    ],
+    "record_sha256": "ab4fd2e333a7c34ff672e3210cde5a445dc1d3c29202f836dacffffc6057456b"
+  },
+  "5ab93d81554299743d22ea72": {
+    "answer_doc": "p00",
+    "bridge_doc": "p04",
+    "answer": "pop ballad",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.3",
+      "p04.2"
+    ],
+    "record_sha256": "88be86e7f82c9b0bf269ae778d905d96743c1c29b55fff42f32add8c5edb4007"
+  },
+  "5a8a50f155429970aeb70289": {
+    "answer_doc": "p06",
+    "bridge_doc": "p07",
+    "answer": "1996",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p07.1"
+    ],
+    "record_sha256": "b9cf50e5530783867e8250c8d4bacc8cc7f8e119f57a5522591d52d4e5d9516f"
+  },
+  "5ab7c8f755429928e1fe38e2": {
+    "answer_doc": "p02",
+    "bridge_doc": "p03",
+    "answer": "24 July 1567",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p03.0"
+    ],
+    "record_sha256": "0749e9c8a51d6dfe1a0233b7c4d56d60cf71f2ed8bba80f4e00fec469e528421"
+  },
+  "5ab2f57955429929539468cf": {
+    "answer_doc": "p01",
+    "bridge_doc": "p00",
+    "answer": "1934",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p01.3"
+    ],
+    "record_sha256": "776911d40e679690d5ee09a86b085215ee3fd7e4cfbacd306c41492afa1ad19e"
+  },
+  "5a7744a955429966f1a36cda": {
+    "answer_doc": "p09",
+    "bridge_doc": "p06",
+    "answer": "The Silent Night Chapel",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p09.0"
+    ],
+    "record_sha256": "ae70b4287005e647ca1e8f2e1f5fe1752e42971b3e91beb296908509e2897431"
+  },
+  "5ab93192554299131ca422b2": {
+    "answer_doc": "p04",
+    "bridge_doc": "p02",
+    "answer": "Red Power Ranger",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p04.1"
+    ],
+    "record_sha256": "0d8b334b315543c01af2d60c5f19e62d7c1a68d50ee6861122efb841c2deb436"
+  },
+  "5a7b798c5542997c3ec971ae": {
+    "answer_doc": "p05",
+    "bridge_doc": "p09",
+    "answer": "the Tweedie family",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p05.4",
+      "p09.0"
+    ],
+    "record_sha256": "8a7fe378cc21978d937a6507280b34a86042282b6a79fb8cd3d284441bf80c27"
+  },
+  "5ae805695542994a481bbe88": {
+    "answer_doc": "p02",
+    "bridge_doc": "p00",
+    "answer": "Insomniac",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p00.1",
+      "p02.0"
+    ],
+    "record_sha256": "eb652f8c1740517a9d55df2add153f63d382ed9ba4c1cf55aa26f0241377bd99"
+  },
+  "5ae742905542991e8301cc47": {
+    "answer_doc": "p09",
+    "bridge_doc": "p04",
+    "answer": "He is a member of Iota Phi Theta fraternity.",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p09.4"
+    ],
+    "record_sha256": "4812e33c59c36c743453688c3f3d12cfb63e0afcf56e4be52dcf8fbf102acb6a"
+  },
+  "5ae0ffd055429920d523426c": {
+    "answer_doc": "p02",
+    "bridge_doc": "p04",
+    "answer": "Abbotsford, a suburb of Melbourne,",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p04.1"
+    ],
+    "record_sha256": "4cc2dfcdf147bf7debd5f7eb892b70e6e577ca697e0236cf090d88e3f7c1822f"
+  },
+  "5a73834a55429908901be2db": {
+    "answer_doc": "p05",
+    "bridge_doc": "p03",
+    "answer": "American Financial Group since",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p03.2",
+      "p05.1"
+    ],
+    "record_sha256": "c07989cca30447ddcce8d02e01d568bb9251016cd422fefcda8680021bd49e62"
+  },
+  "5a8f88465542997ba9cb32a3": {
+    "answer_doc": "p05",
+    "bridge_doc": "p06",
+    "answer": "Undertow",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p06.0"
+    ],
+    "record_sha256": "0773c67e0fe9cb2aee41e11031742d0e0cf83005cbcc1699e8b8f0d95e4aaf2a"
+  },
+  "5adf52ea5542993a75d264bf": {
+    "answer_doc": "p08",
+    "bridge_doc": "p05",
+    "answer": "Minister for Foreign Affairs",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p05.2",
+      "p08.0"
+    ],
+    "record_sha256": "f8972b340440a8f6960e11aab987f725226894399093a3833876764c5dff8c24"
+  },
+  "5ab679945542995eadef0001": {
+    "answer_doc": "p05",
+    "bridge_doc": "p03",
+    "answer": "a number of soil and groundwater contaminants, including asbestos",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.1",
+      "p05.1"
+    ],
+    "record_sha256": "1e7e295523dd687a5d4da0a52f3ff2a4dd0a2163c62045d6f9b0d9d9d296d2f6"
+  },
+  "5a83bff65542996488c2e4ac": {
+    "answer_doc": "p06",
+    "bridge_doc": "p07",
+    "answer": "Elmendorf",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.1",
+      "p07.0"
+    ],
+    "record_sha256": "06e514bdb2dfc53264bb1b9b8e77fd52d262f79035391b0ebf9ef234beeb33f2"
+  },
+  "5abe5a265542993f32c2a0e4": {
+    "answer_doc": "p02",
+    "bridge_doc": "p04",
+    "answer": "the western coast of Unguja",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.2",
+      "p04.2"
+    ],
+    "record_sha256": "6ae7dba0430b1a812a99a0bfee9e31c635ea36bb9978810557ebacbad901bc36"
+  },
+  "5ae2665e5542992decbdcceb": {
+    "answer_doc": "p08",
+    "bridge_doc": "p01",
+    "answer": "Domènec Torrent",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p08.0"
+    ],
+    "record_sha256": "53035f94ccbf3daa0c7213ab2ef84028c17e27ec73987c7bc1bbe254e097486d"
+  },
+  "5ac0d315554299012d1db63a": {
+    "answer_doc": "p02",
+    "bridge_doc": "p07",
+    "answer": "Javier Aguirre",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p07.1"
+    ],
+    "record_sha256": "3ae582d352f3e2699ceb1812f1342eef02960de6aa4791dbd9a2fea80e48da04"
+  },
+  "5ae4cf125542990ba0bbb150": {
+    "answer_doc": "p02",
+    "bridge_doc": "p08",
+    "answer": "Christine Comer",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p02.1",
+      "p08.2"
+    ],
+    "record_sha256": "0877fa63170397eeb011015c40c623ffe312ac23d3bfea5d2877b28055d6404e"
+  },
+  "5a772cb155429966f1a36ca9": {
+    "answer_doc": "p08",
+    "bridge_doc": "p00",
+    "answer": "four-stroke",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p08.0",
+      "p08.2"
+    ],
+    "record_sha256": "0e5cca4b63c9a14544ae82ae0e7fe24f79716eaab82740861dc6154924b374fd"
+  },
+  "5abfed5b5542994516f4552c": {
+    "answer_doc": "p09",
+    "bridge_doc": "p02",
+    "answer": "Daniel Sturridge",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p09.1"
+    ],
+    "record_sha256": "61bb189d06846430122932425dddcbb34dcd335a0f05c1f85ef67faf0e765301"
+  },
+  "5a87584e5542993e715abefe": {
+    "answer_doc": "p05",
+    "bridge_doc": "p01",
+    "answer": "most valuable player",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p05.0"
+    ],
+    "record_sha256": "7b462be4c254170f44a79251c8ff97ac6e37d220572de006a26470086a7d3b2a"
+  },
+  "5ae26470554299495565da5c": {
+    "answer_doc": "p05",
+    "bridge_doc": "p06",
+    "answer": "Scott Kelly",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.1",
+      "p06.0"
+    ],
+    "record_sha256": "d9760b1d0fa7dbafbaa0da5d5cbd7c5fb7cfa509316f7bd8d603fce4da2aa8df"
+  },
+  "5ae73ba75542991e8301cc12": {
+    "answer_doc": "p03",
+    "bridge_doc": "p09",
+    "answer": "Dungannon",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p09.1"
+    ],
+    "record_sha256": "eec94bd2c6c477070c25f8dace542e0d43303d688801db2e81e65b496e88d131"
+  },
+  "5ab2d4d855429916697740f9": {
+    "answer_doc": "p02",
+    "bridge_doc": "p01",
+    "answer": "Labour",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p02.0"
+    ],
+    "record_sha256": "1a84c40ad1d3cc9c1f6aca318df57992ec62938eb472a7b6a342789136da6852"
+  },
+  "5a812b99554299260e20a267": {
+    "answer_doc": "p02",
+    "bridge_doc": "p09",
+    "answer": "the U.S. Virgin Islands",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p02.1",
+      "p02.2",
+      "p09.0"
+    ],
+    "record_sha256": "01f3e164870c732d17dc7243af744b53abd5c6215e7271397f366e4a45c3ebd2"
+  },
+  "5ae0b24a55429945ae95942d": {
+    "answer_doc": "p02",
+    "bridge_doc": "p06",
+    "answer": "his photographs",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p02.3",
+      "p06.0"
+    ],
+    "record_sha256": "e5bbd4fc17ae3c5e7408a2b40e9e5034aa74bf10663d972416f536af75342009"
+  },
+  "5adcc8ca5542990d50227d1a": {
+    "answer_doc": "p07",
+    "bridge_doc": "p06",
+    "answer": "\"Die Vermessung der Welt\" (translated into English by Carol Brown Janeway as \"Measuring the World\", 2006)",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p07.1"
+    ],
+    "record_sha256": "ff35c70aef5e33cca564a4e4dcd4a66cd4cb983c9cd995686f4fa6898f3b8002"
+  },
+  "5adfee9b554299025d62a38e": {
+    "answer_doc": "p08",
+    "bridge_doc": "p02",
+    "answer": "1949",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p08.0"
+    ],
+    "record_sha256": "65fa232f4ba1095521784fdd60deee8ca2313fca505dfe955ebce689f005c074"
+  },
+  "5a7f25455542993067513662": {
+    "answer_doc": "p05",
+    "bridge_doc": "p01",
+    "answer": "Opfikon",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.4",
+      "p05.0"
+    ],
+    "record_sha256": "9657074847f471126298e875ce37826aefa662918ce371450a3375e75cb7ee37"
+  },
+  "5a83d0585542996488c2e4e5": {
+    "answer_doc": "p02",
+    "bridge_doc": "p08",
+    "answer": "Australia",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p08.1"
+    ],
+    "record_sha256": "c7c3cba4acfafd6a3c7a0b9277b58a01a88676105bdb7d8b4ab954fc4e2ec7f6"
+  },
+  "5a8af0de55429951533613b1": {
+    "answer_doc": "p06",
+    "bridge_doc": "p05",
+    "answer": "fifth round",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.1",
+      "p06.0",
+      "p06.1",
+      "p06.2"
+    ],
+    "record_sha256": "e762fd105bd1c41306d56b1a6525f9747485a2bf874cfdb668fac7bd5aeb6c10"
+  },
+  "5a761df255429976ec32bd18": {
+    "answer_doc": "p07",
+    "bridge_doc": "p05",
+    "answer": "The Morrígan",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p05.2",
+      "p07.0"
+    ],
+    "record_sha256": "5819185b873807b01995f671d0af2731127bce9c44729cba7fd260e8b2ccb28e"
+  },
+  "5a85fd445542994775f606e6": {
+    "answer_doc": "p09",
+    "bridge_doc": "p05",
+    "answer": "1993",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p09.0",
+      "p09.1"
+    ],
+    "record_sha256": "7517949431ee5f834f0513449e3e53e1a3d8a42839f420c233239a443e0c0bfa"
+  },
+  "5ae51a835542993aec5ec141": {
+    "answer_doc": "p04",
+    "bridge_doc": "p09",
+    "answer": "April 22, 1904",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p09.1"
+    ],
+    "record_sha256": "c3d876c4718d9a3e0a2ef6a7c4be84e2fe4db9889081bb9966d8145c582a2d3a"
+  },
+  "5ac29de1554299657fa28fdd": {
+    "answer_doc": "p04",
+    "bridge_doc": "p06",
+    "answer": "Danish",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p06.2"
+    ],
+    "record_sha256": "ac5fd3394e5e2f18802ac4e39282923d597b11336032202b6add2d62c69eb172"
+  },
+  "5a8855a35542994846c1ce85": {
+    "answer_doc": "p08",
+    "bridge_doc": "p06",
+    "answer": "The Crucible",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p08.0"
+    ],
+    "record_sha256": "0a4ffc659f049fbbc6f6a234a85228277565f51caff91518043c44ec4369e739"
+  },
+  "5a8c4bf65542995e66a475a0": {
+    "answer_doc": "p03",
+    "bridge_doc": "p06",
+    "answer": "1822",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p03.0",
+      "p06.3"
+    ],
+    "record_sha256": "bf84c6258f4a8c659f376f4beaf0b1329ded34c211d2baca6ddc47ee1fa1c83c"
+  },
+  "5a7410dd5542993e948e87b5": {
+    "answer_doc": "p06",
+    "bridge_doc": "p01",
+    "answer": "Houston",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p06.0",
+      "p06.1"
+    ],
+    "record_sha256": "23afbc537416469e34ba42e7d9b462efd8ae6f642fce6cdfea83a3500c24c788"
+  },
+  "5abb179e5542996cc5e49fa1": {
+    "answer_doc": "p09",
+    "bridge_doc": "p02",
+    "answer": "1458 to 1490",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.2",
+      "p09.0"
+    ],
+    "record_sha256": "99038d83fdadaac7a675a220ce4b4f65b47d610dc62af1c3650636e6bdd132c1"
+  },
+  "5abd1324554299114383a1e2": {
+    "answer_doc": "p09",
+    "bridge_doc": "p04",
+    "answer": "Marvin Hamlisch",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p09.0",
+      "p09.3"
+    ],
+    "record_sha256": "11d26e358eb404848d35a164d70689a4fe52cf0c56831426368549f69e17448b"
+  },
+  "5a81ef9655429926c1cdadc4": {
+    "answer_doc": "p01",
+    "bridge_doc": "p03",
+    "answer": "\"Outfield of Dreams\"",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p03.2"
+    ],
+    "record_sha256": "c9189ad3134c86ce3704945aa2f31dcd005d094e5601e8a58f33d4b74da4ac6b"
+  },
+  "5adbdf8e55429944faac2399": {
+    "answer_doc": "p09",
+    "bridge_doc": "p01",
+    "answer": "The Walt Disney Company",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.1",
+      "p09.0",
+      "p09.1"
+    ],
+    "record_sha256": "508dcfa31e941d6fd7a06f3e87e1c992b1b49c811894347ff365e6de15df34b1"
+  },
+  "5adeb311554299728e26c778": {
+    "answer_doc": "p06",
+    "bridge_doc": "p01",
+    "answer": "Tom Clancy's novel of the same name",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.2",
+      "p06.0"
+    ],
+    "record_sha256": "1ca552eb32406fa76048087f12a69ae120c76480d53a1ffa5e0b0f64068efe40"
+  },
+  "5a8e1ab855429917b4a5bd1e": {
+    "answer_doc": "p09",
+    "bridge_doc": "p07",
+    "answer": "San Marino",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.1",
+      "p09.0"
+    ],
+    "record_sha256": "56f23d22c734ac2706f0b2c44615081c8be91217715a8c6ef595bae6a8b0c74e"
+  },
+  "5a7a365c5542996a35c17134": {
+    "answer_doc": "p05",
+    "bridge_doc": "p03",
+    "answer": "Mandalay Entertainment",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.1",
+      "p05.1",
+      "p05.3"
+    ],
+    "record_sha256": "4a1b88ea03e7b74b16b37f99e3428f2576cc755dcc942b3f5d747d916cd7aa9f"
+  },
+  "5ae7c4505542994a481bbdd5": {
+    "answer_doc": "p09",
+    "bridge_doc": "p08",
+    "answer": "six decades",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p08.0",
+      "p09.0"
+    ],
+    "record_sha256": "93dc82fa8f2cbb03bc9f4fa58efe574313efa6ec1d2a4ee8fee222f8829cd2d0"
+  },
+  "5ae7b1df554299540e5a564c": {
+    "answer_doc": "p06",
+    "bridge_doc": "p00",
+    "answer": "Alan G. Parker",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p06.1",
+      "p06.4"
+    ],
+    "record_sha256": "b1720bdcf4b64891530f033705d648f929c9dc7a3a773adc0984b19960ae40da"
+  },
+  "5abdb3de55429965af743de7": {
+    "answer_doc": "p02",
+    "bridge_doc": "p00",
+    "answer": "March 5, 1982",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p00.1",
+      "p02.0",
+      "p02.1"
+    ],
+    "record_sha256": "f46c623ba8424784538f401eae1f485a200ec81293fe6633d96ddd7e3048d1e8"
+  },
+  "5a85e9855542996432c5711b": {
+    "answer_doc": "p01",
+    "bridge_doc": "p05",
+    "answer": "David Bottrill",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.3",
+      "p05.1"
+    ],
+    "record_sha256": "b7ddc25c21d7dd59fd39e18ab56fa7bee6ded5b6a7240e75444b9d9b769c0f54"
+  },
+  "5a8f41095542992414482a14": {
+    "answer_doc": "p04",
+    "bridge_doc": "p09",
+    "answer": "Our Town",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.5",
+      "p09.1"
+    ],
+    "record_sha256": "45975cf4337fafb00cd92a976d3abc3e8b676d18ff79c379d3d8ca7b01d49992"
+  },
+  "5ab6de3d55429953192ad39f": {
+    "answer_doc": "p09",
+    "bridge_doc": "p08",
+    "answer": "22 seasons",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p08.5",
+      "p09.0"
+    ],
+    "record_sha256": "891bb449f76c134a594fc10bd68a815d3867b6d8df32408edacf1e4df5fc193a"
+  },
+  "5a8d6197554299441c6b9fcb": {
+    "answer_doc": "p01",
+    "bridge_doc": "p05",
+    "answer": "December 12, 2001",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p05.1"
+    ],
+    "record_sha256": "75164a8784bbeed5dc8d3a25062e659c1f5891d73c3acd17f7db9576fb9023e3"
+  },
+  "5abfc95b5542993fe9a41e5c": {
+    "answer_doc": "p01",
+    "bridge_doc": "p00",
+    "answer": "René Laloux",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.3",
+      "p01.1"
+    ],
+    "record_sha256": "8efe4f6203857eea8ea2e334b0707c5f8b63bc21de0954e080368768c52c29f9"
+  },
+  "5a7781fe55429949eeb29ea9": {
+    "answer_doc": "p00",
+    "bridge_doc": "p07",
+    "answer": "Temple of Artemis",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.2",
+      "p07.2"
+    ],
+    "record_sha256": "7051c066dc2c2d6486fa8f9f23c5a17fdc7abac63210b9fd822be894d518c1c4"
+  },
+  "5ab62e0c554299637185c673": {
+    "answer_doc": "p07",
+    "bridge_doc": "p01",
+    "answer": "Bill Phillips",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.1",
+      "p07.0",
+      "p07.2"
+    ],
+    "record_sha256": "d88ee3af44e7667edefdba55f5d454efc72c9ab4498ccd40fe9198c72a9f4e33"
+  },
+  "5ae7ef34554299540e5a56b8": {
+    "answer_doc": "p04",
+    "bridge_doc": "p03",
+    "answer": "2010",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p04.1"
+    ],
+    "record_sha256": "52628f552454eefcf462f3816ef36f917ab68dd21cd8fbc28d2a081e6bd53ae4"
+  },
+  "5ae53a8b55429908b632658d": {
+    "answer_doc": "p01",
+    "bridge_doc": "p00",
+    "answer": "1966",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p01.0"
+    ],
+    "record_sha256": "e233a122f02ab05062b0a0567d33ea63a9e711b224a92a86c8cee0728176396b"
+  },
+  "5a7e56c255429934daa2fc0b": {
+    "answer_doc": "p01",
+    "bridge_doc": "p03",
+    "answer": "13th century",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p03.0",
+      "p03.4"
+    ],
+    "record_sha256": "3570c600ce3a52923e45e389a82b3fe44c3c83fe01654466d0492fbf3ff5728f"
+  },
+  "5ae48de25542996836b02cd8": {
+    "answer_doc": "p07",
+    "bridge_doc": "p01",
+    "answer": "Washington–Grizzly Stadium",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p07.1"
+    ],
+    "record_sha256": "c1ab59dc49a3cd430c9da67f39f7eda9c7dc164d2608dd2445a9bd7c2629096f"
+  },
+  "5abe05865542991f661060aa": {
+    "answer_doc": "p08",
+    "bridge_doc": "p04",
+    "answer": "Brooklyn, New York",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.5",
+      "p04.6",
+      "p08.0"
+    ],
+    "record_sha256": "ea08ecf04234fd3b177922aedcb3af867afe974759f6d18d6fdbbfe45e565587"
+  },
+  "5ae0e7df5542990adbacf6c0": {
+    "answer_doc": "p09",
+    "bridge_doc": "p07",
+    "answer": "Mr. Davis is the eleventh studio album by American rapper Gucci Mane",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.1",
+      "p09.0"
+    ],
+    "record_sha256": "b14323f30756f89c27b6caf3bafa2aaa640d6337bac9a811cf7c1c185de1932d"
+  },
+  "5ab49a7c5542991751b4d7b5": {
+    "answer_doc": "p08",
+    "bridge_doc": "p03",
+    "answer": "gramophone records",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p08.0",
+      "p08.1"
+    ],
+    "record_sha256": "ca25dfe17dfbefc4e3814d7d608e2808747e40b10db9a86def4deab02f16c07e"
+  },
+  "5a7b1de3554299042af8f6e2": {
+    "answer_doc": "p05",
+    "bridge_doc": "p04",
+    "answer": "2007",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p05.0"
+    ],
+    "record_sha256": "83479b71defa22d0ccdd2b9099259f4974268e2ea3bf1e07c5223c993febf944"
+  },
+  "5a77b8cf5542995d8318127e": {
+    "answer_doc": "p09",
+    "bridge_doc": "p07",
+    "answer": "visions",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.0",
+      "p09.0",
+      "p09.1",
+      "p09.3"
+    ],
+    "record_sha256": "d130f2d14454b4959155ffffd0e36fe17a05cfc88db11060ced3a72b2abda34a"
+  },
+  "5a8605a05542994775f606f1": {
+    "answer_doc": "p04",
+    "bridge_doc": "p05",
+    "answer": "Wanted",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.3",
+      "p05.1"
+    ],
+    "record_sha256": "8d2321b2eca94285fb71b96f9fb33e44d762d867a98caf1b9d401daf21da373f"
+  },
+  "5ab985f55542996be2020540": {
+    "answer_doc": "p07",
+    "bridge_doc": "p03",
+    "answer": "Brooklyn, New York",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p03.5",
+      "p07.0"
+    ],
+    "record_sha256": "32a48c0b59c1bbb0cc34981daf0f2d220cc01fe605d3524b92042617e601cd62"
+  },
+  "5ac383af5542990b17b1550c": {
+    "answer_doc": "p02",
+    "bridge_doc": "p05",
+    "answer": "Dan Dakich",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.3",
+      "p05.1"
+    ],
+    "record_sha256": "3b7fd2db5110fb1f536c863e910a6ce4c65fa044fdb97a45a47ff35049e267a9"
+  },
+  "5a7333455542991f9a20c67f": {
+    "answer_doc": "p01",
+    "bridge_doc": "p02",
+    "answer": "Elizabeth Keener",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.2",
+      "p02.1"
+    ],
+    "record_sha256": "ef6ba12b83183a084c2414675ba6fe4767605874ef4ca959964f4a6c809a57ea"
+  },
+  "5a7fb88f55429969796c1b33": {
+    "answer_doc": "p03",
+    "bridge_doc": "p05",
+    "answer": "1984 and 1988",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p05.0"
+    ],
+    "record_sha256": "49950f9894288768158547ac432d9b4ccb57f4858723c002cbb2ecfa36a27b9f"
+  },
+  "5ac2896d554299677310256a": {
+    "answer_doc": "p04",
+    "bridge_doc": "p00",
+    "answer": "April 12, 2011",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.1",
+      "p04.1"
+    ],
+    "record_sha256": "99ef99c28e3785a9dfba6c24050adb954b1c920d653897fa1b22fd0fa135b490"
+  },
+  "5a825d5255429954d2e2eb16": {
+    "answer_doc": "p07",
+    "bridge_doc": "p05",
+    "answer": "Albert R. Broccoli",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.1",
+      "p07.0"
+    ],
+    "record_sha256": "c5cf412e4fb11b484a171f8314b7cbbe6179f8d2be04d4b213f9f7e038c5ceb4"
+  },
+  "5a86e40e5542996432c57207": {
+    "answer_doc": "p02",
+    "bridge_doc": "p05",
+    "answer": "Julie Christie and Donald Sutherland",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p02.2",
+      "p05.0"
+    ],
+    "record_sha256": "d93d43717b17cc073799ecaec33a778fa071dd2569069440dbe056994ec61b5f"
+  },
+  "5ac4c8895542996feb3fe93f": {
+    "answer_doc": "p00",
+    "bridge_doc": "p01",
+    "answer": "Laurence Fishburne",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p01.0"
+    ],
+    "record_sha256": "9d6fe98711683dd4cdfe55ad9bf53ab11389745783bee5c890d86bc8e07e1c9f"
+  },
+  "5a7dcd525542990b8f503aba": {
+    "answer_doc": "p06",
+    "bridge_doc": "p00",
+    "answer": "2008",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p00.2",
+      "p06.0"
+    ],
+    "record_sha256": "e8fed8898a66a9c00a2d1dc6ca19b43e3353192508dbf86dda6c4eea08e6c7a9"
+  },
+  "5ab94b08554299743d22eac8": {
+    "answer_doc": "p09",
+    "bridge_doc": "p01",
+    "answer": "A Spring Fairy Tale",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p09.0"
+    ],
+    "record_sha256": "af9d785237281ab10caa99f6754ee03c3cd263c7cf0b9e9b6a624aecd77ad207"
+  },
+  "5a7720b755429966f1a36c8c": {
+    "answer_doc": "p03",
+    "bridge_doc": "p08",
+    "answer": "Estadio Cartagonova",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.1",
+      "p08.0"
+    ],
+    "record_sha256": "2d84a6690e2e2ae40867ea48f97282e1e243c844c33c111df10cfad283fd76ab"
+  },
+  "5ae3317a55429928c4239668": {
+    "answer_doc": "p02",
+    "bridge_doc": "p05",
+    "answer": "1114",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.2",
+      "p05.0"
+    ],
+    "record_sha256": "45a79d26c0e85a5239d8db8c0cdc8798adf302a56e027b8e66a24a187f0d9059"
+  },
+  "5ab488165542990594ba9c51": {
+    "answer_doc": "p00",
+    "bridge_doc": "p08",
+    "answer": "Jack Daniel's",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.2",
+      "p08.1"
+    ],
+    "record_sha256": "1c05f8f1e1fcde1ef1041093c55d3336cc9018a7078f831af126b824e498ab20"
+  },
+  "5a74950a55429974ef308c28": {
+    "answer_doc": "p03",
+    "bridge_doc": "p04",
+    "answer": "Maze Runner: The Scorch Trials",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p04.0"
+    ],
+    "record_sha256": "04f659e2ab547db3f01169887d3d5b8d1c54b8ec750e84fb92e213ab727fc1d6"
+  },
+  "5adf67445542993344016c6e": {
+    "answer_doc": "p05",
+    "bridge_doc": "p09",
+    "answer": "banking",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p09.0"
+    ],
+    "record_sha256": "19a2a2a15c9bbc5ab231ad808491fbc9048940920f8be0cb5e2c08a50bbbcfc5"
+  },
+  "5a8717635542991e771816c1": {
+    "answer_doc": "p00",
+    "bridge_doc": "p04",
+    "answer": "Las Vegas, Nevada",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p04.1"
+    ],
+    "record_sha256": "a09d1bda924109333beab6912f72d210d7b68a84c42fcd5398bd67c2ae39a850"
+  },
+  "5ac2c18e5542990b17b15480": {
+    "answer_doc": "p01",
+    "bridge_doc": "p04",
+    "answer": "Nobel Prize in Physics",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p04.2"
+    ],
+    "record_sha256": "a2f5cb8534f99c43fc528d9b84944babc8a2f0a4affec9e00c5fa04fe92254d5"
+  },
+  "5a87bf925542996e4f308907": {
+    "answer_doc": "p04",
+    "bridge_doc": "p07",
+    "answer": "marriage to Margaret of Denmark",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.2",
+      "p07.0"
+    ],
+    "record_sha256": "7b617d7369552f560b0a68f351b128da18d0711ba46d1bf43d8ece79ecd535ee"
+  },
+  "5a72e1515542992359bc31b7": {
+    "answer_doc": "p01",
+    "bridge_doc": "p08",
+    "answer": "in an elevated position near Dalton Castle",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.4",
+      "p08.0"
+    ],
+    "record_sha256": "0d5dfb2f91c01d9645d1b7704ddde254b9957413dd30c1286c017363ead95cbb"
+  },
+  "5a8b46335542995d1e6f1339": {
+    "answer_doc": "p09",
+    "bridge_doc": "p02",
+    "answer": "Grafton County",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p09.0"
+    ],
+    "record_sha256": "d8640e89e3fb13e80c8bc352882c157c39fe359b49afa6ebc384b44da350c11e"
+  },
+  "5a7cfe7755429907fabef099": {
+    "answer_doc": "p01",
+    "bridge_doc": "p00",
+    "answer": "his back-to-basics philosophy",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.2",
+      "p01.0"
+    ],
+    "record_sha256": "418470ecc5790cd82c95b09033f2d75752724f093a77fa4a1946786ca0e3a704"
+  },
+  "5ae337185542994393b9e655": {
+    "answer_doc": "p06",
+    "bridge_doc": "p03",
+    "answer": "John Kline",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.2",
+      "p06.2"
+    ],
+    "record_sha256": "b41e338c2ffb7f9e8ebaa8a3d982b3f38c91581c653a68feb09a90ae52545b78"
+  },
+  "5a8f978355429918e830d287": {
+    "answer_doc": "p03",
+    "bridge_doc": "p06",
+    "answer": "South Australia",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.1",
+      "p06.1"
+    ],
+    "record_sha256": "0208a3e4643aa825492016009de7afff7e22fc12bb501a02860c231cf29cab28"
+  },
+  "5abfc1505542997ec76fd44d": {
+    "answer_doc": "p00",
+    "bridge_doc": "p05",
+    "answer": "his brother Igor",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p00.1",
+      "p05.3"
+    ],
+    "record_sha256": "2ad2d807c08d8edf7d173b6666bbf8aa1929806329b5101023a7d985d15cd7f0"
+  },
+  "5a840408554299123d8c21cc": {
+    "answer_doc": "p02",
+    "bridge_doc": "p06",
+    "answer": "Manchester, England",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p06.1"
+    ],
+    "record_sha256": "3d8efee00a94e2b862f55e12a557c820f850955ec00670f17714041ba5701bb4"
+  },
+  "5abd80755542993062266cb0": {
+    "answer_doc": "p07",
+    "bridge_doc": "p05",
+    "answer": "Boston College",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p05.1",
+      "p07.1"
+    ],
+    "record_sha256": "684e8897a2e3751122cf35a9a578ea6286940c1ac4157a3d75b8de96d2b129a9"
+  },
+  "5ae5554b5542992663a4f1cf": {
+    "answer_doc": "p06",
+    "bridge_doc": "p09",
+    "answer": "Erich Ludendorff",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p06.2",
+      "p09.0"
+    ],
+    "record_sha256": "9ba01121e899ddeb221e4f8e6fbb44a8b2ef30d26ab432bbaf1b741589c53d2f"
+  },
+  "5ac1c5015542991316484bbd": {
+    "answer_doc": "p05",
+    "bridge_doc": "p00",
+    "answer": "625 carparks",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p05.2"
+    ],
+    "record_sha256": "f1a9cbb4f1efff81f95a26a3e3508b9700175e545a29416f3f98ecee633326a0"
+  },
+  "5ab9158655429919ba4e239a": {
+    "answer_doc": "p04",
+    "bridge_doc": "p03",
+    "answer": "2009 UEFA Champions League Final",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.1",
+      "p04.0"
+    ],
+    "record_sha256": "d01e669aa691b521fae54a4b81c76de64375e976fd212b950452f383adb4554e"
+  },
+  "5adffbc255429906c02daa9a": {
+    "answer_doc": "p07",
+    "bridge_doc": "p08",
+    "answer": "Canadian citizens",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.0",
+      "p08.2"
+    ],
+    "record_sha256": "1e8d46e9dddef3dc09d70803c2840d80ecdc645beb8e1c291635c33b0ada2ab8"
+  },
+  "5ab582305542992aa134a338": {
+    "answer_doc": "p05",
+    "bridge_doc": "p04",
+    "answer": "Bradford, Pennsylvania, United States of America",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.3",
+      "p05.0"
+    ],
+    "record_sha256": "000f40656279f79ba6b0f92f9da9c16757f76db4684f77ee2cc86cb850b55e88"
+  },
+  "5ac040815542992a796decd3": {
+    "answer_doc": "p01",
+    "bridge_doc": "p04",
+    "answer": "Christoph Willibald Gluck",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.3",
+      "p04.1"
+    ],
+    "record_sha256": "eef33314faf2da51dcf315e2c5d21898d6679c872ea0f8b7d7897df2ab3962ee"
+  },
+  "5a888c605542997e5c09a610": {
+    "answer_doc": "p03",
+    "bridge_doc": "p07",
+    "answer": "Catus Decianus",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.1",
+      "p07.0"
+    ],
+    "record_sha256": "2702072acb469124055638759a00acd9aabc51bdc59438a99545bcb8c71a864f"
+  },
+  "5a846660554299123d8c2236": {
+    "answer_doc": "p08",
+    "bridge_doc": "p06",
+    "answer": "1936",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p06.1",
+      "p08.2"
+    ],
+    "record_sha256": "75153a5dfcfd04e6cc676e2811f180222e4a8c54900add90691b91e3486c9cf9"
+  },
+  "5a7d776c5542991319bc93ca": {
+    "answer_doc": "p03",
+    "bridge_doc": "p05",
+    "answer": "Iko Iko",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.1",
+      "p05.1"
+    ],
+    "record_sha256": "d85121b8fbb438b110ed78c1906479a7488615832f7cddedd2c479163fabeaee"
+  },
+  "5ab6972c55429953192ad30d": {
+    "answer_doc": "p08",
+    "bridge_doc": "p06",
+    "answer": "1906",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.1",
+      "p08.0"
+    ],
+    "record_sha256": "25df58ae4c50a46028734e9e4235a3187e6c95e5e8588900875900a200ed609d"
+  },
+  "5ae7a44b5542993210983ec5": {
+    "answer_doc": "p03",
+    "bridge_doc": "p09",
+    "answer": "Slava",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p09.1"
+    ],
+    "record_sha256": "ea1783f8d5507e92247a1594e94b02862e5997cd8100bf33e0ac7a141c744608"
+  },
+  "5ab7e0075542992aa3b8c869": {
+    "answer_doc": "p01",
+    "bridge_doc": "p02",
+    "answer": "11,177",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.1",
+      "p02.0",
+      "p02.2"
+    ],
+    "record_sha256": "add814b8797d0a424501c00f1098b28886b2f241f62786817184ad89ad1afd9f"
+  },
+  "5a883b675542997e5c09a5ad": {
+    "answer_doc": "p00",
+    "bridge_doc": "p04",
+    "answer": "the National Football League (NFL)",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p04.4"
+    ],
+    "record_sha256": "6a96e3db9fb996f0e952767c3e414968fac99689bf495af921c387df5fffb5d3"
+  },
+  "5ab8f62e5542991b5579f09d": {
+    "answer_doc": "p03",
+    "bridge_doc": "p01",
+    "answer": "Michael Lockwood",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.1",
+      "p01.2",
+      "p03.3"
+    ],
+    "record_sha256": "7d1b2b5c6ee5d24a26719c296ad491ad106ae5a62087f57e84659154e44e88ad"
+  },
+  "5a74604455429979e288292d": {
+    "answer_doc": "p04",
+    "bridge_doc": "p05",
+    "answer": "James Lee Keltner",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p05.0",
+      "p05.1"
+    ],
+    "record_sha256": "e9661bac13d605e54b9803a572f7fe1d51f92443d2d0b4f82e2c0ca83f2e1520"
+  },
+  "5ae7aaf15542997ec27276cd": {
+    "answer_doc": "p00",
+    "bridge_doc": "p04",
+    "answer": "thirty",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.2",
+      "p04.0"
+    ],
+    "record_sha256": "23f622b7fe0d002682b812303fd43d3318ee848714e318ad09a633dd3478c14a"
+  },
+  "5ab72be75542993667793f68": {
+    "answer_doc": "p00",
+    "bridge_doc": "p04",
+    "answer": "10 October 1940",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p04.2"
+    ],
+    "record_sha256": "3ec2b3d66044a7e43ce27068ce84d8e61307bc8654340bc07f0062c5fcd5020d"
+  },
+  "5a845dd85542996488c2e530": {
+    "answer_doc": "p01",
+    "bridge_doc": "p04",
+    "answer": "Australian Outback and in New York City",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p04.0"
+    ],
+    "record_sha256": "a1d42fd8f342e3345971d33ecc2a4a6efda4ecb44a0311957e9d0319476e3d7d"
+  },
+  "5a81172855429938b61422b7": {
+    "answer_doc": "p04",
+    "bridge_doc": "p00",
+    "answer": "National League",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p00.3",
+      "p04.0",
+      "p04.1"
+    ],
+    "record_sha256": "f98a03df5196dffd5be89e8883b7f12ab4490806ed0a7bbd7c30d6d535c5bb63"
+  },
+  "5add728b5542992ae4cec56c": {
+    "answer_doc": "p04",
+    "bridge_doc": "p08",
+    "answer": "fictional, plague-ridden industrial city of Dunwall",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p08.0"
+    ],
+    "record_sha256": "e94c3cf8ee72dd8516ca298abcb14079f3fee4957476cd2f6fdefb9c81f58155"
+  },
+  "5ab2a71d554299545a2cf9f0": {
+    "answer_doc": "p00",
+    "bridge_doc": "p01",
+    "answer": "1892",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p01.0"
+    ],
+    "record_sha256": "1466393d4d5a2517774240f6e41b15f634c8e989fd3d64bb610d5205f6f7a5cb"
+  },
+  "5a7f262155429934daa2fcf6": {
+    "answer_doc": "p06",
+    "bridge_doc": "p09",
+    "answer": "Yuen Siu Tien",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p09.1"
+    ],
+    "record_sha256": "78bda6c44968614377b0c4f1eccdb23cee296bf2c6a70329e19a3b9db6d674a8"
+  },
+  "5a7b9af8554299294a54aa1b": {
+    "answer_doc": "p00",
+    "bridge_doc": "p05",
+    "answer": "1859",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p05.0"
+    ],
+    "record_sha256": "a06b02fd1b43072dfa7fc5ae323cf85287a077a76c783f98ca8fecfcd2872749"
+  },
+  "5a8089405542992bc0c4a761": {
+    "answer_doc": "p06",
+    "bridge_doc": "p04",
+    "answer": "Trey Parker and Matt Stone",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p06.0"
+    ],
+    "record_sha256": "9a299bfed36e5227c9a774b1a5e9f4a3808926f81b760a68c12876bf0def1db5"
+  },
+  "5a7a671455429941d65f261f": {
+    "answer_doc": "p05",
+    "bridge_doc": "p00",
+    "answer": "the Great Stanley",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p05.2"
+    ],
+    "record_sha256": "020262577dc093a66577f3f8a92e26243c04c415496b581904f0b9237c6619e5"
+  },
+  "5a7a57835542996c55b2dd5f": {
+    "answer_doc": "p01",
+    "bridge_doc": "p06",
+    "answer": "William K. L. Dickson",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.1",
+      "p01.2",
+      "p06.2"
+    ],
+    "record_sha256": "351c27b3ad008142412112ef08bcc4886951250d34d8c5bbd9a09cf9e7e98804"
+  },
+  "5ae128c855429920d52342d6": {
+    "answer_doc": "p01",
+    "bridge_doc": "p09",
+    "answer": "Rick Rescorla",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.2",
+      "p09.0"
+    ],
+    "record_sha256": "83dd687760abde6acbb6db26a6fc7c91f99d1a5cab192a4d2f3eda1319b3f7a0"
+  },
+  "5ae08c4055429924de1b70ff": {
+    "answer_doc": "p07",
+    "bridge_doc": "p08",
+    "answer": "Kentucky",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.0",
+      "p08.0"
+    ],
+    "record_sha256": "88e2b834dae8b3ef99d20debe68dc41746ec34950a8afe5f5d8cd1f321260ff0"
+  },
+  "5a90655055429933b8a20514": {
+    "answer_doc": "p01",
+    "bridge_doc": "p05",
+    "answer": "Alessandro Nannini",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p05.0"
+    ],
+    "record_sha256": "77e2713f484890f2fab3c09daf15f1e2a9c070b5ca5c67785c526336fb0dca2f"
+  },
+  "5add8b9a5542992200553b4f": {
+    "answer_doc": "p06",
+    "bridge_doc": "p08",
+    "answer": "Elon Reeve Musk",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p08.1"
+    ],
+    "record_sha256": "9435b9763367fa209fd4b38ab8de97133f90009b73644521950ca9a0d1fd8990"
+  },
+  "5ae2a2d6554299495565daf8": {
+    "answer_doc": "p00",
+    "bridge_doc": "p07",
+    "answer": "baseball",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p07.1"
+    ],
+    "record_sha256": "d20384d094ba32fb6cbd651a4f45abed68be0acd7b5c2a97e2a9c52bc9fc3d04"
+  },
+  "5a88f1605542997e5c09a6d4": {
+    "answer_doc": "p02",
+    "bridge_doc": "p07",
+    "answer": "indie rock",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p02.1",
+      "p07.0"
+    ],
+    "record_sha256": "f9e281989ca8a8a9fa8bc995ac829da40e813b174a571e9e6b7868ec17e4e22c"
+  },
+  "5a7fb0c25542992e7d278d1d": {
+    "answer_doc": "p07",
+    "bridge_doc": "p02",
+    "answer": "Hertsmere borough",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p07.0"
+    ],
+    "record_sha256": "fbd1100bd3ee76597d781b1bcf415ed161e29da9ba9592e5a2ef45f2dfbc4c3c"
+  },
+  "5abc8697554299700f9d78e5": {
+    "answer_doc": "p03",
+    "bridge_doc": "p06",
+    "answer": "twenty-seven",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p06.2"
+    ],
+    "record_sha256": "19329aeff8fc4f4ae654dc4445bd456959c6fa215450b1ff36924480d40ca445"
+  },
+  "5ab1e40a554299706120958e": {
+    "answer_doc": "p08",
+    "bridge_doc": "p02",
+    "answer": "SIS Building or MI6 Building",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p02.2",
+      "p08.0"
+    ],
+    "record_sha256": "98c39b6d4cc770401c3fffff17799e4ca0009c46ccc0565db39a7ca903609370"
+  },
+  "5a72e57f5542992359bc31c3": {
+    "answer_doc": "p07",
+    "bridge_doc": "p01",
+    "answer": "Antwaan Randle El",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p07.2"
+    ],
+    "record_sha256": "7a7ee5f466ef690c64a1ab885d9fb02722812c5c02c31187dccceb7263e44167"
+  },
+  "5a74954f55429929fddd8468": {
+    "answer_doc": "p04",
+    "bridge_doc": "p06",
+    "answer": "David Leslie \"Dave\" Schultz",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p06.0"
+    ],
+    "record_sha256": "564a9501b4ad365cc17b628ea94cb0d67aed87715f4bdcabefbf738311c67b13"
+  },
+  "5ae6917f55429908198fa62a": {
+    "answer_doc": "p05",
+    "bridge_doc": "p04",
+    "answer": "Carnatic",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.6",
+      "p05.0"
+    ],
+    "record_sha256": "9bcf3b71b346ad459f9a075bdd777e536fe5a9f63e99b2be5baafdcdda4f50f4"
+  },
+  "5a82073455429926c1cdadf0": {
+    "answer_doc": "p09",
+    "bridge_doc": "p05",
+    "answer": "Workers' Party of Korea",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p05.1",
+      "p05.2",
+      "p09.0"
+    ],
+    "record_sha256": "13c14889c3e2a99074e65734eab0bcd5187d81774926afd73cfbaee835f8fe7e"
+  },
+  "5a8cc134554299653c1aa10e": {
+    "answer_doc": "p08",
+    "bridge_doc": "p09",
+    "answer": "Amsoil Inc.",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p08.0",
+      "p09.1"
+    ],
+    "record_sha256": "0e45e3d2fa84dd1fe6f4f82756286da3e5f8787b1439e0620134a10a1b57205e"
+  },
+  "5a88e7295542997e5c09a6c5": {
+    "answer_doc": "p02",
+    "bridge_doc": "p08",
+    "answer": "Watford",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p08.0",
+      "p08.1"
+    ],
+    "record_sha256": "03810c8882b459a71c3f1d2e444d42f626a7fdc415cf2eb346a7c427140c6394"
+  },
+  "5ae44d855542995dadf24308": {
+    "answer_doc": "p08",
+    "bridge_doc": "p05",
+    "answer": "Alex Barron",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p08.2"
+    ],
+    "record_sha256": "20b8e2062734bd95e071ae4a4c1c7d72908a4c119274617dc3a5e310fdb3127f"
+  },
+  "5ab39538554299233954ff58": {
+    "answer_doc": "p02",
+    "bridge_doc": "p06",
+    "answer": "Atterbury Property Development, Sanlam and the Morladza family",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p02.1",
+      "p02.3",
+      "p06.6"
+    ],
+    "record_sha256": "c0847b21ee533cd84f363c09185f8133cf1623846ada28cf3e77bf043d2c1147"
+  },
+  "5ae66c745542996d980e7b63": {
+    "answer_doc": "p08",
+    "bridge_doc": "p03",
+    "answer": "electronic",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p08.0"
+    ],
+    "record_sha256": "f37efc7a29658ce3f0eec6b7f336b39bba22eb2179af65395cb11097d92c6e96"
+  },
+  "5a78a5f9554299078472770a": {
+    "answer_doc": "p08",
+    "bridge_doc": "p05",
+    "answer": "Maurice Johnson",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p08.0"
+    ],
+    "record_sha256": "8145ab30f1aeecd87695bf597c12e431dff20545bb2a231079054dccd82c3bc9"
+  },
+  "5a8c5a9c5542996e8ac88a6f": {
+    "answer_doc": "p00",
+    "bridge_doc": "p08",
+    "answer": "the Democratic Party",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p08.1"
+    ],
+    "record_sha256": "6a78128466e6d6a138d291a1f211e06527039f044dfb46d73bc5f7720cd99207"
+  },
+  "5a78eba055429974737f7900": {
+    "answer_doc": "p03",
+    "bridge_doc": "p09",
+    "answer": "John Gavin Malkovich",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p09.1"
+    ],
+    "record_sha256": "565d718c31c590a663bcce69283278e2676086c892f8b169bec279fcae4ac161"
+  },
+  "5a7f1ca15542993067513636": {
+    "answer_doc": "p02",
+    "bridge_doc": "p07",
+    "answer": "Wings over America",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p07.0"
+    ],
+    "record_sha256": "5b56962efa859f3469085299920c2d09dbafd20ca657b106dd213383addf42b1"
+  },
+  "5ae7c2be5542997ec27276e0": {
+    "answer_doc": "p07",
+    "bridge_doc": "p08",
+    "answer": "Portable Network Graphics (PNG)",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.2",
+      "p08.0"
+    ],
+    "record_sha256": "cfbe270cfa4e8580d10d5d841826c39c5e59f2d3b0a8cd43602c59641bb18a8e"
+  },
+  "5a761f38554299109176e64c": {
+    "answer_doc": "p04",
+    "bridge_doc": "p00",
+    "answer": "Rosenthal",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.3",
+      "p04.2"
+    ],
+    "record_sha256": "13f2da7b95b27c1bf909f75ed2c768853688060c72974348267aec25783aacfe"
+  },
+  "5ac2405155429951e9e684e7": {
+    "answer_doc": "p08",
+    "bridge_doc": "p01",
+    "answer": "Chaplin",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p08.0"
+    ],
+    "record_sha256": "dca9a1c85b6eb8a7eeb551f700a22e1793b77bb5c28698a2dc6688aec9824558"
+  },
+  "5aba695b55429955dce3ee12": {
+    "answer_doc": "p06",
+    "bridge_doc": "p08",
+    "answer": "Das Boot",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p06.2",
+      "p08.1"
+    ],
+    "record_sha256": "ddb5cf9219f64e5482944d16672ce69e4e46fdcc75eed7b36a065a51977435f5"
+  },
+  "5a901af45542995651fb50ac": {
+    "answer_doc": "p09",
+    "bridge_doc": "p03",
+    "answer": "68th",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.2",
+      "p09.0"
+    ],
+    "record_sha256": "b8fd031a0d9503cb43762a8b55687bbd0a318ee525b9020b53fc9f0c6e1efc23"
+  },
+  "5ae1b2a25542997283cd2243": {
+    "answer_doc": "p05",
+    "bridge_doc": "p02",
+    "answer": "Jesse Leach",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p05.2"
+    ],
+    "record_sha256": "72ae341ef651243dd67fa9dfc3b2e340ee27b2f18fcba88158b200399fbaae82"
+  },
+  "5ae7d5805542993210983f74": {
+    "answer_doc": "p01",
+    "bridge_doc": "p00",
+    "answer": "NASDAQ stock market",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p01.1"
+    ],
+    "record_sha256": "1bf8b34d56b269e5c785bd70bf1fdb55021d912abb9ada234867c0f99576464b"
+  },
+  "5ab261b5554299340b5254a9": {
+    "answer_doc": "p02",
+    "bridge_doc": "p08",
+    "answer": "Georgia Dome",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p08.1"
+    ],
+    "record_sha256": "969fa910cc00b4ed5e66ea2d64638584c65929d9f4027e4c0b9430d439f57e03"
+  },
+  "5ab61387554299488d4d9a97": {
+    "answer_doc": "p09",
+    "bridge_doc": "p00",
+    "answer": "football knockout",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p09.0"
+    ],
+    "record_sha256": "c2379161400986e27b5c5598e7ba3067ce63d5bd94f7bba7d2087ad53f7cf6be"
+  },
+  "5a84d0f95542992a431d1aa5": {
+    "answer_doc": "p06",
+    "bridge_doc": "p09",
+    "answer": "Jeff Bauman",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p06.1",
+      "p09.0"
+    ],
+    "record_sha256": "8a6ee6b0192786e5689f367f421e7a7da5ab34315b86ad9f5f528d78a66a0936"
+  },
+  "5a8388af554299123d8c2153": {
+    "answer_doc": "p04",
+    "bridge_doc": "p03",
+    "answer": "Jonathan Goldstein",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p04.0",
+      "p04.1"
+    ],
+    "record_sha256": "e4dc0998a3d7d7df475efc0a4b9a448cb44e7dc4d7f8789902d9c64602c5c504"
+  },
+  "5ac4056f5542995c82c4ac9d": {
+    "answer_doc": "p01",
+    "bridge_doc": "p02",
+    "answer": "Victoria Falls",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p02.0"
+    ],
+    "record_sha256": "60e519a75c89be7dbe188d71d5c3f6453989aefce50aeb6947922f5e762a21c1"
+  },
+  "5ab9b7bf554299743d22ebc4": {
+    "answer_doc": "p06",
+    "bridge_doc": "p04",
+    "answer": "Maryland, United States",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p06.0"
+    ],
+    "record_sha256": "f78960a9565b841f04077cc6136feea807c68f8c2e3cd8b71af8235efee73919"
+  },
+  "5ab9327b554299131ca422b7": {
+    "answer_doc": "p03",
+    "bridge_doc": "p00",
+    "answer": "Aaron Sorkin",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.2",
+      "p03.0"
+    ],
+    "record_sha256": "02db8a0c7642f131c5e62839599ebd0ea1c439414461e02566cdd2c1a3fa8720"
+  },
+  "5a7f64775542994857a76723": {
+    "answer_doc": "p08",
+    "bridge_doc": "p09",
+    "answer": "\"Live At Libby's\"",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p08.0",
+      "p08.1",
+      "p09.0"
+    ],
+    "record_sha256": "c754d71919238a060b8a84d5a46b9464867af37fc5fd2f11b336b48a580c27e7"
+  },
+  "5abcc9e85542996583600494": {
+    "answer_doc": "p03",
+    "bridge_doc": "p02",
+    "answer": "Donalbain",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.2",
+      "p03.1",
+      "p03.2"
+    ],
+    "record_sha256": "0238aa3d7a48efb730870f4c7c1341c82205b59986ff343d255f8f8d7f56d887"
+  },
+  "5abd84ac55429924427fd03c": {
+    "answer_doc": "p08",
+    "bridge_doc": "p04",
+    "answer": "1926",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p08.0"
+    ],
+    "record_sha256": "3e3cce250a006463c700a7e2754e3bd1145a36f7abbb9da216c53780e17833af"
+  },
+  "5adfbd6e554299603e41839c": {
+    "answer_doc": "p01",
+    "bridge_doc": "p08",
+    "answer": "Robert \"Robbie\" Rist",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p08.2"
+    ],
+    "record_sha256": "b8d877c6d62f85f589a3ecc23d245fca35aa1071661f687530ab5eb1163ec13f"
+  },
+  "5ab314e955429976abd1bc59": {
+    "answer_doc": "p07",
+    "bridge_doc": "p01",
+    "answer": "1990",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p01.3",
+      "p07.0"
+    ],
+    "record_sha256": "9d393f4ccc8a65f4bf81ba3b158d341fb04018b11ef800642af5dbf90c56f856"
+  },
+  "5a8b239355429949d91db4cb": {
+    "answer_doc": "p02",
+    "bridge_doc": "p04",
+    "answer": "the Kingdom of Denmark",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p04.0"
+    ],
+    "record_sha256": "eb88413da672ae7c5d1c5badf009687e8402b94ecd1ef915ddd5186d149b30b8"
+  },
+  "5ac562695542993e66e823c7": {
+    "answer_doc": "p09",
+    "bridge_doc": "p00",
+    "answer": "1950",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.1",
+      "p09.0"
+    ],
+    "record_sha256": "4ab5e94d976bc99e25f8f68737de66d55945762920410cb90bddb36cc62cf4c2"
+  },
+  "5a7bfcec5542990527d5543d": {
+    "answer_doc": "p07",
+    "bridge_doc": "p01",
+    "answer": "Augustus Caesar",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p07.0",
+      "p07.1"
+    ],
+    "record_sha256": "5476e9e3b416b9ba71c8c11074aa6f5e0156927efa6f4c9baa6ad343f5878a23"
+  },
+  "5addad5c5542995b365fab5c": {
+    "answer_doc": "p03",
+    "bridge_doc": "p01",
+    "answer": "1975",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.2",
+      "p03.0",
+      "p03.2"
+    ],
+    "record_sha256": "7ecc1c74b7d3dd9c5628c056cd142a865b60e4d38c155aa0f61c8e65c958d838"
+  },
+  "5add4b065542997545bbbd1e": {
+    "answer_doc": "p05",
+    "bridge_doc": "p06",
+    "answer": "Margot Elise Robbie",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p05.1",
+      "p06.0",
+      "p06.1"
+    ],
+    "record_sha256": "fe54159deb00ee0ddc4dafc92b3276cd64f8b7305bbddef1856e393245ccaccf"
+  },
+  "5ab5f6e1554299494045f0cc": {
+    "answer_doc": "p00",
+    "bridge_doc": "p07",
+    "answer": "the Canadian Prairies",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p07.0"
+    ],
+    "record_sha256": "90a9e76bf6b4912deb0b4645bd0d5bd1832ea8435ceb91d47e749a6f5878601c"
+  },
+  "5ab1fb17554299722f9b4c9d": {
+    "answer_doc": "p03",
+    "bridge_doc": "p05",
+    "answer": "Oklahoma Sooners football",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.1",
+      "p05.0"
+    ],
+    "record_sha256": "bac7a11a98b329ebc83526478ad9bb827a6a02f34bcafe8f4662bd3f7610757c"
+  },
+  "5add383c5542990dbb2f7dd1": {
+    "answer_doc": "p09",
+    "bridge_doc": "p07",
+    "answer": "Fylde Ladies F.C.",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.0",
+      "p09.0"
+    ],
+    "record_sha256": "278fa274e0caa3bc33e7095164d6f017e15f6b6af8ec8d7e9204faa74296e4ba"
+  },
+  "5ab2e52c5542992953946898": {
+    "answer_doc": "p04",
+    "bridge_doc": "p05",
+    "answer": "Emilie de Ravin",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.4",
+      "p05.1"
+    ],
+    "record_sha256": "c735b59c12047b873dd1d9e7e3e045ba22c12b3b920e111074dbd229d919ce86"
+  },
+  "5ade376c5542997c77adedaf": {
+    "answer_doc": "p07",
+    "bridge_doc": "p08",
+    "answer": "Patrice Evra and all-time leading goalscorer Thierry Henry",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.3",
+      "p07.4",
+      "p08.0"
+    ],
+    "record_sha256": "7bca913ab9bb66120e22ab243b0a2788d554f91f132a2089f52ea0f44115d449"
+  },
+  "5a864400554299211dda2ad9": {
+    "answer_doc": "p08",
+    "bridge_doc": "p09",
+    "answer": "Kip Moore",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p08.0",
+      "p09.0"
+    ],
+    "record_sha256": "5fc20f731df36995f99bdd108b8dfa8ec975ca2863956c3e99cad50b1ccf6467"
+  },
+  "5a7aaea855429927d897bef1": {
+    "answer_doc": "p07",
+    "bridge_doc": "p02",
+    "answer": "Armour of God",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p07.1"
+    ],
+    "record_sha256": "d24a0f66e954434585aa5b187481953ee354dc92b5cf6ea7f6277a1aab3562e0"
+  },
+  "5a7f37ce5542992e7d278c95": {
+    "answer_doc": "p00",
+    "bridge_doc": "p06",
+    "answer": "American football",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p06.1"
+    ],
+    "record_sha256": "3f12738f7427d5ef1d4e9a92bfeb9b789baccb46b91a1122bd552c9e92cbcaf0"
+  },
+  "5a713c495542994082a3e6c4": {
+    "answer_doc": "p08",
+    "bridge_doc": "p04",
+    "answer": "3.1 acre",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p08.0"
+    ],
+    "record_sha256": "c2005bd2216c061281a4d196cf7e788abac85a29953d18271dbbb59df3a5efe7"
+  },
+  "5a74fed25542993748c89785": {
+    "answer_doc": "p07",
+    "bridge_doc": "p02",
+    "answer": "BB&T Center in Sunrise",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.3",
+      "p07.1"
+    ],
+    "record_sha256": "8087ab33656d40ab7fbab239e7c66a2dc9f6aebf4805230a48c7ff481571f69a"
+  },
+  "5a88e1275542993b751ca8a4": {
+    "answer_doc": "p06",
+    "bridge_doc": "p03",
+    "answer": "Comet",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p06.0",
+      "p06.4"
+    ],
+    "record_sha256": "4cbe6285eb6e7e62c940270919c309804089dd848ee5e1f611965f747986413d"
+  },
+  "5ab52dbf55429942dd416010": {
+    "answer_doc": "p05",
+    "bridge_doc": "p04",
+    "answer": "David R. Ellis",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.2",
+      "p05.1",
+      "p05.2"
+    ],
+    "record_sha256": "fb078bcb8db3e9315d720690d6596d76c3c6f838e1bcef4dd8989021fd8d4851"
+  },
+  "5ae161d255429901ffe4ae8f": {
+    "answer_doc": "p09",
+    "bridge_doc": "p01",
+    "answer": "532",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p09.0"
+    ],
+    "record_sha256": "02059bd8c3526f4e38c97702440372c054624dc92edfa466a7905b1623d29fa2"
+  },
+  "5addd1b05542990dbb2f7e90": {
+    "answer_doc": "p05",
+    "bridge_doc": "p03",
+    "answer": "18th season",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.2",
+      "p05.1"
+    ],
+    "record_sha256": "47d11a9f7a60c7a811037a1d7e6550dca1c3f496cb8b7ff9b41ae6ed8dc9bf2a"
+  },
+  "5a7a656855429941d65f2617": {
+    "answer_doc": "p05",
+    "bridge_doc": "p02",
+    "answer": "The Orange Box",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p05.1"
+    ],
+    "record_sha256": "4a38e84a87ada1a68a0c39d9835ac6705a1d79cc6d9383f8b339e0fd80d91e4b"
+  },
+  "5a8a599455429970aeb702a4": {
+    "answer_doc": "p08",
+    "bridge_doc": "p06",
+    "answer": "Marie Pfeiffer",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.1",
+      "p08.0",
+      "p08.2"
+    ],
+    "record_sha256": "2797caea74398b67e6e002458d6a1dbb02ca22c4185cfb349265cf5d259dd514"
+  },
+  "5a7ae4bd5542992d025e6724": {
+    "answer_doc": "p03",
+    "bridge_doc": "p01",
+    "answer": "August 12, 2013",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.2",
+      "p03.1"
+    ],
+    "record_sha256": "a018051ffc07dd8f28f4c4493e00abad9042a956ce059b4c60cfb181d34874b3"
+  },
+  "5ae264f05542994d89d5b40b": {
+    "answer_doc": "p06",
+    "bridge_doc": "p02",
+    "answer": "1845",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p06.0"
+    ],
+    "record_sha256": "622465c0070b6e3dedab14b7115a89a85908e98fa42f5ed5f5bc8294a8c2d3f5"
+  },
+  "5a8a28b65542992d82986ed3": {
+    "answer_doc": "p09",
+    "bridge_doc": "p02",
+    "answer": "John Badham",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p09.0",
+      "p09.1"
+    ],
+    "record_sha256": "fb6d4753b5fde3a938c9299335c40d7cad4350fbd0a29e079f2b62909e742fdd"
+  },
+  "5ab7bc8d5542993667793ff5": {
+    "answer_doc": "p06",
+    "bridge_doc": "p03",
+    "answer": "Italy",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p03.0",
+      "p06.0",
+      "p06.1",
+      "p06.2"
+    ],
+    "record_sha256": "54720d4f799e8ca5b48101d06fd73777e22f0a54d4f2194082534f75e80ee5c8"
+  },
+  "5abc705955429959677d6ab9": {
+    "answer_doc": "p05",
+    "bridge_doc": "p04",
+    "answer": "Thirty Years' War",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p04.0",
+      "p05.0"
+    ],
+    "record_sha256": "e0308596a7ad1b09153f2ec2a6c23a9e3d9cd87347c682af2e9a705baaff21a1"
+  },
+  "5ab813385542995dae37ea28": {
+    "answer_doc": "p03",
+    "bridge_doc": "p08",
+    "answer": "New South Wales",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p08.0"
+    ],
+    "record_sha256": "772d3a42397371878baaa28e3bbf1a8bab2ea1ec28b32b0a5a9761405070990f"
+  },
+  "5ae63f8755429929b0807b02": {
+    "answer_doc": "p01",
+    "bridge_doc": "p07",
+    "answer": "Charles Denton \"Tex\" Watson",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p07.3"
+    ],
+    "record_sha256": "0c1bb81ae8d90aef7721081bc1c1c347f3d9c81d58bf281319a458b68ce4f3df"
+  },
+  "5ae76d565542997ec2727642": {
+    "answer_doc": "p09",
+    "bridge_doc": "p04",
+    "answer": "Rio",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p09.2"
+    ],
+    "record_sha256": "9e1f383d510a9a07b0b9809b7bc2858d10435663bdc29de768b1407dae06ce64"
+  },
+  "5a7ac9aa5542995eb53be89a": {
+    "answer_doc": "p09",
+    "bridge_doc": "p00",
+    "answer": "American Reunion",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p00.1",
+      "p09.3"
+    ],
+    "record_sha256": "92b4ef352aac85ecb863cb826a24b669636ece3c41c7fb586654c3537c3dce30"
+  },
+  "5abaea185542996cc5e49f06": {
+    "answer_doc": "p05",
+    "bridge_doc": "p01",
+    "answer": "Very Bad Things",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p05.1"
+    ],
+    "record_sha256": "9d1df15f71c54db2a0d620a1a76421795cf0127a0f3525cbb6c8169a3f44ec0a"
+  },
+  "5a76dbaa55429972597f13e9": {
+    "answer_doc": "p06",
+    "bridge_doc": "p01",
+    "answer": "3 September 1875",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.1",
+      "p06.0"
+    ],
+    "record_sha256": "e44d48da9949b3d7323dafd3af7aff23e99941dc26d75ecb9a50ad55016e8784"
+  },
+  "5ab567335542992aa134a30b": {
+    "answer_doc": "p08",
+    "bridge_doc": "p07",
+    "answer": "E955",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.2",
+      "p08.2"
+    ],
+    "record_sha256": "b581d00680f26cf1ddbf30e3af1e49b1a60d45163c5f544c79e1dd9c4cab0598"
+  },
+  "5abcfd215542993a06baf9dc": {
+    "answer_doc": "p02",
+    "bridge_doc": "p06",
+    "answer": "Magnum Photos Agency",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p06.1"
+    ],
+    "record_sha256": "ed3440bffe827d7129ede0e598f5a47a78c39c64cad7363d034f45d87ccfd259"
+  },
+  "5a8d8db2554299441c6b9ffc": {
+    "answer_doc": "p04",
+    "bridge_doc": "p07",
+    "answer": "Christopher Hampton",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p07.2"
+    ],
+    "record_sha256": "3f2c4c5801c0a5ef6f91f9d15c660dfdc5ce1871659f48bbc8a942e7bcc5dc71"
+  },
+  "5ae7696e5542997b22f6a73c": {
+    "answer_doc": "p02",
+    "bridge_doc": "p07",
+    "answer": "26th",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p07.0"
+    ],
+    "record_sha256": "13d571374f60c30080c28a7a95404ac8d7882232e1abd9acd941056e6b544a80"
+  },
+  "5abff51c5542994516f4554b": {
+    "answer_doc": "p09",
+    "bridge_doc": "p06",
+    "answer": "Indian American",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.3",
+      "p09.0"
+    ],
+    "record_sha256": "bbf56e1a0737257decd3d2a7598f7d920a54cd191f7168f8884974dfa8c0add0"
+  },
+  "5ae121305542997b2ef7d0ed": {
+    "answer_doc": "p03",
+    "bridge_doc": "p00",
+    "answer": "east coast of Florida",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.3",
+      "p03.3"
+    ],
+    "record_sha256": "36291cc0eb303a5fbd27817a0e216629ee9acd1a54846a8c59014511931dd22c"
+  },
+  "5a7a80d8554299042af8f64a": {
+    "answer_doc": "p06",
+    "bridge_doc": "p03",
+    "answer": "Disney XD",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.3",
+      "p06.0"
+    ],
+    "record_sha256": "202039728fff346db1f2ea80c20a734db0b022a7594d4eefca4fbbf1f0aee227"
+  },
+  "5ab5ffb4554299110f2199b3": {
+    "answer_doc": "p07",
+    "bridge_doc": "p02",
+    "answer": "San Jose Sharks",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.5",
+      "p07.0"
+    ],
+    "record_sha256": "f6c59761ef6f3f2809a054745ac10ada17f336f2afaae22daee4c1ff495d30d8"
+  },
+  "5ae0b16d55429945ae959429": {
+    "answer_doc": "p09",
+    "bridge_doc": "p05",
+    "answer": "winger",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p05.1",
+      "p09.0"
+    ],
+    "record_sha256": "56f6067eff9bcfb8ebd4124a219a3623c9a769849543a0e015f07ebce32c8588"
+  },
+  "5a7e307c554299495941991a": {
+    "answer_doc": "p07",
+    "bridge_doc": "p09",
+    "answer": "Hamas",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.1",
+      "p09.1"
+    ],
+    "record_sha256": "391b2f939f454ac768aaac47d84c327d3d86ea8f12487e61e21909a21ebc866d"
+  },
+  "5ab882765542990e739ec919": {
+    "answer_doc": "p02",
+    "bridge_doc": "p04",
+    "answer": "Herbert Kitchener",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p04.2"
+    ],
+    "record_sha256": "e517ae3b9c7be40014d1c0681fb59b5cc28699a18436f4461cbffa417d428e11"
+  },
+  "5ab63c725542995eadeeff8d": {
+    "answer_doc": "p04",
+    "bridge_doc": "p05",
+    "answer": "Wars of the Second Triumvirate",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p05.0",
+      "p05.1"
+    ],
+    "record_sha256": "95460e2210c68d5525db4b1b412eeb40d6b641467bdfab26522bfaa0052129b0"
+  },
+  "5a7da45f5542990b8f5039ec": {
+    "answer_doc": "p03",
+    "bridge_doc": "p07",
+    "answer": "Miami, Florida",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p07.1"
+    ],
+    "record_sha256": "b1cd0751c4fc109259fa9ee75233c651b2d65307344475a5ac8472a9fd312d24"
+  },
+  "5a89cdbe554299669944a5b5": {
+    "answer_doc": "p01",
+    "bridge_doc": "p08",
+    "answer": "Axholme",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p08.3"
+    ],
+    "record_sha256": "38365d916fde165d753787dd6af84b4595d71ddaf49d00bd2c2e011d30435389"
+  },
+  "5adea93555429975fa854f5a": {
+    "answer_doc": "p01",
+    "bridge_doc": "p05",
+    "answer": "Chester Charles Bennington",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.1",
+      "p05.0",
+      "p05.7"
+    ],
+    "record_sha256": "4aa698805fe24aa7f020fe4e3574f68362fc7e9c6769195b55661d6309c26f98"
+  },
+  "5adc2dbf55429944faac244a": {
+    "answer_doc": "p09",
+    "bridge_doc": "p04",
+    "answer": "Colored metal, injection-molded plastic or compression molded clay tokens",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p09.0"
+    ],
+    "record_sha256": "0abd7a01cd78d2e279cf18b275d2fdd4a837ac04c7a224b459eb566a6dc5692b"
+  },
+  "5a89e9925542993b751ca9b0": {
+    "answer_doc": "p05",
+    "bridge_doc": "p06",
+    "answer": "lap ceung",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.1",
+      "p06.4"
+    ],
+    "record_sha256": "5bc0608fd68c3029b18fe9e833929a51e0ceafd1a4ae4699fa98421f5fb2624e"
+  },
+  "5ae12c8255429901ffe4adcd": {
+    "answer_doc": "p05",
+    "bridge_doc": "p04",
+    "answer": "amusement park",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p05.0"
+    ],
+    "record_sha256": "ca345343597e8a50cc033e5b99946d44985c3c192e8aedcf6ab2f4f33679042f"
+  },
+  "5ab51a125542991779162d7c": {
+    "answer_doc": "p04",
+    "bridge_doc": "p00",
+    "answer": "72nd",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.1",
+      "p04.0"
+    ],
+    "record_sha256": "5f8d92540b7857b634630ac3c1287e1cd1c2c3d784b3e6169f96464f3b2b136f"
+  },
+  "5ac2c449554299218029db32": {
+    "answer_doc": "p09",
+    "bridge_doc": "p01",
+    "answer": "National Wrestling Alliance",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p09.1"
+    ],
+    "record_sha256": "1884c66b51beee7a9832daf624a3aab13a799f54c8145809b78d9d370dfa7b28"
+  },
+  "5ae2fc4e554299492dc91c90": {
+    "answer_doc": "p08",
+    "bridge_doc": "p06",
+    "answer": "Nile River",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p08.0"
+    ],
+    "record_sha256": "fb7c7726c1be6df30c1175f2bb7fb6efed424b539d18aaf8ebb955a904be1056"
+  },
+  "5adc8bb855429947ff173995": {
+    "answer_doc": "p05",
+    "bridge_doc": "p01",
+    "answer": "Robert B. Sherman (December 19, 1925 – March 6, 2012) and Richard M. Sherman",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.2",
+      "p05.0"
+    ],
+    "record_sha256": "ebdea6d72cfc7865864c857ed63af20a8eec66a29be73073400412e820223767"
+  },
+  "5abc9c2b5542993a06baf92e": {
+    "answer_doc": "p04",
+    "bridge_doc": "p06",
+    "answer": "Swansea City",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.3",
+      "p06.0"
+    ],
+    "record_sha256": "7e8072e5dd8e7de555723a57497ae249ef2ffbaf44259a152c699d114e8be32d"
+  },
+  "5a8bb00e5542996e8ac889cf": {
+    "answer_doc": "p09",
+    "bridge_doc": "p02",
+    "answer": "1980",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.2",
+      "p09.0"
+    ],
+    "record_sha256": "59e89cff572677615ba08155c1abcb8fbda90c4d5edeed9aa93fa7414688cb9e"
+  },
+  "5a7f5a065542992097ad2f32": {
+    "answer_doc": "p00",
+    "bridge_doc": "p06",
+    "answer": "Leviathan",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p06.2"
+    ],
+    "record_sha256": "17a421151fb102febf0513c063ae5f605e91abdf6505450af3da6047821006a9"
+  },
+  "5a771e115542994aec3b71f4": {
+    "answer_doc": "p00",
+    "bridge_doc": "p03",
+    "answer": "Vassar College",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p03.3"
+    ],
+    "record_sha256": "5fee725e52715e4364b668d2f93f12942a47e49314f2b4afed4aaed5342c8569"
+  },
+  "5ac4973c5542996feb3fe8f9": {
+    "answer_doc": "p01",
+    "bridge_doc": "p02",
+    "answer": "Great Basin",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p02.0"
+    ],
+    "record_sha256": "aee4685d6d724549b9000b4554cb152f1837d4a6e19fdf468d4cc01f8a483c44"
+  },
+  "5ab8274255429934fafe6cf4": {
+    "answer_doc": "p03",
+    "bridge_doc": "p04",
+    "answer": "Madonna",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.1",
+      "p03.3",
+      "p04.0"
+    ],
+    "record_sha256": "13e6b4e117085231291cf3db79fec75c8c706ceaf4b6b2dd0037d34873a92a67"
+  },
+  "5ab74a4d554299110f219afb": {
+    "answer_doc": "p08",
+    "bridge_doc": "p07",
+    "answer": "Operation Valkyrie",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.1",
+      "p08.1"
+    ],
+    "record_sha256": "a9563397cabb57be64f836065400cebc39eaacb6ac15b1521dccb4c5c2794945"
+  },
+  "5a7126f75542994082a3e5de": {
+    "answer_doc": "p01",
+    "bridge_doc": "p00",
+    "answer": "Tompkins",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p01.0"
+    ],
+    "record_sha256": "a4c57981d12f315199f172c5f3013880fd717c09b018498b9a5791855eff8336"
+  },
+  "5ae15d955542997b2ef7d1a9": {
+    "answer_doc": "p05",
+    "bridge_doc": "p01",
+    "answer": "1987",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p05.0"
+    ],
+    "record_sha256": "594fd924fc95ccd09e4697657e004261c9b400f3444e4644cc79c05484439bb7"
+  },
+  "5abb026d5542996cc5e49f4b": {
+    "answer_doc": "p09",
+    "bridge_doc": "p07",
+    "answer": "British Conservative Party",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.0",
+      "p09.0"
+    ],
+    "record_sha256": "209c70f9b89e25ce5906aff74f5421f57e94bb45b9395e784a9beca0d7b34fac"
+  },
+  "5ab5e33e5542992aa134a3c8": {
+    "answer_doc": "p03",
+    "bridge_doc": "p09",
+    "answer": "the Old Man of the Mountain",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.2",
+      "p09.0"
+    ],
+    "record_sha256": "36ee48e9e937c07c99522c1bd8a72852e9c0041537bc0f7a50d52f84e7dee29d"
+  },
+  "5a847e98554299123d8c2271": {
+    "answer_doc": "p07",
+    "bridge_doc": "p04",
+    "answer": "Denard Robinson",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.1",
+      "p07.1"
+    ],
+    "record_sha256": "fad477c184ca97d278b1c42531ac9774eb5f06ebfbd67698ee3f49147496074b"
+  },
+  "5ab2a975554299545a2cf9fb": {
+    "answer_doc": "p09",
+    "bridge_doc": "p08",
+    "answer": "It covers 36125 km2",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p08.1",
+      "p09.1"
+    ],
+    "record_sha256": "6b394bb47db69e68f38bd71b1e99cb513cdb3f9926f304324d514b419b42b98b"
+  },
+  "5ab7d76d55429928e1fe3927": {
+    "answer_doc": "p00",
+    "bridge_doc": "p09",
+    "answer": "pellagra (niacin deficiency)",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.1",
+      "p09.0",
+      "p09.1"
+    ],
+    "record_sha256": "5888e2a144fbe64b567dc9139beb839f6a4cff1e82b6f1203176f08a8300ec2f"
+  },
+  "5a79b81f554299148911fa3e": {
+    "answer_doc": "p02",
+    "bridge_doc": "p00",
+    "answer": "\"Australopithecus afarensis\"",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.3",
+      "p02.0"
+    ],
+    "record_sha256": "ff18dd052adc5d6b8500556fcef2c457284413add31e53d77f2c7484efb148cf"
+  },
+  "5a8ac1e155429930ff3c0e17": {
+    "answer_doc": "p08",
+    "bridge_doc": "p06",
+    "answer": "1966",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p06.2",
+      "p08.0",
+      "p08.1"
+    ],
+    "record_sha256": "65eec6206cc649ada2157724eb71728c2669fd30e5da3fa60ccc51259a0c7dbb"
+  },
+  "5ac144685542991316484aba": {
+    "answer_doc": "p06",
+    "bridge_doc": "p05",
+    "answer": "1340000 sqft",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.1",
+      "p06.1"
+    ],
+    "record_sha256": "81e430af0d2031410192ae3caeefb1a1ba74becb82c6465cad0f73a9f9d8bcb0"
+  },
+  "5a8052315542992bc0c4a6fe": {
+    "answer_doc": "p03",
+    "bridge_doc": "p00",
+    "answer": "fur",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p03.2"
+    ],
+    "record_sha256": "063d3101ad1a58f88c12630e4a6e9bb8b6e2cafa23c8506259d72082b9f7a401"
+  },
+  "5a81ceb95542990a1d231ed0": {
+    "answer_doc": "p08",
+    "bridge_doc": "p01",
+    "answer": "monthly",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p08.0"
+    ],
+    "record_sha256": "05153681862f331f57690f87cc68fb216507f7f131d6bacb17ea2a2d3b9c9c2f"
+  },
+  "5ade0f7f5542997545bbbe38": {
+    "answer_doc": "p00",
+    "bridge_doc": "p04",
+    "answer": "Boonchu Gym in Gold Coast, Queensland",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p04.0"
+    ],
+    "record_sha256": "45b877987863cc8240a775370c0557c412b2bd3d04dc9623ef8df05671993828"
+  },
+  "5abbfa395542993f40c73c36": {
+    "answer_doc": "p07",
+    "bridge_doc": "p09",
+    "answer": "Winkie Country",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.1",
+      "p09.0"
+    ],
+    "record_sha256": "d2586d9b01c1454bf9e1be8565f37394e6efe019b55ee7cccebd47c16d85f868"
+  },
+  "5ab55eeb554299488d4d9969": {
+    "answer_doc": "p02",
+    "bridge_doc": "p00",
+    "answer": "an American frontiersman",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.4",
+      "p02.0"
+    ],
+    "record_sha256": "3a7b4c27c29a1ebb6e5a42b566f8e945c1a616e154bb5c95db23d10fd5eb9bb8"
+  },
+  "5add89fa5542995b365fab43": {
+    "answer_doc": "p04",
+    "bridge_doc": "p06",
+    "answer": "southwest of London",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p06.0"
+    ],
+    "record_sha256": "2b4278cfdecee4607b0f061c5a791132fabe70e1e8a8af505c253327e169fd55"
+  },
+  "5a89f4325542992e4fca84ac": {
+    "answer_doc": "p00",
+    "bridge_doc": "p06",
+    "answer": "Edoardo Ballerini",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p00.1",
+      "p06.0"
+    ],
+    "record_sha256": "64060134ae404c360ceb092438e28379c749225adf41c2bc5ff308ccb3f165c8"
+  },
+  "5a74ad7855429916b01641c4": {
+    "answer_doc": "p05",
+    "bridge_doc": "p00",
+    "answer": "Johann Tserclaes",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p05.0"
+    ],
+    "record_sha256": "816d52aa3cbef9f71866a8ce383038f6c0365bd467173b28dd649079bc761c34"
+  },
+  "5a7b50285542995eb53be90d": {
+    "answer_doc": "p07",
+    "bridge_doc": "p03",
+    "answer": "Army",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p07.0"
+    ],
+    "record_sha256": "31fc57606e2ab897936b99ad167cfef118a044ac5e309b1852531d5d4cc198a7"
+  },
+  "5ac3146f5542995ef918c0fd": {
+    "answer_doc": "p06",
+    "bridge_doc": "p09",
+    "answer": "Los Angeles",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p09.1"
+    ],
+    "record_sha256": "4c6e4b33fc66acc2ed284c8488911678e4de1e0cf91838fc9ec5bfd28aceb521"
+  },
+  "5a82fd8555429903bc27ba64": {
+    "answer_doc": "p07",
+    "bridge_doc": "p02",
+    "answer": "Tokyo, Japan",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p07.4"
+    ],
+    "record_sha256": "173ba099f560aef2b6ccfef972b778a7e738f4680faa304be7e81b840f319817"
+  },
+  "5a7c970055429935c91b5247": {
+    "answer_doc": "p01",
+    "bridge_doc": "p06",
+    "answer": "14 October 2012",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p01.1",
+      "p06.0"
+    ],
+    "record_sha256": "b64a1ea0c2e1aad74871615f62e5bd5a4c37dc0be9902bfc4d175eef60904af2"
+  },
+  "5ae11c9855429901ffe4ad9a": {
+    "answer_doc": "p06",
+    "bridge_doc": "p03",
+    "answer": "whitewater rafting",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p06.0"
+    ],
+    "record_sha256": "0f51287ada5d81da8ff718bb8263ec0c0f253e5a4b724dcd6d19d6b3c52cfcf1"
+  },
+  "5ac2d5e455429921a00ab05b": {
+    "answer_doc": "p06",
+    "bridge_doc": "p02",
+    "answer": "1837",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.2",
+      "p06.0"
+    ],
+    "record_sha256": "d426ef0298ab262211db11462d229fb2aae4b5a7d93d8442f6e17a1acd717184"
+  },
+  "5ae56cde554299546bf82ed6": {
+    "answer_doc": "p04",
+    "bridge_doc": "p09",
+    "answer": "Wilno",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.5",
+      "p09.0"
+    ],
+    "record_sha256": "2613c8722f8279b100794a123bcf4a82b702dc4045e717d0ea60ae3a0f328dad"
+  },
+  "5a8d0b4f5542994ba4e3dbb0": {
+    "answer_doc": "p04",
+    "bridge_doc": "p07",
+    "answer": "Bertolt Brecht",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.2",
+      "p07.2"
+    ],
+    "record_sha256": "bfd793108b37406e11d4bc02d4568897a096b67fa004745336b13d40107af6a3"
+  },
+  "5adc09f455429947ff1738c5": {
+    "answer_doc": "p04",
+    "bridge_doc": "p05",
+    "answer": "Darren Mallory Sharper",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p05.2"
+    ],
+    "record_sha256": "9b6fab9342034d379d171038e5be380308505ca14b3b978c9b649e848471ca43"
+  },
+  "5ae69a6555429908198fa651": {
+    "answer_doc": "p08",
+    "bridge_doc": "p09",
+    "answer": "Judy Garland",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p08.0",
+      "p09.3",
+      "p09.4"
+    ],
+    "record_sha256": "b9934d7050d47e31a162986e9efef1e2217ae6a0c658db87568faee9096ad113"
+  },
+  "5a89ab3655429946c8d6e997": {
+    "answer_doc": "p06",
+    "bridge_doc": "p04",
+    "answer": "Edward Zwick",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.1",
+      "p06.0",
+      "p06.2"
+    ],
+    "record_sha256": "072bf35382260eb0b01e82e964ca37107cc5376aebbce0df43b013fc2ca2759b"
+  },
+  "5ac54a445542993e66e822b9": {
+    "answer_doc": "p02",
+    "bridge_doc": "p00",
+    "answer": "City status",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p02.0"
+    ],
+    "record_sha256": "67231fbaf786f2c62b51095bd94a3e6bdb87ee0b7f4f705a0f19de119d6025cb"
+  },
+  "5ae4586155429970de88d930": {
+    "answer_doc": "p06",
+    "bridge_doc": "p05",
+    "answer": "Dennis Kelly",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.1",
+      "p06.2"
+    ],
+    "record_sha256": "85e464f2cbf54eba4f6160341c78994ed6581ccd971919e5f082aaff6c57ff01"
+  },
+  "5abfdf985542997719eab6f5": {
+    "answer_doc": "p05",
+    "bridge_doc": "p09",
+    "answer": "The 1999–2000 La Liga season",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p09.1"
+    ],
+    "record_sha256": "df3748593c7f76d7fcf9ac3888a068c9359c54926828f5d1864205514bd60c61"
+  },
+  "5ae6607555429908198fa5b3": {
+    "answer_doc": "p00",
+    "bridge_doc": "p03",
+    "answer": "Ljubljana",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p03.0",
+      "p03.1"
+    ],
+    "record_sha256": "a493d6b9be044fabecb7432e410604384b5cc9b0c4dffe639b4644ce4ceec6c9"
+  },
+  "5ac15ae15542994ab5c67cf0": {
+    "answer_doc": "p08",
+    "bridge_doc": "p07",
+    "answer": "three",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p07.1",
+      "p08.1"
+    ],
+    "record_sha256": "227a8986a50b1fd0626a48afd94956dfa670e714110ac54609a695a54a57f9f9"
+  },
+  "5a7144395542994082a3e726": {
+    "answer_doc": "p09",
+    "bridge_doc": "p06",
+    "answer": "the A'aninin (\"Gros Ventre\") and the Nakota (\"Assiniboine\")",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p06.0",
+      "p09.0"
+    ],
+    "record_sha256": "a6d4145a634feff2c343fb747bd70e77a4ebf2b0654d7ded5cf9b8c9c0bf443c"
+  },
+  "5abe51da55429965af743ebe": {
+    "answer_doc": "p00",
+    "bridge_doc": "p06",
+    "answer": "Forest Hills, Queens",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p06.1"
+    ],
+    "record_sha256": "9e17eaea75d2b2e918e90c8e0495d9131007dd42f112e7e9ceb6edc1d471ca39"
+  },
+  "5abe3afb5542993f32c2a0ae": {
+    "answer_doc": "p04",
+    "bridge_doc": "p05",
+    "answer": "Peccatum",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p04.2",
+      "p05.0"
+    ],
+    "record_sha256": "f747fc4bb2c883a17f0a12da72d4edec4b64ece1339f953614ddf98b64ed64eb"
+  },
+  "5ac21b235542991316484bef": {
+    "answer_doc": "p07",
+    "bridge_doc": "p00",
+    "answer": "vote in federal elections",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p07.0"
+    ],
+    "record_sha256": "ec3283769569b93b515bf629869846394f217c56ddcd52ddc5231a105f8c613b"
+  },
+  "5aba4be85542994dbf0198cb": {
+    "answer_doc": "p04",
+    "bridge_doc": "p08",
+    "answer": "728,000 ft²",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p04.0",
+      "p08.1"
+    ],
+    "record_sha256": "908ee221ca72772f83aac4461eb40679cf72a1b3cc17dd0a74845a094828b624"
+  },
+  "5ab952375542996be202047b": {
+    "answer_doc": "p01",
+    "bridge_doc": "p07",
+    "answer": "Ksenia Sukhinova of Tyumen",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.1",
+      "p07.1"
+    ],
+    "record_sha256": "985074fcc0c353087a97ea063231349c2a234b09ec2ac17c8c8b7e98f6afe43a"
+  },
+  "5a78ca9c55429974737f7892": {
+    "answer_doc": "p08",
+    "bridge_doc": "p02",
+    "answer": "Simpsons Already Did It",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p08.0",
+      "p08.1"
+    ],
+    "record_sha256": "9c66820cd23543f48d0d0c69063f3ff7b912e83652ee109aefbc835a72b58fc1"
+  },
+  "5a80c314554299260e20a148": {
+    "answer_doc": "p06",
+    "bridge_doc": "p01",
+    "answer": "round-the-world ticket",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.4",
+      "p06.0",
+      "p06.2",
+      "p06.5"
+    ],
+    "record_sha256": "8db8872c853e286aae1d4f59d086caee9f140bb72f796337690ce72134bab371"
+  },
+  "5ab522545542996a3a96a030": {
+    "answer_doc": "p00",
+    "bridge_doc": "p02",
+    "answer": "Rakshakudu",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.1",
+      "p00.3",
+      "p02.2"
+    ],
+    "record_sha256": "686a9c75fa0417c3c84c0f0e4fac8ac3a5ede4778d4c2500d768c8b0ac7c0ca3"
+  },
+  "5a83daad5542993344746098": {
+    "answer_doc": "p05",
+    "bridge_doc": "p07",
+    "answer": "Peet's Coffee",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.5",
+      "p07.1"
+    ],
+    "record_sha256": "1e8d5478e5f4f43d15ae89c182be632041f57f787be92ffe40052c7b79c6c045"
+  },
+  "5adfa389554299025d62a315": {
+    "answer_doc": "p00",
+    "bridge_doc": "p07",
+    "answer": "beer",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p07.0"
+    ],
+    "record_sha256": "5747ca2daf2ff483dea3bda0a7dfcb75e7fe74ff6264a818ed4ceae56d954866"
+  },
+  "5a8d071e55429941ae14df6c": {
+    "answer_doc": "p03",
+    "bridge_doc": "p04",
+    "answer": "ships",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p03.4",
+      "p04.0"
+    ],
+    "record_sha256": "0f7e9c5037156eff74639ce98ac44495f3fd7936c4142bffc268e6102cd3e815"
+  },
+  "5ae6ffcf554299572ea54674": {
+    "answer_doc": "p05",
+    "bridge_doc": "p02",
+    "answer": "Spycraft",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.0",
+      "p05.0",
+      "p05.2"
+    ],
+    "record_sha256": "26f81202cef7e83834a6f9b2cd5111e16035ff90a54ad3b8357a17c9c93bc4fa"
+  },
+  "5ae13df755429920d523433f": {
+    "answer_doc": "p04",
+    "bridge_doc": "p01",
+    "answer": "sixth form college",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p04.0"
+    ],
+    "record_sha256": "041a2bb2d04c283db22134c1df331f9fe0ac6e6c7853fd9c863fcc376dc3ebf2"
+  },
+  "5a898c7255429938390d4048": {
+    "answer_doc": "p04",
+    "bridge_doc": "p05",
+    "answer": "forward",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p05.0"
+    ],
+    "record_sha256": "e15ca8b2320a955e3980debb5165ff23a44203ef2a0b1a5f313c27d893bba02f"
+  },
+  "5ac1b6f25542991316484b9d": {
+    "answer_doc": "p05",
+    "bridge_doc": "p04",
+    "answer": "South Australia",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.1",
+      "p05.0",
+      "p05.1"
+    ],
+    "record_sha256": "479333c06459286e393391ca81dcc7d9557e460b86330dc446463716ea96aa2d"
+  },
+  "5a82e8fd55429940e5e1a93d": {
+    "answer_doc": "p00",
+    "bridge_doc": "p04",
+    "answer": "Masiela Lusha",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p04.1"
+    ],
+    "record_sha256": "6036712c396caaa3b4f5265f3cd5b0c3ea4b431a99dc9ce7f611980378b95b8c"
+  },
+  "5ab98e095542996be202054d": {
+    "answer_doc": "p08",
+    "bridge_doc": "p01",
+    "answer": "25 June 1950",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p08.0",
+      "p08.1"
+    ],
+    "record_sha256": "c4a551902f2448859a36f9016be4ddc99246698f33d547745b62d8b8bf47ba22"
+  },
+  "5abb14ca5542996cc5e49f91": {
+    "answer_doc": "p08",
+    "bridge_doc": "p03",
+    "answer": "\"Dragon Quest\" series, \"Blue Dragon\" and \"Chrono Trigger\"",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p03.0",
+      "p08.1"
+    ],
+    "record_sha256": "182df60a87ce61dbd4ebd1ac5a28d817b024e49510ee57ff1b192e61c1ee696c"
+  },
+  "5ae08df455429945ae9593ba": {
+    "answer_doc": "p04",
+    "bridge_doc": "p02",
+    "answer": "Bradenton, Florida",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p04.0"
+    ],
+    "record_sha256": "30e3fc7a5a78f32fe23db61bbe8a9523f883f912368ca2572e3f80873dd0a013"
+  },
+  "5a7e14725542995f4f4023d4": {
+    "answer_doc": "p00",
+    "bridge_doc": "p06",
+    "answer": "Oahu",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p06.1"
+    ],
+    "record_sha256": "7ff5b431cba2635c3247918e96b0aaf932e80dfc6f58729bc2f1a3ac214e748a"
+  },
+  "5ab826fa5542990e739ec83a": {
+    "answer_doc": "p04",
+    "bridge_doc": "p02",
+    "answer": "1958",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p04.0"
+    ],
+    "record_sha256": "85479a0981390a5bc0be95d91de63e351af1cb559cb175572c5bf6e3b4e064dc"
+  },
+  "5a871e7c5542991e771816d2": {
+    "answer_doc": "p01",
+    "bridge_doc": "p03",
+    "answer": "Irwin Allen",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p03.1"
+    ],
+    "record_sha256": "d2d2749404654b5716f0c91f58d27c1188cc1e47b89da94ff1999a49c2cda5a1"
+  },
+  "5a8da43a554299441c6ba028": {
+    "answer_doc": "p00",
+    "bridge_doc": "p05",
+    "answer": "Arnold Franz Walter Schoenberg",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p00.0",
+      "p00.1",
+      "p05.0"
+    ],
+    "record_sha256": "b43d0dd1f1270bdfce1eefd3a9d5c8ad1f0ebc8706d85d25e7936e0fb69b3ed3"
+  },
+  "5ac38a3a55429939154137b2": {
+    "answer_doc": "p06",
+    "bridge_doc": "p01",
+    "answer": "Rick Rubin",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p01.0",
+      "p06.2"
+    ],
+    "record_sha256": "1745ebfe40022677e9b716ab17c67732f467c38fed73b10cf2e3f6b6af80b138"
+  },
+  "5a901edd55429933b8a2047d": {
+    "answer_doc": "p05",
+    "bridge_doc": "p02",
+    "answer": "1918",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p05.0",
+      "p05.1"
+    ],
+    "record_sha256": "b7a6279b845f10ed9b000b84aac6fafa0111bb736dea1038731c8817c8458f95"
+  },
+  "5a73507255429901807dafbb": {
+    "answer_doc": "p04",
+    "bridge_doc": "p09",
+    "answer": "Tamasin Day-Lewis",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p09.0"
+    ],
+    "record_sha256": "2a2c6ebdba62e6dc65793e67744d7531f14ab31655b39be251d23056c42a1762"
+  },
+  "5a7cb4a6554299683c1c6341": {
+    "answer_doc": "p04",
+    "bridge_doc": "p08",
+    "answer": "1975",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p04.0",
+      "p08.0"
+    ],
+    "record_sha256": "292d6a0b286d6cfd102d2eca0aebcfcd60cbe8b99088c7b5d9e6cedc0a6f9611"
+  },
+  "5a807ed1554299485f598626": {
+    "answer_doc": "p00",
+    "bridge_doc": "p03",
+    "answer": "William the Conqueror",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p00.0",
+      "p03.2"
+    ],
+    "record_sha256": "678f50f1f158dcb320d2ba9cdcbbccbd0525100ee8088c196357d8d6a996e2d8"
+  },
+  "5abe9cc65542997ec76fd321": {
+    "answer_doc": "p04",
+    "bridge_doc": "p01",
+    "answer": "Sterling",
+    "status": "quarantined",
+    "flags": [
+      "paragraph_sentence_shortfall"
+    ],
+    "support": [
+      "p01.1",
+      "p04.0",
+      "p04.2"
+    ],
+    "record_sha256": "d97450cb6668f1b56e8828c7bcc2fd209c92359ae45d03b109db3a54ca1ec6d8"
+  },
+  "5aba99c055429955dce3ee9d": {
+    "answer_doc": "p02",
+    "bridge_doc": "p03",
+    "answer": "Baldwin, New York",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p02.1",
+      "p03.1"
+    ],
+    "record_sha256": "e1a18de2b6e95ebefbfa127c107e68e4b0e23748c702e59b4df0dd032abc6873"
+  },
+  "5ae601e1554299546bf83013": {
+    "answer_doc": "p05",
+    "bridge_doc": "p09",
+    "answer": "in 1209",
+    "status": "accepted",
+    "flags": [],
+    "support": [
+      "p05.0",
+      "p05.1",
+      "p09.0"
+    ],
+    "record_sha256": "a8c0b9c854c80ad5f659c49bb54f3fc2c0dcacc1961aab37f674ef91f67d0360"
+  }
+}

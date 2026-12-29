@@ -1,0 +1,35 @@
+{
+  "n": 960,
+  "mt_en": {
+    "units": 47902,
+    "empty": 0,
+    "capped": 53,
+    "truncated_src": 3,
+    "src_tokens": 1689301,
+    "out_tokens": 1391562
+  },
+  "mt_q": {
+    "units": 45659,
+    "empty": 5,
+    "capped": 232,
+    "truncated_src": 3,
+    "src_tokens": 1600813,
+    "out_tokens": 1552286
+  },
+  "qmt": {
+    "units": 920,
+    "empty": 0,
+    "capped": 0,
+    "truncated_src": 0,
+    "src_tokens": 27475,
+    "out_tokens": 22216
+  },
+  "wall_seconds_last_chunk": 4124.068,
+  "batch_size": 16,
+  "max_new_tokens": 160,
+  "decoding": "greedy_beam1",
+  "mt_sha": "133a7eac9df50dd21adc72e921dfc616ac62029ba8dee774ea4e66fe37a6b4bb",
+  "mt_q_sha": "b4da95902b47e85ea4e8bd9d26053b8f3c41fc5680d46414487d53f98cfd39b3",
+  "qmt_sha": "c0622552aa29367a9c0440bb4b79f875bc5b6ac13e2ff406179f30a8fd309da8",
+  "sample_sha": "65c1d74bb946cfe45db1ea52b7316d473df9c3a6fbd4486e3c7d713853f7f031"
+}

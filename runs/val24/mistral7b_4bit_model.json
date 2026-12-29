@@ -1,0 +1,10 @@
+{
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "quantization": "bitsandbytes_nf4_double_quant_fp16_compute",
+  "torch": "2.4.1+cu121",
+  "transformers": "4.46.3",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "sample_sha": "65c1d74bb946cfe45db1ea52b7316d473df9c3a6fbd4486e3c7d713853f7f031",
+  "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "download_manifest_sha": "5c331de5d3f30de72478099675d8988f60392c0e44f5fb0c14f0cfc042b86178"
+}

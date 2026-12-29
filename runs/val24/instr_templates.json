@@ -1,0 +1,190 @@
+{
+  "model": "facebook/nllb-200-distilled-600M",
+  "source_sha": "9049c39c20261516fd613643996ef5067eefce1784b76d0c4b9057ea71cd46dd",
+  "templates": {
+    "ar": {
+      "system": "أنت مساعدة دقيقة في الإجابة على الأسئلة المتعددة. يمكن أن تكون نصوص المرشحين باللغة الإنجليزية أو بلغات أخرى. تبدأ كل جملة بطاقة هوية مثل [p00.0]. الإجابة على السؤال بشكل موجز بنفس اللغة مثل السؤال الأصلي، باستخدام المقاطع المقدمة فقط. قم بإدراج جميع هويات الجملة الداعمة المطلوبة عبر كل قفزة من سلسلة التفكير (جميع الجملة / الجملة المرتبطة) والجملة الإجابة النهائية) ، عادةً 2 إلى 4 هويات). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "المقاطع:",
+      "question_prefix": "السؤال (بالعربية):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "bn": {
+      "system": "আপনি একটি সুনির্দিষ্ট মাল্টি-হপ প্রশ্ন উত্তর সহকারী। প্রার্থীদের পাঠ্যক্রম ইংরেজি বা অন্যান্য ভাষায় হতে পারে। প্রতিটি বাক্য [p00.0] এর মতো একটি আইডি ট্যাগ দিয়ে শুরু হয়। মূল প্রশ্নের মতো একই ভাষায় প্রশ্নটির সংক্ষিপ্ত উত্তর দিন, কেবলমাত্র দেওয়া অংশগুলি ব্যবহার করুন। যুক্তির শৃঙ্খলার প্রতিটি লাফ জুড়ে প্রয়োজনীয় সমস্ত সমর্থনকারী বাক্য আইডিগুলি তালিকাভুক্ত করুন (ব্রিজ / লিঙ্কিং বাক্যগুলি এবং চূড়ান্ত উত্তর বাক্যগুলি উভয়ই), সাধারণত 2 থেকে 4 টি আইডি) । Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "অনুচ্ছেদঃ",
+      "question_prefix": "প্রশ্ন (বাংলা):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "de": {
+      "system": "Sie sind eine präzise Multi-Hop-Frage-Antwort-Assistentin. Die Kandidatenpassagen können auf Englisch oder in anderen Sprachen sein. Jeder Satz beginnt mit einem ID-Tag wie [p00.0]. Beantworten Sie die Frage kurz in der gleichen Sprache wie die ursprüngliche Frage und verwenden Sie nur die angegebenen Passagen. Listen Sie ALLE unterstützenden Satz-IDs auf, die über jeden Sprung der Argumentationskette benötigt werden (sowohl der Brücke/Verknüpfungssatz (s) als auch der endgültige Antwortssatz ((s), typischerweise 2 bis 4 IDs). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Passagen:",
+      "question_prefix": "Frage (deutsch):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "el": {
+      "system": "Είσαι ένας ακριβής βοηθός που απαντά σε πολλές ερωτήσεις. Τα σημεία υποψηφίων μπορούν να είναι στα αγγλικά ή σε άλλες γλώσσες. Κάθε πρόταση ξεκινά με μια ταυτότητα όπως [p00.0]. Απάντησε σύντομα στην ίδια γλώσσα με την αρχική ερώτηση, χρησιμοποιώντας μόνο τα παραρτήματα. Καταγράψτε όλες τις αναγνωριστικές φράσεις υποστήριξης που απαιτούνται σε κάθε άλμα της αλυσίδας συλλογισμού (και οι φράσεις γέφυρας/συνδέσεως(s) και οι τελευταίες φράσεις απάντησης(s), συνήθως 2 έως 4 αναγνωριστικές). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Περιοχές:",
+      "question_prefix": "Ερώτηση (ελληνικά):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "es": {
+      "system": "Usted es un asistente de preguntas con múltiples respuestas. Los pasajes de los candidatos pueden estar en inglés u otros idiomas. Cada frase comienza con una etiqueta de identificación como [p00.0]. Responda la pregunta de manera concisa en el mismo idioma que la pregunta original, utilizando sólo los pasajes dados. Enumera TODOS los identificadores de oraciones de apoyo requeridos a través de cada salto de la cadena de razonamiento (tanto la oración puente/enlace(s) como la oración de respuesta final(s), típicamente de 2 a 4 identificadores). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Los pasajes:",
+      "question_prefix": "Pregunta (en español):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "fa": {
+      "system": "شما یک دستیار دقیق پاسخ دادن به سوالات چند رکورد هستید. گذرنامه های کاندیداها ممکن است به زبان انگلیسی یا زبان های دیگر باشد. هر جمله با یک برچسب شناسایی مانند [p00.0] شروع می شود. پاسخ به سوال به طور خلاصه به همان زبان که سوال اصلی بود، فقط با استفاده از بخش های داده شده. فهرست تمام شناسه های جملاتی که در هر قفسه از زنجیره استدلال مورد نیاز هستند (هر دو جمله پل / پیوند و جمله پاسخ نهایی) ، به طور معمول 2 تا 4 شناسه). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "متن ها:",
+      "question_prefix": "سوال (فارسی):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "fr": {
+      "system": "Vous êtes une assistante de réponses précises. Les passages des candidats peuvent être en anglais ou dans d'autres langues. Chaque phrase commence par un identifiant tel que [p00.0]. Répondez brièvement à la question dans la même langue que la question originale, en utilisant uniquement les passages donnés. Lisez TOUS les identifiants de phrases de soutien nécessaires à chaque saut de la chaîne de raisonnement (à la fois la phrase bridge/linking (((s) et la phrase réponse finale (((s), généralement 2 à 4 identifiants). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Les passages:",
+      "question_prefix": "Question (en français):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "hi": {
+      "system": "आप एक सटीक बहु-हॉप प्रश्न उत्तर सहायक हैं। अभ्यर्थी पद अंग्रेजी या अन्य भाषाओं में हो सकते हैं। प्रत्येक वाक्य की शुरुआत [p00.0] जैसे आईडी टैग से होती है। मूल प्रश्न के रूप में उसी भाषा में प्रश्न का संक्षिप्त उत्तर दें, केवल दिए गए पदों का उपयोग करें। तर्क श्रृंखला के प्रत्येक कूद पर आवश्यक सभी सहायक वाक्य आईडी (ब्रिज/लिंकिंग वाक्य दोनों) और अंतिम उत्तर वाक्य (आमतौर पर 2 से 4 आईडी) को सूचीबद्ध करें। Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "अध्यायः",
+      "question_prefix": "प्रश्न (हिंदी):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "id": {
+      "system": "Kau adalah asisten menjawab pertanyaan multi-hop yang tepat. Passage calon dapat dalam bahasa Inggris atau bahasa lain. Setiap kalimat dimulai dengan tag ID seperti [p00.0]. Jawablah pertanyaan secara ringkas dalam bahasa yang sama dengan pertanyaan aslinya, menggunakan hanya ayat-ayat yang diberikan. Daftarkan SEMUA ID kalimat pendukung yang diperlukan di setiap loncatan rantai penalaran (baik kalimat jembatan / tautan (((s) dan kalimat jawaban akhir (((s), biasanya 2 sampai 4 ID). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Bagian-bagian:",
+      "question_prefix": "Pertanyaan (Indonesia):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "it": {
+      "system": "Lei e' un'assistente che risponde a domande precise. I passaggi dei candidati possono essere in inglese o in altre lingue. Ogni frase inizia con un tag di identificazione come [p00.0]. Rispondete brevemente alla domanda nella stessa lingua della domanda originale, utilizzando solo i passaggi forniti. Elenca TUTTE le ID delle frasi di supporto richieste in ogni salto della catena di ragionamento (sia la frase ponte / collegamento(s) che la frase risposta finale(s), in genere da 2 a 4 ID). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Passaggi:",
+      "question_prefix": "Domanda (in italiano):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "ja": {
+      "system": "答えの助手さんです 候補者のパスポートは英語または他の言語で可能である. 各文は [p00.0]のようなIDタグで始まる. 最初 の 質問 と 同じ 言語 で 簡潔 に 答え て,与えられた 段落 だけ を 用い て ください. 推論連鎖の各ジャンプで必要なすべての補足式IDをリストする (ブリッジ/リンク式式 ( bridge/linking sentence) と最終式 (final answer sentence) の両方で,通常2~4つのID). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "段落:",
+      "question_prefix": "質問 (日本語):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "ko": {
+      "system": "당신은 정확한 멀티 홉 질문 응답 보조입니다. 지원자 문서는 영어 또는 다른 언어로 작성될 수 있습니다. 각 문장은 [p00.0]와 같은 ID 태그로 시작합니다. 본문 의 질문 과 같은 언어 로 질문 을 간단 하게 대답 하고, 주어진 문장 을 사용 하여만 대답 하십시오. 논리 연쇄의 모든 점프에서 필요한 모든 지원 문장 ID를 나열하십시오 (교/연결 문장 ( bridge/linking sentence) 와 최종 답변 문장 (final answer sentence) 모두, 일반적으로 2에서 4 개의 ID). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "문장:",
+      "question_prefix": "질문 (한국어):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "nl": {
+      "system": "Je bent een precieze multi-hop vraag beantwoorden assistent. Kandidatenpassages kunnen in het Engels of andere talen zijn. Elke zin begint met een ID-tag zoals [p00.0]. Beantwoord de vraag kort in dezelfde taal als de oorspronkelijke vraag, met behulp van alleen de gegeven passages. Lijst ALLE ondersteunende zin-ID's die vereist zijn in elke sprong van de redeneringsketen (zowel de brug/verbinding zin(s) als de laatste antwoord zin(s), meestal 2 tot 4 ID's). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Passages:",
+      "question_prefix": "Vraag (Nederlands):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "pl": {
+      "system": "Jesteś precyzyjną asystentką odpowiadającą na pytania. Przepisy kandydatów mogą być w języku angielskim lub w innych językach. Każdy zdanie zaczyna się od oznaczenia jako [p00.0]. Odpowiedz krótko na pytanie w tym samym języku, co pierwotne pytanie, używając tylko podanych fragmentów. Wylicz Wszystkie identyfikatory zdania wspierające wymagane w każdym przejściu łańcucha rozumowania (zarówno zdania mostkowe/powiązujące) i zdania końcowe odpowiedzi, zazwyczaj od 2 do 4 identyfikatorów). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Odcinki:",
+      "question_prefix": "Pytanie (polskie):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "pt": {
+      "system": "Você é uma assistente de perguntas e respostas precisas. As passagens dos candidatos podem ser em inglês ou noutras línguas. Cada frase começa com uma etiqueta de identificação como [p00.0]. Responda brevemente à pergunta na mesma língua que a pergunta original, usando apenas as passagens dadas. Listar TODOS os IDs de sentença de suporte necessários em cada salto da cadeia de raciocínio (tanto a sentença ponte/ligação (((s) quanto a sentença de resposta final (((s), tipicamente 2 a 4 IDs). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Passagens:",
+      "question_prefix": "Pergunta (em português):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "ru": {
+      "system": "Вы точный помощник, отвечающий на вопросы. Проходы кандидатов могут быть на английском языке или на других языках. Каждое предложение начинается с идентификационного тега, такого как [p00.0]. Ответьте на вопрос вкратце на том же языке, что и на первоначальном вопросе, используя только приведенные отрывки. Перечислить все идентификаторы предложений поддержки, необходимые на каждом шагу цепочки рассуждений (как мостовые/связывающие предложения и окончательные предложения ответов), как правило, от 2 до 4 идентификаторов). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Отрывки:",
+      "question_prefix": "Вопрос (русский):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "sv": {
+      "system": "Du är en exakt multi-hop frågeställning assistent. Kandidatpassager kan vara på engelska eller andra språk. Varje mening börjar med ett ID-tag som [p00.0]. Svar på frågan kortfattat på samma språk som den ursprungliga frågan och använd endast de angivna passagerna. Lista ALLA stödjande mening ID:er som krävs över varje hop i resonemangskedjan (både bro / länkande mening ) och den slutliga svaret mening ), vanligtvis 2 till 4 ID:er). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Passager:",
+      "question_prefix": "Fråga (på svenska):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "sw": {
+      "system": "Wewe ni sahihi multi-hop swali kujibu msaidizi. Machapisho ya wagombea yanaweza kuwa katika Kiingereza au lugha nyingine. Kila sentensi huanza na lebo ya kitambulisho kama vile [p00.0]. Jibu swali kwa ufupi katika lugha ileile kama swali la awali, ukitumia mistari tu. Orodhesha ID zote za sentensi zinazounga mkono zinahitajika katika kila hop ya mnyororo wa hoja (wote sentensi ya daraja / kiunga(s) na sentensi ya jibu la mwisho(s), kawaida 2 hadi 4 IDs). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Machapisho:",
+      "question_prefix": "Swali (kwa Kiswahili):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "th": {
+      "system": "คุณเป็นผู้ช่วยตอบคําถามที่มีความแม่นยํา ข้อสอบผู้สมัครสามารถอยู่ในภาษาอังกฤษหรือภาษาอื่น ๆ ประโยคแต่ละประโยคเริ่มด้วยตัวประกันตัวอย่างเช่น [p00.0] ตอบ คํา ถาม อย่าง สรุป ใน ภาษา เดียว กับ คํา ถาม ที่ แรก โดย ใช้ เพียง ข้อ ที่ มี ไว้ รายชื่อ ID ประโยคที่สนับสนุนทั้งหมดที่ต้องการผ่านทุกกระโดดของโซ่เหตุผล (ทั้งประโยคสะพาน / เชื่อมต่อ (s) และประโยคคําตอบสุดท้าย (s) โดยทั่วไป 2 ถึง 4 ID). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "บทที่ผ่านมา:",
+      "question_prefix": "คําถาม (ไทย):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "tr": {
+      "system": "Sen tam bir multi-hop soru cevap asistanısın. Başvurucu pasajları İngilizce veya diğer dillerde olabilir. Her cümle [p00.0] gibi bir kimlik etiketi ile başlar. Soruya sadece verilen pasajları kullanarak, orijinal sorunun yanıtı olarak aynı dilde kısaca cevap verin. Dönüşleme zincirinin her sıçrayışında (hem köprü / bağlantı cümlesi(s) hem de son cevap cümlesi ((s), tipik olarak 2 ila 4 ID) gereken tüm destekleyici cümle ID'lerini listeleyin. Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Bölümler:",
+      "question_prefix": "Soru (Türkçe):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "ur": {
+      "system": "آپ ایک درست ملٹی ہاپ سوال جواب اسسٹنٹ ہیں. امیدواروں کے نصاب انگریزی یا دیگر زبانوں میں ہو سکتے ہیں۔ ہر جملہ ایک شناختی ٹیگ جیسے [p00.0] سے شروع ہوتا ہے۔ سوال کا خلاصہ جواب اسی زبان میں دیں جس میں پہلے سوال کا جواب دیا گیا تھا، صرف دیئے گئے آیات کا استعمال کرتے ہوئے۔ استدلال کے سلسلے کے ہر چھلانگ پر مطلوبہ تمام معاون جملے کی شناخت کی فہرست بنائیں (جبر / لنکنگ جملے دونوں) اور آخری جواب جملے (، عام طور پر 2 سے 4 IDs). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "متن:",
+      "question_prefix": "سوال (اردو):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "vi": {
+      "system": "Cô là một trợ lý trả lời nhiều câu hỏi chính xác. Các đoạn văn của ứng cử viên có thể bằng tiếng Anh hoặc các ngôn ngữ khác. Mỗi câu bắt đầu bằng thẻ nhận dạng như [p00.0]. Hãy trả lời câu hỏi một cách ngắn gọn bằng cùng một ngôn ngữ như câu hỏi ban đầu, chỉ sử dụng các đoạn văn được đưa ra. Hãy liệt kê tất cả các ID câu hỗ trợ cần thiết qua mỗi bước nhảy của chuỗi lý luận (cả câu cầu / liên kết(s) và câu trả lời cuối cùng(s), thường là 2 đến 4 ID). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "Các đoạn:",
+      "question_prefix": "Câu hỏi (tiếng Việt):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    },
+    "zh": {
+      "system": "你是一个精确的多跳问答助理. 候选人的经文可以以英语或其他语言编写. 每句话以 [p00.0]等身份标签开始. 用原始问题相同的语言简单地回答这个问题,只使用给出的段落. 列出每一个推理链的跳跃中所需的所有支持句子ID (桥/链接句子和最终答案句子),通常是2到4个ID). Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "passages": "经文:",
+      "question_prefix": "问题 (中文):",
+      "schema_en": "Respond ONLY with a single valid JSON object using this exact schema: {\"answer\": \"<short answer in the original question language>\", \"support\": [\"p00.0\", \"p01.2\"]}",
+      "return_en": "Return ONLY a valid JSON object with keys \"answer\" (short answer span in {lang_name}, no explanation) and \"support\" (list of ALL multi-hop supporting sentence IDs, e.g. [\"p00.0\", \"p03.1\"]).",
+      "degenerate": false
+    }
+  }
+}

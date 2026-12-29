@@ -1,0 +1,110 @@
+{
+  "qwen15b": {
+    "all": {
+      "improved": 232,
+      "tied": 661,
+      "worse": 67,
+      "support_up": 67,
+      "support_tied": 117,
+      "support_down": 48,
+      "unchanged_or_lower_pct": 71.12068965517241
+    },
+    "equal": {
+      "improved": 107,
+      "tied": 277,
+      "worse": 26,
+      "support_up": 31,
+      "support_tied": 52,
+      "support_down": 24,
+      "unchanged_or_lower_pct": 71.02803738317758
+    },
+    "zh": {
+      "none": 18.526335,
+      "all_q": 23.4657925,
+      "all_en": 18.3409775,
+      "oracle_answer_q": 21.36797,
+      "oracle_answer_en": 17.771632500000003
+    }
+  },
+  "qwen3b_4bit": {
+    "all": {
+      "improved": 223,
+      "tied": 628,
+      "worse": 109,
+      "support_up": 89,
+      "support_tied": 70,
+      "support_down": 64,
+      "unchanged_or_lower_pct": 60.08968609865471
+    },
+    "equal": {
+      "improved": 96,
+      "tied": 279,
+      "worse": 35,
+      "support_up": 37,
+      "support_tied": 31,
+      "support_down": 28,
+      "unchanged_or_lower_pct": 61.458333333333336
+    },
+    "zh": {
+      "none": 15.776917500000001,
+      "all_q": 25.258657499999998,
+      "all_en": 10.375785,
+      "oracle_answer_q": 27.758475,
+      "oracle_answer_en": 16.2203925
+    }
+  },
+  "qwen7b_4bit": {
+    "all": {
+      "improved": 214,
+      "tied": 614,
+      "worse": 132,
+      "support_up": 57,
+      "support_tied": 113,
+      "support_down": 44,
+      "unchanged_or_lower_pct": 73.3644859813084
+    },
+    "equal": {
+      "improved": 96,
+      "tied": 255,
+      "worse": 59,
+      "support_up": 22,
+      "support_tied": 55,
+      "support_down": 19,
+      "unchanged_or_lower_pct": 77.08333333333333
+    },
+    "zh": {
+      "none": 33.945375,
+      "all_q": 33.0890875,
+      "all_en": 30.484382500000002,
+      "oracle_answer_q": 32.9838525,
+      "oracle_answer_en": 37.8104675
+    }
+  },
+  "mistral7b_4bit": {
+    "all": {
+      "improved": 248,
+      "tied": 596,
+      "worse": 116,
+      "support_up": 90,
+      "support_tied": 72,
+      "support_down": 86,
+      "unchanged_or_lower_pct": 63.70967741935484
+    },
+    "equal": {
+      "improved": 105,
+      "tied": 254,
+      "worse": 51,
+      "support_up": 39,
+      "support_tied": 31,
+      "support_down": 35,
+      "unchanged_or_lower_pct": 62.857142857142854
+    },
+    "zh": {
+      "none": 12.0147825,
+      "all_q": 24.154235,
+      "all_en": 11.3419925,
+      "oracle_answer_q": 15.01858,
+      "oracle_answer_en": 12.9754675
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "n": 120,
+  "n_nonlatin": 55,
+  "readers": {
+    "qwen15b": {
+      "mean_llm_l": 19.39,
+      "mean_llm_en": 14.92,
+      "all": {
+        "n": 120,
+        "mean_diff": 4.472,
+        "ci95": [
+          -1.14,
+          10.14
+        ],
+        "p_perm": 0.1231,
+        "n_pos": 18,
+        "n_neg": 9
+      },
+      "nonlatin": {
+        "n": 55,
+        "mean_diff": 8.375,
+        "ci95": [
+          0.53,
+          16.67
+        ],
+        "p_perm": 0.0432,
+        "n_pos": 10,
+        "n_neg": 4
+      }
+    },
+    "qwen3b_4bit": {
+      "mean_llm_l": 21.0,
+      "mean_llm_en": 15.47,
+      "all": {
+        "n": 120,
+        "mean_diff": 5.533,
+        "ci95": [
+          0.44,
+          10.84
+        ],
+        "p_perm": 0.0387,
+        "n_pos": 18,
+        "n_neg": 10
+      },
+      "nonlatin": {
+        "n": 55,
+        "mean_diff": 3.578,
+        "ci95": [
+          -1.66,
+          9.62
+        ],
+        "p_perm": 0.2429,
+        "n_pos": 6,
+        "n_neg": 5
+      }
+    },
+    "qwen7b_4bit": {
+      "mean_llm_l": 29.08,
+      "mean_llm_en": 23.12,
+      "all": {
+        "n": 120,
+        "mean_diff": 5.961,
+        "ci95": [
+          0.44,
+          11.57
+        ],
+        "p_perm": 0.0354,
+        "n_pos": 23,
+        "n_neg": 14
+      },
+      "nonlatin": {
+        "n": 55,
+        "mean_diff": 2.385,
+        "ci95": [
+          -5.1,
+          9.85
+        ],
+        "p_perm": 0.5408,
+        "n_pos": 10,
+        "n_neg": 9
+      }
+    },
+    "mistral7b_4bit": {
+      "mean_llm_l": 15.84,
+      "mean_llm_en": 12.03,
+      "all": {
+        "n": 120,
+        "mean_diff": 3.813,
+        "ci95": [
+          0.46,
+          7.36
+        ],
+        "p_perm": 0.0303,
+        "n_pos": 17,
+        "n_neg": 4
+      },
+      "nonlatin": {
+        "n": 55,
+        "mean_diff": 1.358,
+        "ci95": [
+          -3.83,
+          6.21
+        ],
+        "p_perm": 0.5915,
+        "n_pos": 8,
+        "n_neg": 3
+      }
+    }
+  },
+  "combined": {
+    "all": {
+      "n": 120,
+      "mean_diff": 4.945,
+      "ci95": [
+        1.93,
+        8.14
+      ],
+      "p_perm": 0.0014,
+      "n_pos": 44,
+      "n_neg": 22
+    },
+    "nonlatin": {
+      "n": 55,
+      "mean_diff": 3.924,
+      "ci95": [
+        0.15,
+        7.77
+      ],
+      "p_perm": 0.0479,
+      "n_pos": 21,
+      "n_neg": 10
+    }
+  }
+}

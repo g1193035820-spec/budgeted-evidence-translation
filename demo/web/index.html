@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>证据译向与预算</title>
+  <!-- DEMO_STYLES -->
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1 class="wordmark"><span class="wordmark-icon" aria-hidden="true"></span>证据译向与预算</h1>
+      <nav class="tabs" role="tablist" aria-label="实验视图">
+        <button id="tab-case" role="tab" type="button" aria-selected="true" aria-controls="view-case">单题追踪</button>
+        <button id="tab-batch" role="tab" type="button" aria-selected="false" aria-controls="view-batch" tabindex="-1">批次预算</button>
+      </nav>
+      <button id="tour-start" type="button" class="tour-start" aria-expanded="false" aria-controls="tour"><span class="play-icon" aria-hidden="true"></span>一键讲解</button>
+    </div>
+  </header>
+
+  <aside id="tour" class="tour" aria-label="自动讲解" hidden>
+    <div class="tour-inner">
+      <span id="tour-count" class="tour-count"></span>
+      <p id="tour-caption" class="tour-caption" aria-live="polite"></p>
+      <div class="tour-controls">
+        <button id="tour-prev" type="button" class="icon-button" aria-label="上一步" title="上一步">‹</button>
+        <button id="tour-toggle" type="button" class="tour-toggle">暂停</button>
+        <button id="tour-next" type="button" class="icon-button" aria-label="下一步" title="下一步">›</button>
+        <button id="tour-exit" type="button" class="tour-exit">退出</button>
+      </div>
+    </div>
+    <progress id="tour-progress" max="52" value="0" aria-label="讲解进度"></progress>
+  </aside>
+
+  <main class="workspace">
+    <noscript>请在支持 JavaScript 的浏览器中打开演示。</noscript>
+    <section id="view-case" role="tabpanel" aria-labelledby="tab-case">
+      <div class="view-meta">
+        <div class="case-picker">
+          <label for="case-select">案例</label>
+          <select id="case-select">
+            <option value="822">第 822 题 · 俱乐部成立日期</option>
+            <option value="245">第 245 题 · 物理学家的研究领域</option>
+          </select>
+        </div>
+        <p class="provenance">冻结预测回放</p>
+      </div>
+      <h2 id="case-question" class="question"></h2>
+      <div class="mode-strip" role="group" aria-label="翻译策略">
+        <button id="mode-original" type="button" aria-pressed="true"><span>原文</span><span data-mode-cost></span></button>
+        <button id="mode-selected" type="button" aria-pressed="false"><span>首遍引用选译</span><span data-mode-cost></span></button>
+        <button id="mode-full" type="button" aria-pressed="false"><span>全译</span><span data-mode-cost></span></button>
+      </div>
+
+      <div class="case-grid">
+        <section class="answer-sheet" aria-labelledby="answer-heading">
+          <h3 id="answer-heading">阅读器答案</h3>
+          <p id="case-answer" class="case-answer" dir="auto"></p>
+          <dl class="metrics">
+            <div><dt>源词元</dt><dd id="case-cost"></dd></div>
+            <div><dt>答案 F1</dt><dd id="answer-f1"></dd></div>
+            <div><dt>支持句 F1</dt><dd id="support-f1"></dd></div>
+          </dl>
+          <div class="citation-block">
+            <h4>模型引用</h4>
+            <div id="citations" class="citation-list"></div>
+          </div>
+          <button id="gold-toggle" type="button" class="disclosure" aria-expanded="false" aria-controls="gold-panel">
+            <span class="disclosure-icon" aria-hidden="true"></span><span>查看标准证据</span>
+          </button>
+          <div id="gold-panel" class="gold-panel" hidden>
+            <p><span>参考答案</span><strong id="reference-answer" dir="auto"></strong></p>
+            <div id="gold-refs" class="citation-list" aria-label="标准证据句"></div>
+          </div>
+        </section>
+
+        <section class="evidence-sheet" aria-labelledby="evidence-heading">
+          <header class="section-heading"><h3 id="evidence-heading">候选证据</h3><span>点击引用可定位原句</span></header>
+          <div id="evidence" class="evidence-list" aria-labelledby="evidence-heading" tabindex="0"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-batch" role="tabpanel" aria-labelledby="tab-batch" hidden>
+      <div class="view-meta batch-meta">
+        <p><strong id="batch-size">960</strong> 道题共用预算</p>
+        <p class="provenance">冻结预测回放</p>
+      </div>
+      <h2 class="question">翻译预算怎么分？</h2>
+      <p class="batch-description">入选题按首遍引用选译，其余保留首遍的答案。调整额度，比较三种规则的覆盖与得分。</p>
+
+      <div class="budget-panel">
+        <div class="budget-control">
+          <div class="budget-label">
+            <label for="budget">每题平均额度</label>
+            <div id="budget-shortcuts" class="budget-shortcuts" role="group" aria-label="预算快捷档">
+              <button type="button" data-budget="100" aria-label="预算 100" aria-pressed="true">100</button>
+              <button type="button" data-budget="150" aria-label="预算 150" aria-pressed="false">150</button>
+            </div>
+          </div>
+          <div class="budget-value"><output id="budget-value" for="budget">100</output><span>源词元 / 题</span></div>
+          <input id="budget" type="range" min="0" max="300" step="1" value="100">
+          <div class="range-labels" aria-hidden="true"><span>0</span><span>100</span><span>200</span><span>300</span></div>
+        </div>
+        <dl class="budget-total">
+          <div><dt>整批可用源词元</dt><dd id="budget-total"></dd></div>
+          <div class="batch-baseline"><dt>原文答案 F1</dt><dd id="batch-baseline"></dd></div>
+        </dl>
+      </div>
+
+      <section class="batch-results" aria-labelledby="batch-heading">
+        <header class="section-heading">
+          <h3 id="batch-heading">同预算下的结果</h3>
+          <p id="batch-verdict" aria-live="polite"></p>
+        </header>
+        <table class="comparison">
+          <thead><tr><th scope="col">调度策略</th><th scope="col">二次阅读题数</th><th scope="col">已用源词元</th><th scope="col">答案 F1</th></tr></thead>
+          <tbody id="batch-rows"></tbody>
+        </table>
+      </section>
+    </section>
+
+    <footer class="source-line">
+      <span>数据集 XHotpotQA V1.1（审核版）</span>
+      <span>阅读器 Mistral-7B-Instruct-v0.3</span>
+    </footer>
+  </main>
+  <div id="click-halo" class="click-halo" aria-hidden="true"></div>
+  <div id="tour-pointer" class="tour-pointer" aria-hidden="true" hidden></div>
+  <!-- DEMO_DATA -->
+  <!-- DEMO_SCRIPT -->
+</body>
+</html>

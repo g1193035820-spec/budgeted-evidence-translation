@@ -1,0 +1,1206 @@
+{
+ "llm_answer_en": {
+  "5ab5cedf554299488d4d9a34": {
+   "pred_answer": "110-160",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"110-160\", \"support\": [\"p00.0\"]}"
+  },
+  "5ab2342a5542993be8fa98c3": {
+   "pred_answer": "520",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"520\", \"support\": [\"p09.1\"]}"
+  },
+  "5a70f6425542994082a3e44c": {
+   "pred_answer": "Chevrolet Silverado",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Chevrolet Silverado\", \"support\": [\"p06.2\", \"p07.1\"]}"
+  },
+  "5a7d3470554299452d57bb56": {
+   "pred_answer": "Compliance (Movie)",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Compliance (Movie)\", \"support\": [\"p00.0\", \"p00.1\", \"p00.2\"]}"
+  },
+  "5ab34a76554299233954ff3f": {
+   "pred_answer": "Adelaide Miethke",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Adelaide Miethke\", \"support\": [\"p06.0\"]}"
+  },
+  "5adf98215542993344016d19": {
+   "pred_answer": "No, you cannot find the 'Lepiota' mushroom described by Elsie Maud Wakefield in Kew Gardens.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"No, you cannot find the 'Lepiota' mushroom described by Elsie Maud Wakefield in Kew Gardens.\", \"support\": [\"p06.0\", \"p06.1\", \"p06.2\"]}"
+  },
+  "5a81d6cd55429903bc27b9e0": {
+   "pred_answer": "South Park দ্বারা তৈরি করা হয়েছে",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"South Park দ্বারা তৈরি করা হয়েছে\", \"support\": [\"p04.0\", \"p04.1\", \"p05.0\", \"p05.1\", \"p05.2\"]}"
+  },
+  "5a83a532554299334474606f": {
+   "pred_answer": "Peterhouse, Cambridge",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Peterhouse, Cambridge\", \"support\": [\"p08.0\", \"p07.0\", \"p07.1\"]}"
+  },
+  "5a8a647b55429930ff3c0dc1": {
+   "pred_answer": "{\"answer\": \"টাইপ 90 ট্যাঙ্ক জাপানের গ্রাউন্ড সেলফ ডিফেন্স ফোর্সের ৩৩০ টি প্রজন্ম হয়ে��",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"টাইপ 90 ট্যাঙ্ক জাপানের গ্রাউন্ড সেলফ ডিফেন্স ফোর্সের ৩৩০ টি প্রজন্ম হয়ে��"
+  },
+  "5abcef9e55429959677d6b52": {
+   "pred_answer": "Eastbourne Town F.C. is currently a member of the English football league Carlsberg, which is the current main sponsor of the Southern Combination Premier Division.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Eastbourne Town F.C. is currently a member of the English football league Carlsberg, which is the current main sponsor of the Southern Combination Premier Division.\", \"support\": [\"p00.3\", \"p02.3\", \"p03.1\"]}"
+  },
+  "5a7eb8f655429934daa2fc50": {
+   "pred_answer": "Tony McCaig",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Tony McCaig\", \"support\": [\"p03.2\"]}"
+  },
+  "5abccda855429965836004a4": {
+   "pred_answer": "12:00 Uhr (Eastern)",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"12:00 Uhr (Eastern)\", \"support\": [\"p08.1\"]}"
+  },
+  "5adf37955542993a75d2642e": {
+   "pred_answer": "2012",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2012\", \"support\": [\"p09.1\", \"p09.3\"]}"
+  },
+  "5a88bd1d554299206df2b357": {
+   "pred_answer": "Diese Figur debütierte in der 6. Staffel, 5. Folge.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Diese Figur debütierte in der 6. Staffel, 5. Folge.\", \"support\": [\"p02.2\", \"p02.3\"]}"
+  },
+  "5a81df7d55429926c1cdadaa": {
+   "pred_answer": "UEFA Champions League",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"UEFA Champions League\", \"support\": [\"p00.0\", \"p02.1\", \"p03.1\"]}"
+  },
+  "5ab480715542991751b4d798": {
+   "pred_answer": "1941",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1941\", \"support\": [\"p00.0\"]}"
+  },
+  "5ac434ed554299204fd21f09": {
+   "pred_answer": "2016",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2016\", \"support\": [\"p09.1\", \"p09.2\"]}"
+  },
+  "5a7f650755429969796c1a2c": {
+   "pred_answer": "Ildebrando Pizzetti, Gian Francesco Malipiero",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Ildebrando Pizzetti, Gian Francesco Malipiero\", \"support\": [\"p06.1\", \"p06.3\"]}"
+  },
+  "5ae5faf555429929b0807a4c": {
+   "pred_answer": "{\"answer\": \"Ποιο είδος πολιτικού κόμματος που συνδύασε συντηρητικές πολιτικές με φιλελεύθερες θέσεις ήτα",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"Ποιο είδος πολιτικού κόμματος που συνδύασε συντηρητικές πολιτικές με φιλελεύθερες θέσεις ήτα"
+  },
+  "5ab8750255429934fafe6dd1": {
+   "pred_answer": "Γκλεν Έκο",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Γκλεν Έκο\", \"support\": [\"p03.1\"]}"
+  },
+  "5ab234c65542993be8fa98c6": {
+   "pred_answer": "Luca Guadagnino",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Luca Guadagnino\", \"support\": [\"p09.1\"]}"
+  },
+  "5abb7d8b5542996cc5e4a006": {
+   "pred_answer": "Dan Balan co-wrote the song from T.I.'s 'No Mercy' album",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Dan Balan co-wrote the song from T.I.'s 'No Mercy' album\", \"support\": [\"p07.0\", \"p07.1\", \"p03.1\"]}"
+  },
+  "5a7a51b95542990783324f0f": {
+   "pred_answer": "Liam Cunningham",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Liam Cunningham\", \"support\": [\"p03.1\"]}"
+  },
+  "5a7b88b45542997c3ec97201": {
+   "pred_answer": "Terrence Jones",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Terrence Jones\", \"support\": [\"p00.3\", \"p03.1\"]}"
+  },
+  "5a7a94f155429941d65f26ca": {
+   "pred_answer": "1000 feet",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1000 feet\", \"support\": [\"p03.1\"]}"
+  },
+  "5a71214d5542994082a3e5b9": {
+   "pred_answer": "Los Angeles Dance Theatre",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Los Angeles Dance Theatre\", \"support\": [\"p06.0\", \"p06.1\", \"p06.4\", \"p07.0\", \"p07.1\"]}"
+  },
+  "5adce3265542992c1e3a2466": {
+   "pred_answer": "La primera producción del Teatro Noruego fue 'Den Bergenske Hovedgardshus' (p00.2)",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"La primera producción del Teatro Noruego fue 'Den Bergenske Hovedgardshus' (p00.2)\", \"support\": [\"p00.2\"]}"
+  },
+  "5a7d2aa05542995f4f40221f": {
+   "pred_answer": "UFC 50",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"UFC 50\", \"support\": [\"p07.0\", \"p06.1\", \"p07.1\"]}"
+  },
+  "5ae7ea695542994a481bbe17": {
+   "pred_answer": "El peor viaje del mundo es una memoria escrita por Apsley Cherry-Garrard",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"El peor viaje del mundo es una memoria escrita por Apsley Cherry-Garrard\", \"support\": [\"p01.1\", \"p02.0\"]}"
+  },
+  "5a87b2fc5542996e4f3088d0": {
+   "pred_answer": "El libro que inspiró el nombre del CD/DVD 'Aqui no Fim de Todas as Coisas' es 'O Senhor dos Anéis: O Retorno do Rei'.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"El libro que inspiró el nombre del CD/DVD 'Aqui no Fim de Todas as Coisas' es 'O Senhor dos Anéis: O Retorno do Rei'.\", \"support\": [\"p02.0\", \"p02.2\"]}"
+  },
+  "5abeb3525542993fe9a41d03": {
+   "pred_answer": "University of Chicago",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"University of Chicago\", \"support\": [\"p03.1\"]}"
+  },
+  "5ae61e7555429929b0807adf": {
+   "pred_answer": "Renzo Gracie",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Renzo Gracie\", \"support\": [\"p03.1\"]}"
+  },
+  "5a85fb085542994775f606de": {
+   "pred_answer": "Creator",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Creator\", \"support\": [\"p06.0\", \"p03.1\"]}"
+  },
+  "5ab488bc5542990594ba9c55": {
+   "pred_answer": "Insomniac Events",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Insomniac Events\", \"support\": [\"p00.2\", \"p01.2\", \"p05.0\", \"p05.1\", \"p05.4\", \"p08.0\"]}"
+  },
+  "5ab55455554299488d4d993b": {
+   "pred_answer": "بلندترین قله در پارک ملی استیمسون دومین قله بوده و به اسم مونت استیمسون است.",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"بلندترین قله در پارک ملی استیمسون دومین قله بوده و به اسم مونت استیمسون است.\", \"support\": [\"p04.0\", \"p04.1\", \""
+  },
+  "5ae2075f5542994d89d5b315": {
+   "pred_answer": "Le personnage de Gary Cole est basé sur son rôle d'acteur.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Le personnage de Gary Cole est basé sur son rôle d'acteur.\", \"support\": [\"p07.2\"]}"
+  },
+  "5ac2c338554299657fa29039": {
+   "pred_answer": "La réponse n'est pas fournie dans les passages fournis.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"La réponse n'est pas fournie dans les passages fournis.\", \"support\": [\"p07.0\", \"p07.4\"]}"
+  },
+  "5adf74075542992d7e9f937c": {
+   "pred_answer": "L'armée belge",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"L'armée belge\", \"support\": [\"p04.1\"]}"
+  },
+  "5abd8ac25542993062266cc2": {
+   "pred_answer": "1958",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1958\", \"support\": [\"p07.1\"]}"
+  },
+  "5a7787b655429949eeb29ed3": {
+   "pred_answer": "Les Histoires",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Les Histoires\", \"support\": [\"p02.3\", \"p06.1\"]}"
+  },
+  "5a8545ba5542997b5ce3ffdd": {
+   "pred_answer": "फॉल्ट ट्री अनल्य्सिस (FTA) का उपयोग होता है",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"फॉल्ट ट्री अनल्य्सिस (FTA) का उपयोग होता है\", \"support\": [\"p01.0\", \"p01.2\"]}"
+  },
+  "5a8b6f9a5542995d1e6f138f": {
+   "pred_answer": "Splash! के मेज़बान ने रजत ओलंपिक पदक जीता",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Splash! के मेज़बान ने रजत ओलंपिक पदक जीता\", \"support\": [\"p01.2\"]}"
+  },
+  "5ae663b05542992ae0d16316": {
+   "pred_answer": "Ek line par Melbourne mein sthaan hai",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Ek line par Melbourne mein sthaan hai\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5a729cc25542991f9a20c532": {
+   "pred_answer": "Susan Choi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Susan Choi\", \"support\": [\"p03.1\"]}"
+  },
+  "5a78e86f55429974737f78fb": {
+   "pred_answer": "{\"answer\": \"कालेंडर के रूप में जापान में अद्वितीय कैलेंडर प्रणाली महत्व पाने वाली है कि यह जापान के पहले",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"कालेंडर के रूप में जापान में अद्वितीय कैलेंडर प्रणाली महत्व पाने वाली है कि यह जापान के पहले"
+  },
+  "5a8aeadc55429950cd6afbe0": {
+   "pred_answer": "28 Januari 2010",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"28 Januari 2010\", \"support\": [\"p04.1\"]}"
+  },
+  "5ac4f2235542996feb3fe995": {
+   "pred_answer": "Clizel",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Clizel\", \"support\": [\"p02.0\", \"p03.2\"]}"
+  },
+  "5a860d09554299211dda2a53": {
+   "pred_answer": "1000 Elm Street, Manchester",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1000 Elm Street, Manchester\", \"support\": [\"p07.0\", \"p07.1\"]}"
+  },
+  "5a80aeff5542996402f6a5eb": {
+   "pred_answer": "Ivory Lee Brown was never nominated for the Heisman Trophy.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Ivory Lee Brown was never nominated for the Heisman Trophy.\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5a7cad635542996dd594b97f": {
+   "pred_answer": "Tarryl Lynn Clark",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Tarryl Lynn Clark\", \"support\": [\"p00.1\", \"p00.0\"]}"
+  },
+  "5a907d1855429933b8a2052a": {
+   "pred_answer": "A&M Records",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"A&M Records\", \"support\": [\"p01.2\"]}"
+  },
+  "5a88f9555542995153361214": {
+   "pred_answer": "1974",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1974\", \"support\": [\"p00.0\", \"p00.1\", \"p00.2\", \"p00.3\"]}"
+  },
+  "5a8bc29a5542995d1e6f1446": {
+   "pred_answer": "La canzone Quiet in Heaven/Song of Liberty è stata registrata nel 1982.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"La canzone Quiet in Heaven/Song of Liberty è stata registrata nel 1982.\", \"support\": [\"p01.2\"]}"
+  },
+  "5a7fa97d5542994857a767a9": {
+   "pred_answer": "Rick Ross",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Rick Ross\", \"support\": [\"p06.0\", \"p06.3\"]}"
+  },
+  "5a81937e5542995ce29dcc08": {
+   "pred_answer": "Nick Spano",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Nick Spano\", \"support\": [\"p00.1\", \"p03.1\"]}"
+  },
+  "5ac2ae4155429921a00ab030": {
+   "pred_answer": "Pru Goward",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pru Goward\", \"support\": [\"p02.3\", \"p08.1\"]}"
+  },
+  "5a83c9e45542992ef85e2361": {
+   "pred_answer": "ブラック・コメディ・サティア",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"ブラック・コメディ・サティア\", \"support\": [\"p05.0\", \"p03.1\"]}"
+  },
+  "5a90991d5542990a9849366b": {
+   "pred_answer": "Federal Correctional Institution, Terre Haute",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Federal Correctional Institution, Terre Haute\", \"support\": [\"p05.0\", \"p06.0\"]}"
+  },
+  "5ae75a5a5542991bbc9761f3": {
+   "pred_answer": "Raabta",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Raabta\", \"support\": [\"p03.2\"]}"
+  },
+  "5a8b86645542997f31a41d62": {
+   "pred_answer": "1972年6月24日",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1972年6月24日\", \"support\": [\"p01.0\"]}"
+  },
+  "5ae238375542994d89d5b39a": {
+   "pred_answer": "Logan Leaveman",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Logan Leaveman\", \"support\": [\"p04.1\"]}"
+  },
+  "5ae12f16554299422ee9961f": {
+   "pred_answer": "Christian Sønderby Jepsen",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Christian Sønderby Jepsen\", \"support\": [\"p02.0\", \"p02.2\", \"p03.1\"]}"
+  },
+  "5a84fd085542994c784ddaba": {
+   "pred_answer": "Yes, Supersuckers",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Yes, Supersuckers\", \"support\": [\"p07.1\", \"p08.0\"]}"
+  },
+  "5ae849cc5542997ec2727798": {
+   "pred_answer": "아니요, 그라베레트 강은 호수가 아닙니다.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"아니요, 그라베레트 강은 호수가 아닙니다.\", \"support\": [\"p08.0\"]}"
+  },
+  "5a8a495055429930ff3c0d6a": {
+   "pred_answer": "Olympia Brewing Company",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Olympia Brewing Company\", \"support\": [\"p02.0\", \"p02.2\"]}"
+  },
+  "5abdd8d95542991f6610606a": {
+   "pred_answer": "23",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"23\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5a808f3f5542992097ad2ffd": {
+   "pred_answer": "CSX Transportation",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"CSX Transportation\", \"support\": [\"p08.1\"]}"
+  },
+  "5a71299e5542994082a3e5fe": {
+   "pred_answer": "Drisheen is een Iers bloedworstproduct",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Drisheen is een Iers bloedworstproduct\", \"support\": [\"p01.0\", \"p01.2\"]}"
+  },
+  "5ab66a3555429954757d3290": {
+   "pred_answer": "Nederlands",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Nederlands\", \"support\": [\"p00.0\", \"p05.0\"]}"
+  },
+  "5ac17c865542994ab5c67d6a": {
+   "pred_answer": "Antony Cotton is not mentioned to have lost a dance competition.",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"Antony Cotton is not mentioned to have lost a dance competition.\", \"support\": [\"p00.0\", \"p00.1\", \"p03.0\", \"p03.1\", \"p03.2\", \"p03.3\", \"p03.4\", \"p03.5\", \"p03.6\", \"p03.7\", \"p03."
+  },
+  "5a89e92c5542993b751ca9af": {
+   "pred_answer": "Rome",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Rome\", \"support\": [\"p05.1\"]}"
+  },
+  "5a8d0d7b55429941ae14df79": {
+   "pred_answer": "5124 pokoje",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"5124 pokoje\", \"support\": [\"p03.1\", \"p07.1\"]}"
+  },
+  "5ac531ea5542994611c8b419": {
+   "pred_answer": "Kerchem Ayacksu FC",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Kerchem Ayacksu FC\", \"support\": [\"p01.0\", \"p03.1\"]}"
+  },
+  "5ab3abe9554299753aec597e": {
+   "pred_answer": "Virginia Tech",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Virginia Tech\", \"support\": [\"p08.1\"]}"
+  },
+  "5ac413ca5542997ea680c9e9": {
+   "pred_answer": "Washington metropolitan area",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Washington metropolitan area\", \"support\": [\"p05.1\"]}"
+  },
+  "5ae554ce55429960a22e02b7": {
+   "pred_answer": "Lari White",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Lari White\", \"support\": [\"p06.1\", \"p07.0\"]}"
+  },
+  "5abd44d955429933744ab760": {
+   "pred_answer": "Hains Point",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Hains Point\", \"support\": [\"p03.0\", \"p03.1\"]}"
+  },
+  "5a7fd1515542992e7d278db1": {
+   "pred_answer": "North East Lincolnshire",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"North East Lincolnshire\", \"support\": [\"p04.0\", \"p06.2\"]}"
+  },
+  "5ae644c55542992663a4f27e": {
+   "pred_answer": "1881",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1881\", \"support\": [\"p07.1\"]}"
+  },
+  "5a80956e5542996402f6a579": {
+   "pred_answer": "Caligula",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Caligula\", \"support\": [\"p03.0\", \"p03.1\", \"p06.0\", \"p06.1\"]}"
+  },
+  "5abaee845542996606241696": {
+   "pred_answer": "Maryland",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Maryland\", \"support\": [\"p09.0\"]}"
+  },
+  "5a70ff335542994082a3e49c": {
+   "pred_answer": "Рани Мукерджи",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Рани Мукерджи\", \"support\": [\"p01.1\", \"p03.3\"]}"
+  },
+  "5a7c988755429935c91b524d": {
+   "pred_answer": "Henry Fielding",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Henry Fielding\", \"support\": [\"p07.0\", \"p05.0\"]}"
+  },
+  "5ab926bc554299131ca42285": {
+   "pred_answer": "Роман Гонсалес стал первым боксером, сделавшим историю, победив в четырех весовых категориях.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Роман Гонсалес стал первым боксером, сделавшим историю, победив в четырех весовых категориях.\", \"support\": [\"p06.1\", \"p06.2\"]}"
+  },
+  "5a85f5115542991dd0999ed9": {
+   "pred_answer": "Корабли назывались MS Kronprins Harald",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Корабли назывались MS Kronprins Harald\", \"support\": [\"p00.0\", \"p03.0\"]}"
+  },
+  "5a78d06355429974737f78b4": {
+   "pred_answer": "ArsenalFanTV",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"ArsenalFanTV\", \"support\": [\"p06.1\", \"p03.1\"]}"
+  },
+  "5a83155c55429954d2e2ec0e": {
+   "pred_answer": "Kommersiella radiostationer",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Kommersiella radiostationer\", \"support\": [\"p03.1\"]}"
+  },
+  "5aba7cb455429901930fa7eb": {
+   "pred_answer": "National Aviation Hall of Fame",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"National Aviation Hall of Fame\", \"support\": [\"p00.2\", \"p00.0\"]}"
+  },
+  "5a7db62d5542997cc2c4747c": {
+   "pred_answer": "Friburgo de Brisgovia",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Friburgo de Brisgovia\", \"support\": [\"p04.0\"]}"
+  },
+  "5ab28a87554299449642c8ec": {
+   "pred_answer": "The expansion of the 2008 newspaper article 'Is Google Making Us Stupid?' was a finalist for the Pulitzer Prize.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"The expansion of the 2008 newspaper article 'Is Google Making Us Stupid?' was a finalist for the Pulitzer Prize.\", \"support\": [\"p04.0\", \"p04.4\"]}"
+  },
+  "5a8cc08455429941ae14deea": {
+   "pred_answer": "Brianne Corrigan",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Brianne Corrigan\", \"support\": [\"p00.0\", \"p09.1\"]}"
+  },
+  "5a8333115542993344745feb": {
+   "pred_answer": "Helena ni kipi cha kuwa kwa kaunti ambayo makao makuu ya kaunti ni Helena-West Helena",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Helena ni kipi cha kuwa kwa kaunti ambayo makao makuu ya kaunti ni Helena-West Helena\", \"support\": [\"p07.0\", \"p07.1\"]}"
+  },
+  "5a88c4175542997e5c09a6ae": {
+   "pred_answer": "Big Ben",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Big Ben\", \"support\": [\"p03.0\", \"p04.6\"]}"
+  },
+  "5a7768cb5542993569682d88": {
+   "pred_answer": "Shri",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Shri\", \"support\": [\"p09.0\", \"p03.1\"]}"
+  },
+  "5ae628f55542995703ce8b32": {
+   "pred_answer": "Antonio Vivaldi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Antonio Vivaldi\", \"support\": [\"p01.0\", \"p06.2\"]}"
+  },
+  "5ae6069c55429929b0807a67": {
+   "pred_answer": "Coca-Cola FEMSA",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Coca-Cola FEMSA\", \"support\": [\"p03.0\", \"p05.0\"]}"
+  },
+  "5ac4f8705542995c82c4ad8d": {
+   "pred_answer": "Konzentrationslager Herzogenbusch",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Konzentrationslager Herzogenbusch\", \"support\": [\"p03.0\", \"p03.1\"]}"
+  },
+  "5a85b2ac5542991dd0999e90": {
+   "pred_answer": "Lamar Hunt",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Lamar Hunt\", \"support\": [\"p03.1\"]}"
+  },
+  "5adebea1554299728e26c7b6": {
+   "pred_answer": "Muz-TV ถูกเปิดตัวโดย Sergey Lisovskiy",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Muz-TV ถูกเปิดตัวโดย Sergey Lisovskiy\", \"support\": [\"p00.2\"]}"
+  },
+  "5ab91799554299753720f6ea": {
+   "pred_answer": "21 กรกฎาคม 2015",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"21 กรกฎาคม 2015\", \"support\": [\"p05.1\", \"p05.2\"]}"
+  },
+  "5a7730015542994aec3b7210": {
+   "pred_answer": "Robocalypse'ın yaratıcıları tarafından yazılan ve Bikini Bottom'da geçen TV dizisi 'SpongeBob SquarePants'tir.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Robocalypse'ın yaratıcıları tarafından yazılan ve Bikini Bottom'da geçen TV dizisi 'SpongeBob SquarePants'tir.\", \"support\": [\"p03.1\", \"p05.2\"]}"
+  },
+  "5a7cff5755429907fabef09d": {
+   "pred_answer": "Lord Cottesloe",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Lord Cottesloe\", \"support\": [\"p00.0\", \"p00.3\", \"p00.4\", \"p00.5\"]}"
+  },
+  "5ac5188255429924173fb5a3": {
+   "pred_answer": "3000",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"3000\", \"support\": [\"p03.1\"]}"
+  },
+  "5ae347fb5542992e3233c368": {
+   "pred_answer": "Chuck Schumer",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Chuck Schumer\", \"support\": [\"p05.0\", \"p05.1\"]}"
+  },
+  "5ac01bb8554299012d1db5a6": {
+   "pred_answer": "Don S. Davis",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Don S. Davis\", \"support\": [\"p00.0\", \"p01.2\"]}"
+  },
+  "5a8f53ad5542992414482a50": {
+   "pred_answer": "6 مارچ 1915",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"6 مارچ 1915\", \"support\": [\"p00.1\", \"p00\", \"p00.0\"]}"
+  },
+  "5a7b55375542995eb53be91f": {
+   "pred_answer": "Dominique Wilkins کے بعد, Joe Johnson لے گئے",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Dominique Wilkins کے بعد, Joe Johnson لے گئے\", \"support\": [\"p00.2\", \"p03.2\"]}"
+  },
+  "5a903b7255429933b8a204ae": {
+   "pred_answer": "Mary Harron",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Mary Harron\", \"support\": [\"p05.0\", \"p07.0\", \"p07.1\"]}"
+  },
+  "5a7f40de5542992e7d278cc8": {
+   "pred_answer": "Carrie Fisher",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Carrie Fisher\", \"support\": [\"p01.2\", \"p09.0\", \"p09.1\"]}"
+  },
+  "5a7fb7985542994857a767d2": {
+   "pred_answer": "Pablo Campodónico",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pablo Campodónico\", \"support\": [\"p00.2\", \"p01.0\"]}"
+  },
+  "5ae358c05542990afbd1e10f": {
+   "pred_answer": "Chúng tính đã xác định rằng 13 người đã bị thiệt mạng trong vụ việc này.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Chúng tính đã xác định rằng 13 người đã bị thiệt mạng trong vụ việc này.\", \"support\": [\"p07.1\", \"p07.2\"]}"
+  },
+  "5ab7f78f5542991d322237e6": {
+   "pred_answer": "Komedi Gold (TV series)",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Komedi Gold (TV series)\", \"support\": [\"p06.0\", \"p06.2\"]}"
+  },
+  "5ae55d1e55429960a22e02cb": {
+   "pred_answer": "Năm 1909",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Năm 1909\", \"support\": [\"p02.0\", \"p03.1\"]}"
+  },
+  "5abe79c755429976d4830b2a": {
+   "pred_answer": "1501",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1501\", \"support\": [\"p06.0\"]}"
+  },
+  "5a88a35c554299206df2b316": {
+   "pred_answer": "Gibraltar",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Gibraltar\", \"support\": [\"p00.0\", \"p01.2\", \"p01.4\"]}"
+  },
+  "5a89d36e554299515336132a": {
+   "pred_answer": "Franc Roddam",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Franc Roddam\", \"support\": [\"p03.1\"]}"
+  },
+  "5a8782f25542996e4f308818": {
+   "pred_answer": "41",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"41\", \"support\": [\"p03.1\"]}"
+  },
+  "5abc8d00554299700f9d78fd": {
+   "pred_answer": "848 公里",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"848 公里\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5abbdf8055429931dba145bb": {
+   "pred_answer": "Madison Lintz",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Madison Lintz\", \"support\": [\"p03.1\"]}"
+  },
+  "5ab31adc554299233954ff0a": {
+   "pred_answer": "2.3 million pesos",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2.3 million pesos\", \"support\": [\"p04.2\"]}"
+  }
+ },
+ "llm_answer_q": {
+  "5ab5cedf554299488d4d9a34": {
+   "pred_answer": "110-160 رقيق",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"110-160 رقيق\", \"support\": [\"p00.0\", \"p00.1\"]}"
+  },
+  "5ab2342a5542993be8fa98c3": {
+   "pred_answer": "520",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"520\", \"support\": [\"p09.1\"]}"
+  },
+  "5a70f6425542994082a3e44c": {
+   "pred_answer": "Chevrolet Silverado",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Chevrolet Silverado\", \"support\": [\"p07.1\", \"p07.2\"]}"
+  },
+  "5a7d3470554299452d57bb56": {
+   "pred_answer": "كون compliance",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"كون compliance\", \"support\": [\"p00.0\", \"p00.1\", \"p00.2\"]}"
+  },
+  "5ab34a76554299233954ff3f": {
+   "pred_answer": "Adelaide Miethick",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Adelaide Miethick\", \"support\": [\"p06.0\"]}"
+  },
+  "5adf98215542993344016d19": {
+   "pred_answer": "Yes, you can find the 'Lepiota' mushroom described by Elsie Maud Wakefield in Kew Gardens.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Yes, you can find the 'Lepiota' mushroom described by Elsie Maud Wakefield in Kew Gardens.\", \"support\": [\"p09.2\"]}"
+  },
+  "5a81d6cd55429903bc27b9e0": {
+   "pred_answer": "Cartman Finds Love একটি সাওভট পার্ক এপিসোড হয়েছে",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Cartman Finds Love একটি সাওভট পার্ক এপিসোড হয়েছে\", \"support\": [\"p03.1\"]}"
+  },
+  "5a83a532554299334474606f": {
+   "pred_answer": "Peterhouse, Cambridge",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Peterhouse, Cambridge\", \"support\": [\"p07.0\", \"p08.1\"]}"
+  },
+  "5a8a647b55429930ff3c0dc1": {
+   "pred_answer": "Type 90 tank, produced by Mitsubishi Heavy Industries, is the third generation main battle tank of Japan Self-Defense Forces, replacing all the Type 61 and Type 74 tanks.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Type 90 tank, produced by Mitsubishi Heavy Industries, is the third generation main battle tank of Japan Self-Defense Forces, replacing all the Type 61 and Type 74 tanks.\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5abcef9e55429959677d6b52": {
+   "pred_answer": "Luton Town FC",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Luton Town FC\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5a7eb8f655429934daa2fc50": {
+   "pred_answer": "Tony McCoy",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Tony McCoy\", \"support\": [\"p03.2\"]}"
+  },
+  "5abccda855429965836004a4": {
+   "pred_answer": "12:00 Uhr (Eastern)",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"12:00 Uhr (Eastern)\", \"support\": [\"p08.1\"]}"
+  },
+  "5adf37955542993a75d2642e": {
+   "pred_answer": "2012",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2012\", \"support\": [\"p09.1\", \"p09.3\"]}"
+  },
+  "5a88bd1d554299206df2b357": {
+   "pred_answer": "Diese Figur debütierte in der 6. Staffel, 5. Folge.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Diese Figur debütierte in der 6. Staffel, 5. Folge.\", \"support\": [\"p02.2\", \"p02.3\"]}"
+  },
+  "5a81df7d55429926c1cdadaa": {
+   "pred_answer": "UEFA Champions League",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"UEFA Champions League\", \"support\": [\"p00.0\", \"p02.1\", \"p03.1\"]}"
+  },
+  "5ab480715542991751b4d798": {
+   "pred_answer": "1940",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1940\", \"support\": [\"p04.1\"]}"
+  },
+  "5ac434ed554299204fd21f09": {
+   "pred_answer": "2016",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2016\", \"support\": [\"p09.1\"]}"
+  },
+  "5a7f650755429969796c1a2c": {
+   "pred_answer": "Karlheinz Stockhausen, Luigi Nono, Krzysztof Penderecki, and Georg Solti have been represented by ESZ from the 1950s.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Karlheinz Stockhausen, Luigi Nono, Krzysztof Penderecki, and Georg Solti have been represented by ESZ from the 1950s.\", \"support\": [\"p06.2\", \"p06.3\"]}"
+  },
+  "5ae5faf555429929b0807a4c": {
+   "pred_answer": "{\"answer\": \"Ποιο είδος πολιτικού κόμματος που συνδύασε συντηρητικές πολιτικές με φιλελεύθερες θέσεις ήτα",
+   "parse_ok": false,
+   "raw": "{\"answer\": \"Ποιο είδος πολιτικού κόμματος που συνδύασε συντηρητικές πολιτικές με φιλελεύθερες θέσεις ήτα"
+  },
+  "5ab8750255429934fafe6dd1": {
+   "pred_answer": "Γκλεν Έκο",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Γκλεν Έκο\", \"support\": [\"p03.2\"]}"
+  },
+  "5ab234c65542993be8fa98c6": {
+   "pred_answer": "Luca Guadagnino",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Luca Guadagnino\", \"support\": [\"p09.1\"]}"
+  },
+  "5abb7d8b5542996cc5e4a006": {
+   "pred_answer": "Dan Balan co-wrote the song from T.I.'s 'No Mercy' album",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Dan Balan co-wrote the song from T.I.'s 'No Mercy' album\", \"support\": [\"p07.0\", \"p07.1\", \"p03.1\"]}"
+  },
+  "5a7a51b95542990783324f0f": {
+   "pred_answer": "Liam Cunningham",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Liam Cunningham\", \"support\": [\"p03.1\"]}"
+  },
+  "5a7b88b45542997c3ec97201": {
+   "pred_answer": "Terrence Jones",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Terrence Jones\", \"support\": [\"p00.3\", \"p03.1\"]}"
+  },
+  "5a7a94f155429941d65f26ca": {
+   "pred_answer": "1000 feet",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1000 feet\", \"support\": [\"p03.1\"]}"
+  },
+  "5a71214d5542994082a3e5b9": {
+   "pred_answer": "Teatro de Danza de Los Ángeles",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Teatro de Danza de Los Ángeles\", \"support\": [\"p06.0\", \"p06.4\"]}"
+  },
+  "5adce3265542992c1e3a2466": {
+   "pred_answer": "La primera producción del Teatro Noruego fue 'Den Bergenske Hovedgard' (p00.2)",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"La primera producción del Teatro Noruego fue 'Den Bergenske Hovedgard' (p00.2)\", \"support\": [\"p00.2\"]}"
+  },
+  "5a7d2aa05542995f4f40221f": {
+   "pred_answer": "UFC 50",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"UFC 50\", \"support\": [\"p07.0\", \"p06.1\", \"p07.1\"]}"
+  },
+  "5ae7ea695542994a481bbe17": {
+   "pred_answer": "El peor viaje del mundo es una memoria escrita por Apsley Cherry-Garrard",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"El peor viaje del mundo es una memoria escrita por Apsley Cherry-Garrard\", \"support\": [\"p01.1\", \"p02.0\", \"p02.1\"]}"
+  },
+  "5a87b2fc5542996e4f3088d0": {
+   "pred_answer": "El libro que inspiró el nombre del CD/DVD 'Aqui no Fim de Todas as Coisas' fue escrito por The Number Twelve Looks Like You.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"El libro que inspiró el nombre del CD/DVD 'Aqui no Fim de Todas as Coisas' fue escrito por The Number Twelve Looks Like You.\", \"support\": [\"p02.0\", \"p02.2\"]}"
+  },
+  "5abeb3525542993fe9a41d03": {
+   "pred_answer": "University of Vienna",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"University of Vienna\", \"support\": [\"p03.1\"]}"
+  },
+  "5ae61e7555429929b0807adf": {
+   "pred_answer": "Ultimate Fighting Championship",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Ultimate Fighting Championship\", \"support\": [\"p00.4\", \"p07.3\"]}"
+  },
+  "5a85fb085542994775f606de": {
+   "pred_answer": "Innerspace",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Innerspace\", \"support\": [\"p03.1\", \"p03.3\"]}"
+  },
+  "5ab488bc5542990594ba9c55": {
+   "pred_answer": "Insomniac Events",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Insomniac Events\", \"support\": [\"p01.0\", \"p05.0\", \"p08.0\"]}"
+  },
+  "5ab55455554299488d4d993b": {
+   "pred_answer": "پارک ملی گلسری",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"پارک ملی گلسری\", \"support\": [\"p06.1\", \"p04.1\", \"p06.3\"]}"
+  },
+  "5ae2075f5542994d89d5b315": {
+   "pred_answer": "Le personnage de Gary Cole est basé sur sa carrière de acteur.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Le personnage de Gary Cole est basé sur sa carrière de acteur.\", \"support\": [\"p07.0\", \"p07.1\", \"p07.2\", \"p07.3\"]}"
+  },
+  "5ac2c338554299657fa29039": {
+   "pred_answer": "L'information sur le nombre de personnel de la Marine ayant des transports d'attaque de classe Gilliam n'est pas fournie dans les passages fournis.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"L'information sur le nombre de personnel de la Marine ayant des transports d'attaque de classe Gilliam n'est pas fournie dans les passages fournis.\", \"support\": [\"p00.0\", \"p00.2\", \"p00.3\", \"p00.4\"]}"
+  },
+  "5adf74075542992d7e9f937c": {
+   "pred_answer": "L'armée des États-Unis",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"L'armée des États-Unis\", \"support\": [\"p04.1\"]}"
+  },
+  "5abd8ac25542993062266cc2": {
+   "pred_answer": "1958",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1958\", \"support\": [\"p07.1\"]}"
+  },
+  "5a7787b655429949eeb29ed3": {
+   "pred_answer": "Les Histoires (The Hand of Thrawn)",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Les Histoires (The Hand of Thrawn)\", \"support\": [\"p02.3\", \"p04.0\"]}"
+  },
+  "5a8545ba5542997b5ce3ffdd": {
+   "pred_answer": "फलन को एक समानता अपरिमित श्रृंखला के रूप में दर्शाने का एक तरीका है",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"फलन को एक समानता अपरिमित श्रृंखला के रूप में दर्शाने का एक तरीका है\", \"support\": [\"p06.0\", \"p07.6\"]}"
+  },
+  "5a8b6f9a5542995d1e6f138f": {
+   "pred_answer": "Splash! के मेज़बान ने रजत ओलंपिक पदक जीता",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Splash! के मेज़बान ने रजत ओलंपिक पदक जीता\", \"support\": [\"p01.2\"]}"
+  },
+  "5ae663b05542992ae0d16316": {
+   "pred_answer": "Ek line par Melbourne ke pichhe Edithvale shahar mein sthan hai",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Ek line par Melbourne ke pichhe Edithvale shahar mein sthan hai\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5a729cc25542991f9a20c532": {
+   "pred_answer": "Susan Choi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Susan Choi\", \"support\": [\"p03.1\"]}"
+  },
+  "5a78e86f55429974737f78fb": {
+   "pred_answer": "यह जापान के पहले सम्राट ने बनाया हुआ कैलेंडर महत्वपूर्ण है",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"यह जापान के पहले सम्राट ने बनाया हुआ कैलेंडर महत्वपूर्ण है\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5a8aeadc55429950cd6afbe0": {
+   "pred_answer": "28 Januari 2010",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"28 Januari 2010\", \"support\": [\"p04.1\"]}"
+  },
+  "5ac4f2235542996feb3fe995": {
+   "pred_answer": "Charmain Carpenter",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Charmain Carpenter\", \"support\": [\"p08.0\", \"p08.1\", \"p00.1\"]}"
+  },
+  "5a860d09554299211dda2a53": {
+   "pred_answer": "1000 Elm Street, Manchester",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1000 Elm Street, Manchester\", \"support\": [\"p07.0\", \"p07.1\"]}"
+  },
+  "5a80aeff5542996402f6a5eb": {
+   "pred_answer": "Ivory Lee Brown tidak diakui dalam pemungutan suara Trofi Heisman",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Ivory Lee Brown tidak diakui dalam pemungutan suara Trofi Heisman\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5a7cad635542996dd594b97f": {
+   "pred_answer": "Tarryl Lynn Clark",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Tarryl Lynn Clark\", \"support\": [\"p00.1\", \"p00.0\"]}"
+  },
+  "5a907d1855429933b8a2052a": {
+   "pred_answer": "A&M Records",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"A&M Records\", \"support\": [\"p01.2\"]}"
+  },
+  "5a88f9555542995153361214": {
+   "pred_answer": "1963",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1963\", \"support\": [\"p01.0\", \"p03.1\"]}"
+  },
+  "5a8bc29a5542995d1e6f1446": {
+   "pred_answer": "La canzone Quiet in Heaven/Song of Liberty è stata registrata prima che i Faith No More cambiassero nome in Faith No More, nel 1982.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"La canzone Quiet in Heaven/Song of Liberty è stata registrata prima che i Faith No More cambiassero nome in Faith No More, nel 1982.\", \"support\": [\"p00.1\", \"p01.2\"]}"
+  },
+  "5a7fa97d5542994857a767a9": {
+   "pred_answer": "Rick Ross",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Rick Ross\", \"support\": [\"p06.0\", \"p06.3\"]}"
+  },
+  "5a81937e5542995ce29dcc08": {
+   "pred_answer": "Nick Spano",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Nick Spano\", \"support\": [\"p03.1\", \"p05.0\"]}"
+  },
+  "5ac2ae4155429921a00ab030": {
+   "pred_answer": "Pru Goward",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pru Goward\", \"support\": [\"p03.1\"]}"
+  },
+  "5a83c9e45542992ef85e2361": {
+   "pred_answer": "ブラックコメディ政治諷刺映画です",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"ブラックコメディ政治諷刺映画です\", \"support\": [\"p05.0\", \"p05.1\", \"p03.1\"]}"
+  },
+  "5a90991d5542990a9849366b": {
+   "pred_answer": "インオンサ州",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"インオンサ州\", \"support\": [\"p06.0\", \"p06.1\"]}"
+  },
+  "5ae75a5a5542991bbc9761f3": {
+   "pred_answer": "Raabta",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Raabta\", \"support\": [\"p03.1\", \"p03.2\"]}"
+  },
+  "5a8b86645542997f31a41d62": {
+   "pred_answer": "1972年6月26日",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1972年6月26日\", \"support\": [\"p01.0\"]}"
+  },
+  "5ae238375542994d89d5b39a": {
+   "pred_answer": "Roger Taylor",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Roger Taylor\", \"support\": [\"p04.1\"]}"
+  },
+  "5ae12f16554299422ee9961f": {
+   "pred_answer": "Peter Mygind",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Peter Mygind\", \"support\": [\"p02.1\", \"p02.3\"]}"
+  },
+  "5a84fd085542994c784ddaba": {
+   "pred_answer": "Yes",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Yes\", \"support\": [\"p00.5\", \"p03.1\"]}"
+  },
+  "5ae849cc5542997ec2727798": {
+   "pred_answer": "그라베레트 강은 미네소타 주와 캐나다의 엄터리오 주 사이에 공유되는 호수의 지류입니다.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"그라베레트 강은 미네소타 주와 캐나다의 엄터리오 주 사이에 공유되는 호수의 지류입니다.\", \"support\": [\"p00.0\", \"p01.0\", \"p01.1\"]}"
+  },
+  "5a8a495055429930ff3c0d6a": {
+   "pred_answer": "Olympia Brewing Company",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Olympia Brewing Company\", \"support\": [\"p04.0\", \"p04.1\", \"p09.1\"]}"
+  },
+  "5abdd8d95542991f6610606a": {
+   "pred_answer": "23",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"23\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5a808f3f5542992097ad2ffd": {
+   "pred_answer": "CSX Transportation",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"CSX Transportation\", \"support\": [\"p08.1\", \"p08.2\"]}"
+  },
+  "5a71299e5542994082a3e5fe": {
+   "pred_answer": "Drisheen is een Iers bloedworstproduct",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Drisheen is een Iers bloedworstproduct\", \"support\": [\"p01.0\", \"p01.2\"]}"
+  },
+  "5ab66a3555429954757d3290": {
+   "pred_answer": "Nederlands",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Nederlands\", \"support\": [\"p00.0\", \"p00.2\"]}"
+  },
+  "5ac17c865542994ab5c67d6a": {
+   "pred_answer": "Antony Cotton",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Antony Cotton\", \"support\": [\"p00.0\", \"p05.1\"]}"
+  },
+  "5a89e92c5542993b751ca9af": {
+   "pred_answer": "Rzym, Włochy",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Rzym, Włochy\", \"support\": [\"p02.0\", \"p04.1\"]}"
+  },
+  "5a8d0d7b55429941ae14df79": {
+   "pred_answer": "2002 pokoi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"2002 pokoi\", \"support\": [\"p05.2\"]}"
+  },
+  "5ac531ea5542994611c8b419": {
+   "pred_answer": "Kerchemu Ayacksu F.C.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Kerchemu Ayacksu F.C.\", \"support\": [\"p08.0\", \"p08.1\", \"p08.2\", \"p08.3\"]}"
+  },
+  "5ab3abe9554299753aec597e": {
+   "pred_answer": "Virginia Tech",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Virginia Tech\", \"support\": [\"p08.1\"]}"
+  },
+  "5ac413ca5542997ea680c9e9": {
+   "pred_answer": "W Waszyngtonie D.C.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"W Waszyngtonie D.C.\", \"support\": [\"p05.1\"]}"
+  },
+  "5ae554ce55429960a22e02b7": {
+   "pred_answer": "Lari White",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Lari White\", \"support\": [\"p06.1\"]}"
+  },
+  "5abd44d955429933744ab760": {
+   "pred_answer": "Hains Point",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Hains Point\", \"support\": [\"p03.0\", \"p03.1\"]}"
+  },
+  "5a7fd1515542992e7d278db1": {
+   "pred_answer": "North East Lincolnshire",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"North East Lincolnshire\", \"support\": [\"p04.0\", \"p06.2\"]}"
+  },
+  "5ae644c55542992663a4f27e": {
+   "pred_answer": "O clube pelo qual Adam Johnson jogou foi formado em 1881, assim como Middlesbrough e Watford.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"O clube pelo qual Adam Johnson jogou foi formado em 1881, assim como Middlesbrough e Watford.\", \"support\": [\"p07.0\", \"p07.1\"]}"
+  },
+  "5a80956e5542996402f6a579": {
+   "pred_answer": "Calígula",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Calígula\", \"support\": [\"p03.0\", \"p03.1\"]}"
+  },
+  "5abaee845542996606241696": {
+   "pred_answer": "Австралии",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Австралии\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5a70ff335542994082a3e49c": {
+   "pred_answer": "Карина Капур",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Карина Капур\", \"support\": [\"p09.1\", \"p06.2\"]}"
+  },
+  "5a7c988755429935c91b524d": {
+   "pred_answer": "Пьеса, которая была впервые исполнена 16 февраля 1728 года в Королевском театре, была написана английским романистом, который также является автором романа 'Том Джонс'.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Пьеса, которая была впервые исполнена 16 февраля 1728 года в Королевском театре, была написана английским романистом, который также является автором романа 'Том Джонс'.\", \"support\": [\"p07.0\", \"p05.0\"]}"
+  },
+  "5ab926bc554299131ca42285": {
+   "pred_answer": "Роман Гонсалес стал первым боксером, сделавшим мировые титулы в четырех самых малых весовых категориях.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Роман Гонсалес стал первым боксером, сделавшим мировые титулы в четырех самых малых весовых категориях.\", \"support\": [\"p06.1\", \"p06.2\"]}"
+  },
+  "5a85f5115542991dd0999ed9": {
+   "pred_answer": "Некоторые морские суда называются Коронпринц Харальд в честь Норвежского Харальда V.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Некоторые морские суда называются Коронпринц Харальд в честь Норвежского Харальда V.\", \"support\": [\"p03.0\", \"p03.1\"]}"
+  },
+  "5a78d06355429974737f78b4": {
+   "pred_answer": "Arsenalfans TV",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Arsenalfans TV\", \"support\": [\"p06.1\", \"p03.1\"]}"
+  },
+  "5a83155c55429954d2e2ec0e": {
+   "pred_answer": "Kommersiella radiostationer",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Kommersiella radiostationer\", \"support\": [\"p03.1\"]}"
+  },
+  "5aba7cb455429901930fa7eb": {
+   "pred_answer": "Albert Li Yeltschi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Albert Li Yeltschi\", \"support\": [\"p00.0\", \"p03.1\"]}"
+  },
+  "5a7db62d5542997cc2c4747c": {
+   "pred_answer": "Friburgo de Brisgovia",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Friburgo de Brisgovia\", \"support\": [\"p04.0\"]}"
+  },
+  "5ab28a87554299449642c8ec": {
+   "pred_answer": "The expansion of the 2008 newspaper article 'Gör Google oss dumma?' was a finalist for the Pulitzer Prize.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"The expansion of the 2008 newspaper article 'Gör Google oss dumma?' was a finalist for the Pulitzer Prize.\", \"support\": [\"p04.0\", \"p04.1\", \"p04.4\"]}"
+  },
+  "5a8cc08455429941ae14deea": {
+   "pred_answer": "Uthu Airlish",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Uthu Airlish\", \"support\": [\"p09.0\", \"p09.1\"]}"
+  },
+  "5a8333115542993344745feb": {
+   "pred_answer": "Oohiwo",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Oohiwo\", \"support\": [\"p00.0\", \"p00.1\"]}"
+  },
+  "5a88c4175542997e5c09a6ae": {
+   "pred_answer": "Big Ben",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Big Ben\", \"support\": [\"p03.1\"]}"
+  },
+  "5a7768cb5542993569682d88": {
+   "pred_answer": "Ricardo Arjona",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Ricardo Arjona\", \"support\": [\"p02.0\", \"p02.1\", \"p05.4\"]}"
+  },
+  "5ae628f55542995703ce8b32": {
+   "pred_answer": "Antonio Vivaldi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Antonio Vivaldi\", \"support\": [\"p01.0\", \"p06.2\"]}"
+  },
+  "5ae6069c55429929b0807a67": {
+   "pred_answer": "Coca-Cola FEMSA",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Coca-Cola FEMSA\", \"support\": [\"p03.0\", \"p05.0\"]}"
+  },
+  "5ac4f8705542995c82c4ad8d": {
+   "pred_answer": "KZ Dürrgoy",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"KZ Dürrgoy\", \"support\": [\"p00.0\", \"p02.1\", \"p02.2\"]}"
+  },
+  "5a85b2ac5542991dd0999e90": {
+   "pred_answer": "Lamar Hunt",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Lamar Hunt\", \"support\": [\"p03.1\"]}"
+  },
+  "5adebea1554299728e26c7b6": {
+   "pred_answer": "Muz-TV ถูกเปิดตัวโดย Sergey Lisovskiy",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Muz-TV ถูกเปิดตัวโดย Sergey Lisovskiy\", \"support\": [\"p00.2\"]}"
+  },
+  "5ab91799554299753720f6ea": {
+   "pred_answer": "21 กรกฎาคม 2015",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"21 กรกฎาคม 2015\", \"support\": [\"p05.1\", \"p05.2\"]}"
+  },
+  "5a7730015542994aec3b7210": {
+   "pred_answer": "Robocalisse, bir TV dizisi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Robocalisse, bir TV dizisi\", \"support\": [\"p03.1\"]}"
+  },
+  "5a7cff5755429907fabef09d": {
+   "pred_answer": "Sir Thomas Hungerford'un servetini kazandığı adamın unvanı 'Sir Thomas Hungerford'tır",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Sir Thomas Hungerford'un servetini kazandığı adamın unvanı 'Sir Thomas Hungerford'tır\", \"support\": [\"p03.1\"]}"
+  },
+  "5ac5188255429924173fb5a3": {
+   "pred_answer": "Neredeyse iki yüz kişi",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Neredeyse iki yüz kişi\", \"support\": [\"p06.1\"]}"
+  },
+  "5ae347fb5542992e3233c368": {
+   "pred_answer": "Charles Schumer",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Charles Schumer\", \"support\": [\"p05.0\", \"p05.1\", \"p05.2\"]}"
+  },
+  "5ac01bb8554299012d1db5a6": {
+   "pred_answer": "Don S. Davis",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Don S. Davis\", \"support\": [\"p00.0\", \"p01.2\"]}"
+  },
+  "5a8f53ad5542992414482a50": {
+   "pred_answer": "6 مارچ 1915",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"6 مارچ 1915\", \"support\": [\"p00.1\", \"p00.0\", \"p01.1\", \"p01.2\"]}"
+  },
+  "5a7b55375542995eb53be91f": {
+   "pred_answer": "Dominique Wilkins",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Dominique Wilkins\", \"support\": [\"p00.2\", \"p06.1\"]}"
+  },
+  "5a903b7255429933b8a204ae": {
+   "pred_answer": "Mary Harron",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Mary Harron\", \"support\": [\"p03.1\"]}"
+  },
+  "5a7f40de5542992e7d278cc8": {
+   "pred_answer": "Carrie Fisher",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Carrie Fisher\", \"support\": [\"p01.2\", \"p09.0\", \"p09.1\", \"p09.2\"]}"
+  },
+  "5a7fb7985542994857a767d2": {
+   "pred_answer": "Pablo Campodónico",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Pablo Campodónico\", \"support\": [\"p00.2\", \"p01.0\"]}"
+  },
+  "5ae358c05542990afbd1e10f": {
+   "pred_answer": "Romas Kalanta",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Romas Kalanta\", \"support\": [\"p06.0\", \"p07.0\", \"p07.1\"]}"
+  },
+  "5ab7f78f5542991d322237e6": {
+   "pred_answer": "Komedi Gold (TV series)",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Komedi Gold (TV series)\", \"support\": [\"p06.0\", \"p06.2\"]}"
+  },
+  "5ae55d1e55429960a22e02cb": {
+   "pred_answer": "L'événement a été diffusé en direct le 26 avril 2009",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"L'événement a été diffusé en direct le 26 avril 2009\", \"support\": [\"p02.0\", \"p02.1\", \"p02.2\"]}"
+  },
+  "5abe79c755429976d4830b2a": {
+   "pred_answer": "1501",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"1501\", \"support\": [\"p06.0\", \"p06.1\"]}"
+  },
+  "5a88a35c554299206df2b316": {
+   "pred_answer": "Charles Keightley",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Charles Keightley\", \"support\": [\"p01.4\"]}"
+  },
+  "5a89d36e554299515336132a": {
+   "pred_answer": "Franc Roddam",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Franc Roddam\", \"support\": [\"p03.1\"]}"
+  },
+  "5a8782f25542996e4f308818": {
+   "pred_answer": "4",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"4\", \"support\": [\"p09.0\", \"p09.1\", \"p09.2\"]}"
+  },
+  "5abc8d00554299700f9d78fd": {
+   "pred_answer": "848 公里",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"848 公里\", \"support\": [\"p09.1\", \"p09.0\"]}"
+  },
+  "5abbdf8055429931dba145bb": {
+   "pred_answer": "Norman Reedus",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Norman Reedus\", \"support\": [\"p03.1\"]}"
+  },
+  "5ab31adc554299233954ff0a": {
+   "pred_answer": "Argentine currency was involved in the BoudouGate case.",
+   "parse_ok": true,
+   "raw": "{\"answer\": \"Argentine currency was involved in the BoudouGate case.\", \"support\": [\"p00.3\", \"p01.3\", \"p04.1\", \"p04.2\", \"p04.4\"]}"
+  }
+ }
+}
