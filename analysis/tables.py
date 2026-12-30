@@ -9,18 +9,29 @@ LABELS = ('Q1.5', 'Q3', 'Q7', 'M7')
 
 
 def paired_counts(scores, ids):
-    improved = tied = support_up = support_down = 0
+    groups = {name: dict(n=0, support_up=0, support_tied=0, support_down=0)
+              for name in ('improved', 'not_improved')}
+    tied = 0
     for q in ids:
         local, english = scores['all_q'][q], scores['all_en'][q]
-        if local['ans_f1'] > english['ans_f1']:
-            improved += 1
-            support_up += local['sup_f1'] > english['sup_f1']
-            support_down += local['sup_f1'] < english['sup_f1']
-        elif local['ans_f1'] == english['ans_f1']:
-            tied += 1
-    return dict(improved=improved, tied=tied, worse=len(ids)-improved-tied,
-                support_up=support_up, support_tied=improved-support_up-support_down,
-                support_down=support_down, unchanged_or_lower_pct=100*(improved-support_up)/improved)
+        name = 'improved' if local['ans_f1'] > english['ans_f1'] else 'not_improved'
+        group = groups[name]
+        group['n'] += 1
+        group['support_up'] += local['sup_f1'] > english['sup_f1']
+        group['support_tied'] += local['sup_f1'] == english['sup_f1']
+        group['support_down'] += local['sup_f1'] < english['sup_f1']
+        tied += local['ans_f1'] == english['ans_f1']
+    for group in groups.values():
+        n = group['n']
+        group['support_up_pct'] = 100 * group['support_up'] / n if n else None
+
+    improved = groups['improved']
+    n = improved['n']
+    return dict(improved=n, tied=tied, worse=len(ids)-n-tied,
+                support_up=improved['support_up'], support_tied=improved['support_tied'],
+                support_down=improved['support_down'],
+                unchanged_or_lower_pct=100*(n-improved['support_up'])/n if n else None,
+                support_by_answer_change=groups)
 
 
 def table(number, rows):
@@ -52,7 +63,7 @@ def main():
     chinese = [r['id'] for r in rows if r['question_language'] == 'zh']
     summary = {}
     alignment = [['阅读器', '英译答案', '本语答案', '答案差', '支持句差', '完整引用差', '联合差']]
-    changes = [['阅读器', '答案升', '答案平', '答案降', '支持升', '支持平', '支持降', '未升占比']]
+    changes = [['阅读器', '答案 F1 分组', '题数', '支持句提高', '支持句持平', '支持句下降', '支持句提高率']]
     budgets = [['阅读器', '短段优先', '离线分配', '流式回放', '去角色权重']]
     for label, model in zip(LABELS, MODELS):
         scores = read(VAL / f'per_item_eval_v3_{model}.json')
@@ -60,9 +71,12 @@ def main():
         counts['zh'] = {p: 100*mean(scores[p][q]['ans_f1'] for q in chinese)
                         for p in ('none', 'all_q', 'all_en', 'oracle_answer_q', 'oracle_answer_en')}
         summary[model] = counts
-        c = counts['all']
-        changes.append([label, c['improved'], c['tied'], c['worse'], c['support_up'],
-                        c['support_tied'], c['support_down'], point(c['unchanged_or_lower_pct'])+'%'])
+        groups = counts['all']['support_by_answer_change']
+        for key, group_label in [('improved', '答案提高'), ('not_improved', '答案未提高')]:
+            group = groups[key]
+            rate = group['support_up_pct']
+            changes.append([label, group_label, group['n'], group['support_up'], group['support_tied'],
+                            group['support_down'], point(rate)+'%' if rate is not None else '—'])
         metrics = report['models'][model]['metrics']
         local, english = metrics['all_q'], metrics['all_en']
         alignment.append([label, point(english['ans_f1']), point(local['ans_f1']),

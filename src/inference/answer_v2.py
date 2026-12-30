@@ -25,9 +25,9 @@ from src.allocation.policies_v2 import (
 )
 
 
-def open_reader(model_tag):
+def open_reader(model_tag, *, save_metadata=True):
     if model_tag == 'qwen15b':
-        tok, model = open_model('qwen')
+        tok, model = open_model('qwen', save_metadata=save_metadata)
         return tok, model, 'Qwen/Qwen2.5-1.5B-Instruct'
     if model_tag == 'qwen7b_4bit':
         import transformers as hf
@@ -48,6 +48,8 @@ def open_reader(model_tag):
             use_safetensors=True,
         )
         model.eval()
+        if not save_metadata:
+            return tok, model, 'Qwen/Qwen2.5-7B-Instruct (4-bit NF4)'
         manifest_path = base / 'download_manifest.json'
         m_sha = sha(manifest_path) if manifest_path.is_file() else 'unrecorded'
         save(

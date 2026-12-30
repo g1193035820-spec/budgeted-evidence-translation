@@ -40,9 +40,17 @@ def validate(folder):
     if not report_path.is_file():
         report_path = folder / 'confirmatory_interim.json'
     report = json.loads(report_path.read_bytes())
-    for family in ('H6', 'H7_gross', 'H7_gain'):
+    for family, expected in (('H6', 27), ('H7_gross', 20), ('H7_gain', 20)):
         tests = report['families'][family]
-        print(f'{family}: {sum(v is not None for v in tests.values())}/{len(tests)} available')
+        available = sum(result is not None for result in tests.values())
+        require(available == len(tests) == expected, f'{family}: only {available}/{expected} available')
+        for name, result in tests.items():
+            n = 920 if result.get('hypothesis') == 'H3' else 960
+            # Holm adjustments are stored to five decimals, unlike raw ratio-test p-values.
+            require(result['n'] == n and 0 <= result['p'] <= 1
+                    and round(result['p'], 5) <= result['p_holm'] <= 1,
+                    f'Invalid paired test: {family}/{name}')
+        print(f'{family}: {available}/{expected} available')
     for i in range(1, 7):
         require((folder / 'tables' / f'table{i}.csv').stat().st_size > 0, 'Empty table')
     for i in range(1, 5):

@@ -24,6 +24,7 @@ Thumbs.db
 results/.replay-*/
 runs/*/qa_cache*.json
 runs/*/*_ckpt.json
+runs/extension/*/pilot_checkpoint.json
 runs/local*/
 
 *.pt

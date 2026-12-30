@@ -64,9 +64,9 @@ USER_TEMPLATE_ML_Q = (
 )
 
 
-def open_reader_v3(model_tag, compute_dtype=None):
+def open_reader_v3(model_tag, compute_dtype=None, *, save_metadata=True):
     if model_tag in ('qwen15b', 'qwen7b_4bit'):
-        return _open_reader_v2(model_tag)
+        return _open_reader_v2(model_tag, save_metadata=save_metadata)
     import transformers as hf
     specs = {
         'qwen3b_4bit': (MODEL_CACHE / 'qwen3b', 'Qwen/Qwen2.5-3B-Instruct', 'qwen3b_4bit_model.json'),
@@ -101,6 +101,8 @@ def open_reader_v3(model_tag, compute_dtype=None):
         use_safetensors=True,
     )
     model.eval()
+    if not save_metadata:
+        return tok, model, f'{repo} (4-bit NF4)'
     manifest_path = base / 'download_manifest.json'
     meta = {}
     if manifest_path.is_file():
@@ -445,7 +447,8 @@ def main():
     if (ROOT / 'configs/allocation/ra_alloc_params.json').is_file():
         params = json.loads((ROOT / 'configs/allocation/ra_alloc_params.json').read_bytes())
 
-    tok, model, model_repo = open_reader_v3(args.model)
+    # Single-case runs may read val24 directly. Preserve its frozen model metadata.
+    tok, model, model_repo = open_reader_v3(args.model, save_metadata=args.limit is None)
     _ = run_one_qa_v3(tok, model, build_prompt_text(tok, {'question': 'Warmup?', 'question_language': 'en'},
                                                     '[p00] Test\n[p00.0] Warmup.', None), {'p00.0'})
 
@@ -497,7 +500,7 @@ def main():
                 print(
                     f"    SMOKE {policy} {qid}: ok={rec['parse_ok']} ans={rec['pred_answer']!r} "
                     f"pids={rec['selected_pids']} chan={rec['channel']} qtok={rec['mt_src_tokens']} "
-                    f"ptok={rec['prompt_tokens']} qa_ms={rec['qa_ms']}"
+                    f"ptok={rec['prompt_tokens']} qa_ms={rec['qa_ms']} support={rec['pred_support']}"
                 )
         else:
             save(rel_path, out_obj)

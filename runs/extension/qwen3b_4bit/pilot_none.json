@@ -1,0 +1,1174 @@
+{
+  "policy": "none",
+  "model": "qwen3b_4bit",
+  "sample_sha": "f69eee7414a942c25957b762ac370f6eccf183621ff03d53ac94e7e9bf8ac0b0",
+  "n": 48,
+  "records": {
+    "5a77929a5542995d831811e8": {
+      "raw": "{\n  \"answer\": \"31,000 square feet\",\n  \"support\": [\n    \"p08.1\",\n    \"p08.2\"\n  ]\n}",
+      "pred_answer": "31,000 square feet",
+      "pred_support": [
+        "p08.1",
+        "p08.2"
+      ],
+      "raw_support": [
+        "p08.1",
+        "p08.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2857,
+      "qa_out_tokens": 40,
+      "qa_capped": false,
+      "qa_ms": 3866.396,
+      "gen_mean_nll": 0.05585,
+      "ans_mean_nll": 0.10153,
+      "ans_max_nll": 0.68331,
+      "ans_mean_entropy": 0.22018,
+      "ans_min_prob": 0.504943,
+      "non_ascii_ans": false
+    },
+    "5addcf865542997dc790703d": {
+      "raw": "{\"answer\": \"I-22\", \"support\": [\"p00.2\", \"p00.0\"]}",
+      "pred_answer": "I-22",
+      "pred_support": [
+        "p00.2",
+        "p00.0"
+      ],
+      "raw_support": [
+        "p00.2",
+        "p00.0"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2982,
+      "qa_out_tokens": 27,
+      "qa_capped": false,
+      "qa_ms": 1917.736,
+      "gen_mean_nll": 0.08015,
+      "ans_mean_nll": 0.29705,
+      "ans_max_nll": 1.18719,
+      "ans_mean_entropy": 0.4438,
+      "ans_min_prob": 0.305079,
+      "non_ascii_ans": false
+    },
+    "5a7a68f75542996c55b2dd9a": {
+      "raw": "{\n  \"answer\": \"1985\",\n  \"support\": [\n    \"p07.0\",\n    \"p07.1\",\n    \"p07.2\"\n  ]\n}",
+      "pred_answer": "1985",
+      "pred_support": [
+        "p07.0",
+        "p07.1",
+        "p07.2"
+      ],
+      "raw_support": [
+        "p07.0",
+        "p07.1",
+        "p07.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 4080,
+      "qa_out_tokens": 44,
+      "qa_capped": false,
+      "qa_ms": 2891.613,
+      "gen_mean_nll": 0.03007,
+      "ans_mean_nll": 9e-05,
+      "ans_max_nll": 0.0002,
+      "ans_mean_entropy": 0.00099,
+      "ans_min_prob": 0.999804,
+      "non_ascii_ans": false
+    },
+    "5a7bc8b7554299294a54aad1": {
+      "raw": "{\"answer\": \"Rage Against the Machine\", \"support\": [\"p01.6\", \"p01.7\"]}",
+      "pred_answer": "Rage Against the Machine",
+      "pred_support": [
+        "p01.6",
+        "p01.7"
+      ],
+      "raw_support": [
+        "p01.6",
+        "p01.7"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2459,
+      "qa_out_tokens": 28,
+      "qa_capped": false,
+      "qa_ms": 1789.922,
+      "gen_mean_nll": 0.16161,
+      "ans_mean_nll": 0.03378,
+      "ans_max_nll": 0.16818,
+      "ans_mean_entropy": 0.14143,
+      "ans_min_prob": 0.845199,
+      "non_ascii_ans": false
+    },
+    "5a8c7c9a554299653c1aa094": {
+      "raw": "{\n  \"answer\": \"1992\",\n  \"support\": [\n    \"p06.1\",\n    \"p08.1\"\n  ]\n}",
+      "pred_answer": "1992",
+      "pred_support": [
+        "p06.1",
+        "p08.1"
+      ],
+      "raw_support": [
+        "p06.1",
+        "p08.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2393,
+      "qa_out_tokens": 36,
+      "qa_capped": false,
+      "qa_ms": 2105.022,
+      "gen_mean_nll": 0.10111,
+      "ans_mean_nll": 0.1828,
+      "ans_max_nll": 0.5986,
+      "ans_mean_entropy": 0.43097,
+      "ans_min_prob": 0.549581,
+      "non_ascii_ans": false
+    },
+    "5a8f186d55429918e830d187": {
+      "raw": "{\"answer\": \"Journalist\", \"support\": [\"p07.0\", \"p07.1\"]}",
+      "pred_answer": "Journalist",
+      "pred_support": [
+        "p07.0",
+        "p07.1"
+      ],
+      "raw_support": [
+        "p07.0",
+        "p07.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2871,
+      "qa_out_tokens": 25,
+      "qa_capped": false,
+      "qa_ms": 1798.289,
+      "gen_mean_nll": 0.07198,
+      "ans_mean_nll": 0.11291,
+      "ans_max_nll": 0.22579,
+      "ans_mean_entropy": 0.39664,
+      "ans_min_prob": 0.797889,
+      "non_ascii_ans": false
+    },
+    "5a81d55f554299676cceb0f2": {
+      "raw": "{\n  \"answer\": \"Mariah Carey\",\n  \"support\": [\n    \"p02.1\",\n    \"p02.2\",\n    \"p02.3\",\n    \"p02.4\"\n  ]\n}",
+      "pred_answer": "Mariah Carey",
+      "pred_support": [
+        "p02.1",
+        "p02.2",
+        "p02.3",
+        "p02.4"
+      ],
+      "raw_support": [
+        "p02.1",
+        "p02.2",
+        "p02.3",
+        "p02.4"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 4824,
+      "qa_out_tokens": 51,
+      "qa_capped": false,
+      "qa_ms": 3474.127,
+      "gen_mean_nll": 0.05621,
+      "ans_mean_nll": 0.00592,
+      "ans_max_nll": 0.01769,
+      "ans_mean_entropy": 0.03079,
+      "ans_min_prob": 0.982464,
+      "non_ascii_ans": false
+    },
+    "5ab6685755429954757d328d": {
+      "raw": "{\"answer\": \"American\", \"support\": [\"p08.1\", \"p08.3\"]}",
+      "pred_answer": "American",
+      "pred_support": [
+        "p08.1",
+        "p08.3"
+      ],
+      "raw_support": [
+        "p08.1",
+        "p08.3"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2362,
+      "qa_out_tokens": 24,
+      "qa_capped": false,
+      "qa_ms": 1635.319,
+      "gen_mean_nll": 0.04306,
+      "ans_mean_nll": 0.06569,
+      "ans_max_nll": 0.06569,
+      "ans_mean_entropy": 0.32347,
+      "ans_min_prob": 0.93642,
+      "non_ascii_ans": false
+    },
+    "5ac245a555429951e9e68515": {
+      "raw": "{\n    \"answer\": \"Pat McCarran\",\n    \"support\": [\n        \"p08.0\",\n        \"p08.1\",\n        \"p08.2\",\n        \"p08.3\",\n        \"p08.4\"\n    ]\n}",
+      "pred_answer": "Pat McCarran",
+      "pred_support": [
+        "p08.0",
+        "p08.1",
+        "p08.2",
+        "p08.3",
+        "p08.4"
+      ],
+      "raw_support": [
+        "p08.0",
+        "p08.1",
+        "p08.2",
+        "p08.3",
+        "p08.4"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2739,
+      "qa_out_tokens": 60,
+      "qa_capped": false,
+      "qa_ms": 3190.085,
+      "gen_mean_nll": 0.03296,
+      "ans_mean_nll": 0.012,
+      "ans_max_nll": 0.04586,
+      "ans_mean_entropy": 0.06497,
+      "ans_min_prob": 0.955177,
+      "non_ascii_ans": false
+    },
+    "5abc4d075542993a06baf8d4": {
+      "raw": "{\n  \"answer\": \"Philip Glass\",\n  \"support\": [\n    \"p04.2\",\n    \"p05.1\"\n  ]\n}",
+      "pred_answer": "Philip Glass",
+      "pred_support": [
+        "p04.2",
+        "p05.1"
+      ],
+      "raw_support": [
+        "p04.2",
+        "p05.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2349,
+      "qa_out_tokens": 34,
+      "qa_capped": false,
+      "qa_ms": 2036.28,
+      "gen_mean_nll": 0.07909,
+      "ans_mean_nll": 0.01217,
+      "ans_max_nll": 0.01547,
+      "ans_mean_entropy": 0.08885,
+      "ans_min_prob": 0.984646,
+      "non_ascii_ans": false
+    },
+    "5ae71a6b554299572ea546dd": {
+      "raw": "{\"answer\": \"Capital Airlines\", \"support\": [\"p00.0\", \"p00.1\", \"p01.2\", \"p01.3\"]}",
+      "pred_answer": "Capital Airlines",
+      "pred_support": [
+        "p00.0",
+        "p00.1",
+        "p01.2",
+        "p01.3"
+      ],
+      "raw_support": [
+        "p00.0",
+        "p00.1",
+        "p01.2",
+        "p01.3"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3068,
+      "qa_out_tokens": 39,
+      "qa_capped": false,
+      "qa_ms": 2389.524,
+      "gen_mean_nll": 0.08183,
+      "ans_mean_nll": 0.04562,
+      "ans_max_nll": 0.0911,
+      "ans_mean_entropy": 0.17867,
+      "ans_min_prob": 0.912927,
+      "non_ascii_ans": false
+    },
+    "5ae4d80055429913cc204526": {
+      "raw": "{\n  \"answer\": \"Iron Mike\",\n  \"support\": [\n    \"p08.2\"\n  ]\n}",
+      "pred_answer": "Iron Mike",
+      "pred_support": [
+        "p08.2"
+      ],
+      "raw_support": [
+        "p08.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 4758,
+      "qa_out_tokens": 26,
+      "qa_capped": false,
+      "qa_ms": 2365.677,
+      "gen_mean_nll": 0.06418,
+      "ans_mean_nll": 0.00219,
+      "ans_max_nll": 0.00437,
+      "ans_mean_entropy": 0.01505,
+      "ans_min_prob": 0.995638,
+      "non_ascii_ans": false
+    },
+    "5ab981e555429970cfb8eb29": {
+      "raw": "{\"answer\": \"GOPES\", \"support\": [\"p03.0\", \"p03.1\"]}",
+      "pred_answer": "GOPES",
+      "pred_support": [
+        "p03.0",
+        "p03.1"
+      ],
+      "raw_support": [
+        "p03.0",
+        "p03.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 1686,
+      "qa_out_tokens": 25,
+      "qa_capped": false,
+      "qa_ms": 1460.702,
+      "gen_mean_nll": 0.10186,
+      "ans_mean_nll": 0.58422,
+      "ans_max_nll": 1.16843,
+      "ans_mean_entropy": 1.013,
+      "ans_min_prob": 0.310853,
+      "non_ascii_ans": false
+    },
+    "5a77f32955429949eeb29fbd": {
+      "raw": "{\"answer\": \"Remy Reynierse\", \"support\": [\"p02.4\", \"p04.1\"]}",
+      "pred_answer": "Remy Reynierse",
+      "pred_support": [
+        "p02.4",
+        "p04.1"
+      ],
+      "raw_support": [
+        "p02.4",
+        "p04.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2661,
+      "qa_out_tokens": 28,
+      "qa_capped": false,
+      "qa_ms": 1840.787,
+      "gen_mean_nll": 0.11833,
+      "ans_mean_nll": 0.00479,
+      "ans_max_nll": 0.02291,
+      "ans_mean_entropy": 0.03041,
+      "ans_min_prob": 0.977349,
+      "non_ascii_ans": false
+    },
+    "5a76172055429976ec32bd04": {
+      "raw": "{\n    \"answer\": \"Zomerolympics 2008\",\n    \"support\": [\n        \"p00.0\",\n        \"p00.3\",\n        \"p03.1\"\n    ]\n}",
+      "pred_answer": "Zomerolympics 2008",
+      "pred_support": [
+        "p00.0",
+        "p00.3",
+        "p03.1"
+      ],
+      "raw_support": [
+        "p00.0",
+        "p00.3",
+        "p03.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2271,
+      "qa_out_tokens": 50,
+      "qa_capped": false,
+      "qa_ms": 2652.498,
+      "gen_mean_nll": 0.07018,
+      "ans_mean_nll": 0.06815,
+      "ans_max_nll": 0.40329,
+      "ans_mean_entropy": 0.18261,
+      "ans_min_prob": 0.66812,
+      "non_ascii_ans": false
+    },
+    "5a77aed05542992a6e59df82": {
+      "raw": "{\"answer\": \"The Great Plains Shelterbelt Project\", \"support\": [\"p00.0\", \"p06.0\", \"p06.1\", \"p06.2\"]}",
+      "pred_answer": "The Great Plains Shelterbelt Project",
+      "pred_support": [
+        "p00.0",
+        "p06.0",
+        "p06.1",
+        "p06.2"
+      ],
+      "raw_support": [
+        "p00.0",
+        "p06.0",
+        "p06.1",
+        "p06.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3557,
+      "qa_out_tokens": 43,
+      "qa_capped": false,
+      "qa_ms": 2757.152,
+      "gen_mean_nll": 0.16217,
+      "ans_mean_nll": 0.67401,
+      "ans_max_nll": 1.06002,
+      "ans_mean_entropy": 1.24989,
+      "ans_min_prob": 0.34645,
+      "non_ascii_ans": false
+    },
+    "5a735c0055429901807daff4": {
+      "raw": "{\"answer\": \"Owsley Stanley\", \"support\": [\"p06.2\", \"p06.3\"]}",
+      "pred_answer": "Owsley Stanley",
+      "pred_support": [
+        "p06.2",
+        "p06.3"
+      ],
+      "raw_support": [
+        "p06.2",
+        "p06.3"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3088,
+      "qa_out_tokens": 27,
+      "qa_capped": false,
+      "qa_ms": 1942.005,
+      "gen_mean_nll": 0.09782,
+      "ans_mean_nll": 0.03322,
+      "ans_max_nll": 0.1251,
+      "ans_mean_entropy": 0.20552,
+      "ans_min_prob": 0.882406,
+      "non_ascii_ans": false
+    },
+    "5a7d3a355542995ed0d1663f": {
+      "raw": "{\"answer\": \"over 100\", \"support\": [\"p08.2\", \"p08.3\"]}",
+      "pred_answer": "over 100",
+      "pred_support": [
+        "p08.2",
+        "p08.3"
+      ],
+      "raw_support": [
+        "p08.2",
+        "p08.3"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3004,
+      "qa_out_tokens": 28,
+      "qa_capped": false,
+      "qa_ms": 1909.808,
+      "gen_mean_nll": 0.06255,
+      "ans_mean_nll": 0.16986,
+      "ans_max_nll": 0.8398,
+      "ans_mean_entropy": 0.47942,
+      "ans_min_prob": 0.431799,
+      "non_ascii_ans": false
+    },
+    "5a822f8c55429926c1cdae49": {
+      "raw": "{\n  \"answer\": \"6 ft 1 in\",\n  \"support\": [\n    \"p07.6\",\n    \"p07.7\",\n    \"p07.8\"\n  ]\n}",
+      "pred_answer": "6 ft 1 in",
+      "pred_support": [
+        "p07.6",
+        "p07.7",
+        "p07.8"
+      ],
+      "raw_support": [
+        "p07.6",
+        "p07.7",
+        "p07.8"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 4772,
+      "qa_out_tokens": 45,
+      "qa_capped": false,
+      "qa_ms": 3130.125,
+      "gen_mean_nll": 0.14984,
+      "ans_mean_nll": 0.42452,
+      "ans_max_nll": 0.76611,
+      "ans_mean_entropy": 0.94056,
+      "ans_min_prob": 0.464818,
+      "non_ascii_ans": false
+    },
+    "5a73063b5542994cef4bc426": {
+      "raw": "{\n    \"answer\": \"TNT\",\n    \"support\": [\n        \"p01.2\",\n        \"p01.3\",\n        \"p02.4\",\n        \"p02.5\"\n    ]\n}",
+      "pred_answer": "TNT",
+      "pred_support": [
+        "p01.2",
+        "p01.3",
+        "p02.4",
+        "p02.5"
+      ],
+      "raw_support": [
+        "p01.2",
+        "p01.3",
+        "p02.4",
+        "p02.5"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 5392,
+      "qa_out_tokens": 50,
+      "qa_capped": false,
+      "qa_ms": 3557.886,
+      "gen_mean_nll": 0.11154,
+      "ans_mean_nll": 0.01523,
+      "ans_max_nll": 0.03046,
+      "ans_mean_entropy": 0.09163,
+      "ans_min_prob": 0.97,
+      "non_ascii_ans": false
+    },
+    "5ac29294554299218029daab": {
+      "raw": "{\n  \"answer\": \"for the writing exceptional in a comedy series\",\n  \"support\": [\n    \"p06.2\",\n    \"p06.3\"\n  ]\n}",
+      "pred_answer": "for the writing exceptional in a comedy series",
+      "pred_support": [
+        "p06.2",
+        "p06.3"
+      ],
+      "raw_support": [
+        "p06.2",
+        "p06.3"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3731,
+      "qa_out_tokens": 40,
+      "qa_capped": false,
+      "qa_ms": 2693.494,
+      "gen_mean_nll": 0.08153,
+      "ans_mean_nll": 0.27385,
+      "ans_max_nll": 1.28672,
+      "ans_mean_entropy": 0.72417,
+      "ans_min_prob": 0.276174,
+      "non_ascii_ans": false
+    },
+    "5a7179805542994082a3e84d": {
+      "raw": "{\"answer\": \"Dirk Bogarde\", \"support\": [\"p03.1\"]}",
+      "pred_answer": "Dirk Bogarde",
+      "pred_support": [
+        "p03.1"
+      ],
+      "raw_support": [
+        "p03.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2475,
+      "qa_out_tokens": 20,
+      "qa_capped": false,
+      "qa_ms": 1460.031,
+      "gen_mean_nll": 0.12174,
+      "ans_mean_nll": 0.44583,
+      "ans_max_nll": 1.00414,
+      "ans_mean_entropy": 1.39905,
+      "ans_min_prob": 0.366361,
+      "non_ascii_ans": false
+    },
+    "5ac4ea565542996feb3fe977": {
+      "raw": "{\"answer\": \"Circus Circus Las Vegas\", \"support\": [\"p09.0\", \"p09.1\", \"p09.2\"]}",
+      "pred_answer": "Circus Circus Las Vegas",
+      "pred_support": [
+        "p09.0",
+        "p09.1",
+        "p09.2"
+      ],
+      "raw_support": [
+        "p09.0",
+        "p09.1",
+        "p09.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2273,
+      "qa_out_tokens": 36,
+      "qa_capped": false,
+      "qa_ms": 2070.655,
+      "gen_mean_nll": 0.09515,
+      "ans_mean_nll": 0.00291,
+      "ans_max_nll": 0.00892,
+      "ans_mean_entropy": 0.01969,
+      "ans_min_prob": 0.991116,
+      "non_ascii_ans": false
+    },
+    "5a738e8f5542992d56e7e367": {
+      "raw": "{\n  \"answer\": \"United States\",\n  \"support\": [\n    \"p03.1\",\n    \"p03.2\",\n    \"p03.3\",\n    \"p03.4\",\n    \"p03.5\",\n    \"p03.6\",\n    \"p03.7\",\n    \"p03.8\"\n  ]\n}",
+      "pred_answer": "United States",
+      "pred_support": [
+        "p03.1",
+        "p03.2",
+        "p03.3",
+        "p03.4",
+        "p03.5",
+        "p03.6",
+        "p03.7",
+        "p03.8"
+      ],
+      "raw_support": [
+        "p03.1",
+        "p03.2",
+        "p03.3",
+        "p03.4",
+        "p03.5",
+        "p03.6",
+        "p03.7",
+        "p03.8"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2533,
+      "qa_out_tokens": 82,
+      "qa_capped": false,
+      "qa_ms": 4106.423,
+      "gen_mean_nll": 0.05278,
+      "ans_mean_nll": 0.08799,
+      "ans_max_nll": 0.17595,
+      "ans_mean_entropy": 0.35715,
+      "ans_min_prob": 0.838663,
+      "non_ascii_ans": false
+    },
+    "5a88090f55429938390d3ed4": {
+      "raw": "{\n  \"answer\": \"Bobby Fischer\",\n  \"support\": [\n    \"p00.1\",\n    \"p01.1\",\n    \"p05.0\",\n    \"p05.1\"\n  ]\n}",
+      "pred_answer": "Bobby Fischer",
+      "pred_support": [
+        "p00.1",
+        "p01.1",
+        "p05.0",
+        "p05.1"
+      ],
+      "raw_support": [
+        "p00.1",
+        "p01.1",
+        "p05.0",
+        "p05.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2197,
+      "qa_out_tokens": 51,
+      "qa_capped": false,
+      "qa_ms": 2737.09,
+      "gen_mean_nll": 0.13739,
+      "ans_mean_nll": 1.07269,
+      "ans_max_nll": 2.02984,
+      "ans_mean_entropy": 2.55142,
+      "ans_min_prob": 0.131357,
+      "non_ascii_ans": false
+    },
+    "5add0d755542990d50227da8": {
+      "raw": "{\"answer\": \"维纳乐器\", \"support\": [\"p06.1\", \"p06.2\"]}",
+      "pred_answer": "维纳乐器",
+      "pred_support": [
+        "p06.1",
+        "p06.2"
+      ],
+      "raw_support": [
+        "p06.1",
+        "p06.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3189,
+      "qa_out_tokens": 26,
+      "qa_capped": false,
+      "qa_ms": 1920.438,
+      "gen_mean_nll": 0.09104,
+      "ans_mean_nll": 0.38093,
+      "ans_max_nll": 1.13553,
+      "ans_mean_entropy": 1.00773,
+      "ans_min_prob": 0.321251,
+      "non_ascii_ans": true
+    },
+    "5adbd478554299438c868cb6": {
+      "raw": "{\"answer\": \"Jai alai\", \"support\": [\"p06.5\", \"p03.1\"]}",
+      "pred_answer": "Jai alai",
+      "pred_support": [
+        "p06.5",
+        "p03.1"
+      ],
+      "raw_support": [
+        "p06.5",
+        "p03.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3201,
+      "qa_out_tokens": 27,
+      "qa_capped": false,
+      "qa_ms": 1985.937,
+      "gen_mean_nll": 0.03311,
+      "ans_mean_nll": 0.00454,
+      "ans_max_nll": 0.01759,
+      "ans_mean_entropy": 0.03268,
+      "ans_min_prob": 0.982565,
+      "non_ascii_ans": false
+    },
+    "5ae266b85542992decbdccec": {
+      "raw": "{\"answer\": \"Un condamné à mort s'est échappé ou Le vent souffle où il veut\", \"support\": [\"p01.0\", \"p01.4\"]}",
+      "pred_answer": "Un condamné à mort s'est échappé ou Le vent souffle où il veut",
+      "pred_support": [
+        "p01.0",
+        "p01.4"
+      ],
+      "raw_support": [
+        "p01.0",
+        "p01.4"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2004,
+      "qa_out_tokens": 44,
+      "qa_capped": false,
+      "qa_ms": 2436.709,
+      "gen_mean_nll": 0.09012,
+      "ans_mean_nll": 0.11115,
+      "ans_max_nll": 1.12362,
+      "ans_mean_entropy": 0.28786,
+      "ans_min_prob": 0.3251,
+      "non_ascii_ans": true
+    },
+    "5ab9c693554299131ca42401": {
+      "raw": "{\"answer\": \"1902\", \"support\": [\"p06.0\", \"p06.1\"]}",
+      "pred_answer": "1902",
+      "pred_support": [
+        "p06.0",
+        "p06.1"
+      ],
+      "raw_support": [
+        "p06.0",
+        "p06.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3354,
+      "qa_out_tokens": 27,
+      "qa_capped": false,
+      "qa_ms": 1954.68,
+      "gen_mean_nll": 0.04543,
+      "ans_mean_nll": 0.13546,
+      "ans_max_nll": 0.27969,
+      "ans_mean_entropy": 0.35738,
+      "ans_min_prob": 0.756019,
+      "non_ascii_ans": false
+    },
+    "5a84c7cf5542991dd0999df6": {
+      "raw": "{\"answer\": \"Michael Voss\", \"support\": [\"p00.2\", \"p03.4\"]}",
+      "pred_answer": "Michael Voss",
+      "pred_support": [
+        "p00.2",
+        "p03.4"
+      ],
+      "raw_support": [
+        "p00.2",
+        "p03.4"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 4830,
+      "qa_out_tokens": 26,
+      "qa_capped": false,
+      "qa_ms": 2315.574,
+      "gen_mean_nll": 0.12866,
+      "ans_mean_nll": 0.03976,
+      "ans_max_nll": 0.10284,
+      "ans_mean_entropy": 0.15599,
+      "ans_min_prob": 0.90227,
+      "non_ascii_ans": false
+    },
+    "5a861e885542994775f606ff": {
+      "raw": "{\n  \"answer\": \"M14\",\n  \"support\": [\n    \"p01.1\",\n    \"p07.1\"\n  ]\n}",
+      "pred_answer": "M14",
+      "pred_support": [
+        "p01.1",
+        "p07.1"
+      ],
+      "raw_support": [
+        "p01.1",
+        "p07.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3715,
+      "qa_out_tokens": 35,
+      "qa_capped": false,
+      "qa_ms": 2502.558,
+      "gen_mean_nll": 0.10669,
+      "ans_mean_nll": 0.19469,
+      "ans_max_nll": 0.55227,
+      "ans_mean_entropy": 0.48649,
+      "ans_min_prob": 0.575639,
+      "non_ascii_ans": false
+    },
+    "5a87b4d05542994775f607f1": {
+      "raw": "{\n  \"answer\": \"Saliens\",\n  \"support\": [\n    \"p00.0\",\n    \"p06.2\"\n  ]\n}",
+      "pred_answer": "Saliens",
+      "pred_support": [
+        "p00.0",
+        "p06.2"
+      ],
+      "raw_support": [
+        "p00.0",
+        "p06.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 4206,
+      "qa_out_tokens": 35,
+      "qa_capped": false,
+      "qa_ms": 2498.056,
+      "gen_mean_nll": 0.09836,
+      "ans_mean_nll": 0.42655,
+      "ans_max_nll": 0.87371,
+      "ans_mean_entropy": 0.95411,
+      "ans_min_prob": 0.417399,
+      "non_ascii_ans": false
+    },
+    "5ae4ddfc55429960a22e0202": {
+      "raw": "{\"answer\": \"Ryoo Seung-wan\", \"support\": [\"p01.3\", \"p04.0\", \"p04.1\", \"p04.2\"]}",
+      "pred_answer": "Ryoo Seung-wan",
+      "pred_support": [
+        "p01.3",
+        "p04.0",
+        "p04.1",
+        "p04.2"
+      ],
+      "raw_support": [
+        "p01.3",
+        "p04.0",
+        "p04.1",
+        "p04.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 1957,
+      "qa_out_tokens": 44,
+      "qa_capped": false,
+      "qa_ms": 2356.062,
+      "gen_mean_nll": 0.0427,
+      "ans_mean_nll": 0.02213,
+      "ans_max_nll": 0.14461,
+      "ans_mean_entropy": 0.07664,
+      "ans_min_prob": 0.86536,
+      "non_ascii_ans": false
+    },
+    "5ac26c1155429951e9e685b0": {
+      "raw": "{\"answer\": \"Simon Pegg\", \"support\": [\"p03.2\"]}",
+      "pred_answer": "Simon Pegg",
+      "pred_support": [
+        "p03.2"
+      ],
+      "raw_support": [
+        "p03.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2476,
+      "qa_out_tokens": 19,
+      "qa_capped": false,
+      "qa_ms": 1449.555,
+      "gen_mean_nll": 0.03209,
+      "ans_mean_nll": 0.00044,
+      "ans_max_nll": 0.0013,
+      "ans_mean_entropy": 0.00478,
+      "ans_min_prob": 0.998699,
+      "non_ascii_ans": false
+    },
+    "5a7ccd6655429907fabef03a": {
+      "raw": "{\n    \"answer\": \"University of Oklahoma\",\n    \"support\": [\n        \"[p03.0]\",\n        \"[p05.3]\",\n        \"[p05.4]\"\n    ]\n}",
+      "pred_answer": "University of Oklahoma",
+      "pred_support": [
+        "p03.0",
+        "p05.3",
+        "p05.4"
+      ],
+      "raw_support": [
+        "p03.0",
+        "p05.3",
+        "p05.4"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 5119,
+      "qa_out_tokens": 43,
+      "qa_capped": false,
+      "qa_ms": 3168.208,
+      "gen_mean_nll": 0.10239,
+      "ans_mean_nll": 0.23536,
+      "ans_max_nll": 0.70077,
+      "ans_mean_entropy": 0.64353,
+      "ans_min_prob": 0.496202,
+      "non_ascii_ans": false
+    },
+    "5a80b7045542992bc0c4a7ce": {
+      "raw": "{\n  \"answer\": \"Strataham\",\n  \"support\": [\n    \"p00.3\",\n    \"p03.0\",\n    \"p03.1\"\n  ]\n}",
+      "pred_answer": "Strataham",
+      "pred_support": [
+        "p00.3",
+        "p03.0",
+        "p03.1"
+      ],
+      "raw_support": [
+        "p00.3",
+        "p03.0",
+        "p03.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 5273,
+      "qa_out_tokens": 43,
+      "qa_capped": false,
+      "qa_ms": 3192.282,
+      "gen_mean_nll": 0.08383,
+      "ans_mean_nll": 0.4491,
+      "ans_max_nll": 0.83189,
+      "ans_mean_entropy": 1.16761,
+      "ans_min_prob": 0.435224,
+      "non_ascii_ans": false
+    },
+    "5a75f65755429976ec32bcc3": {
+      "raw": "{\n  \"answer\": \"near Newport Arch in Lincoln\",\n  \"support\": [\n    \"p06.0\",\n    \"p06.1\",\n    \"p06.2\"\n  ]\n}",
+      "pred_answer": "near Newport Arch in Lincoln",
+      "pred_support": [
+        "p06.0",
+        "p06.1"
+      ],
+      "raw_support": [
+        "p06.0",
+        "p06.1",
+        "p06.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3629,
+      "qa_out_tokens": 46,
+      "qa_capped": false,
+      "qa_ms": 2824.01,
+      "gen_mean_nll": 0.09006,
+      "ans_mean_nll": 0.33505,
+      "ans_max_nll": 1.06505,
+      "ans_mean_entropy": 0.92075,
+      "ans_min_prob": 0.344712,
+      "non_ascii_ans": false
+    },
+    "5ae742ca5542991e8301cc48": {
+      "raw": "{\n  \"answer\": \"Mike Dirnt\",\n  \"support\": [\n    \"p04.4\",\n    \"p04.3\"\n  ]\n}",
+      "pred_answer": "Mike Dirnt",
+      "pred_support": [
+        "p04.4",
+        "p04.3"
+      ],
+      "raw_support": [
+        "p04.4",
+        "p04.3"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 4300,
+      "qa_out_tokens": 35,
+      "qa_capped": false,
+      "qa_ms": 2543.307,
+      "gen_mean_nll": 0.08045,
+      "ans_mean_nll": 0.00066,
+      "ans_max_nll": 0.00196,
+      "ans_mean_entropy": 0.00657,
+      "ans_min_prob": 0.998038,
+      "non_ascii_ans": false
+    },
+    "5a774de35542994aec3b727e": {
+      "raw": "{\"answer\": \"Hazen Stuart Pingree\", \"support\": [\"p03.0\", \"p03.1\"]}",
+      "pred_answer": "Hazen Stuart Pingree",
+      "pred_support": [
+        "p03.0",
+        "p03.1"
+      ],
+      "raw_support": [
+        "p03.0",
+        "p03.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3449,
+      "qa_out_tokens": 28,
+      "qa_capped": false,
+      "qa_ms": 2016.153,
+      "gen_mean_nll": 0.04787,
+      "ans_mean_nll": 0.1238,
+      "ans_max_nll": 0.41093,
+      "ans_mean_entropy": 0.32066,
+      "ans_min_prob": 0.66303,
+      "non_ascii_ans": false
+    },
+    "5ac414585542997ea680c9ed": {
+      "raw": "{\"answer\": \"President's Pride of Performance\", \"support\": [\"p07.2\", \"p07.3\"]}",
+      "pred_answer": "President's Pride of Performance",
+      "pred_support": [
+        "p07.2",
+        "p07.3"
+      ],
+      "raw_support": [
+        "p07.2",
+        "p07.3"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2039,
+      "qa_out_tokens": 28,
+      "qa_capped": false,
+      "qa_ms": 1675.683,
+      "gen_mean_nll": 0.05638,
+      "ans_mean_nll": 0.04141,
+      "ans_max_nll": 0.20567,
+      "ans_mean_entropy": 0.14189,
+      "ans_min_prob": 0.814102,
+      "non_ascii_ans": false
+    },
+    "5a7df5a75542995f4f402350": {
+      "raw": "{\"answer\": \"The land has a coastline of 4000 kilometers.\", \"support\": [\"p03.0\", \"p03.1\", \"p03.2\", \"p03.3\", \"p03.4\"]}",
+      "pred_answer": "The land has a coastline of 4000 kilometers.",
+      "pred_support": [
+        "p03.0",
+        "p03.1",
+        "p03.2",
+        "p03.3"
+      ],
+      "raw_support": [
+        "p03.0",
+        "p03.1",
+        "p03.2",
+        "p03.3",
+        "p03.4"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3147,
+      "qa_out_tokens": 56,
+      "qa_capped": false,
+      "qa_ms": 3101.415,
+      "gen_mean_nll": 0.11633,
+      "ans_mean_nll": 0.35414,
+      "ans_max_nll": 1.44967,
+      "ans_mean_entropy": 0.82923,
+      "ans_min_prob": 0.234647,
+      "non_ascii_ans": false
+    },
+    "5a7e34515542994959419927": {
+      "raw": "{\n  \"answer\": \"David Greene\",\n  \"support\": [\n    \"p06.1\",\n    \"p06.2\"\n  ]\n}",
+      "pred_answer": "David Greene",
+      "pred_support": [
+        "p06.1",
+        "p06.2"
+      ],
+      "raw_support": [
+        "p06.1",
+        "p06.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3791,
+      "qa_out_tokens": 34,
+      "qa_capped": false,
+      "qa_ms": 2389.035,
+      "gen_mean_nll": 0.04631,
+      "ans_mean_nll": 0.36918,
+      "ans_max_nll": 0.73823,
+      "ans_mean_entropy": 1.03119,
+      "ans_min_prob": 0.47796,
+      "non_ascii_ans": false
+    },
+    "5abfbfc15542994516f454ed": {
+      "raw": "{\"answer\": \"kickboxing\", \"support\": [\"p00.2\", \"p03.2\", \"p03.3\"]}",
+      "pred_answer": "kickboxing",
+      "pred_support": [
+        "p00.2",
+        "p03.2",
+        "p03.3"
+      ],
+      "raw_support": [
+        "p00.2",
+        "p03.2",
+        "p03.3"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3151,
+      "qa_out_tokens": 32,
+      "qa_capped": false,
+      "qa_ms": 2146.815,
+      "gen_mean_nll": 0.16316,
+      "ans_mean_nll": 0.35664,
+      "ans_max_nll": 0.71287,
+      "ans_mean_entropy": 0.79952,
+      "ans_min_prob": 0.490235,
+      "non_ascii_ans": false
+    },
+    "5a8b677555429949d91db59a": {
+      "raw": "{\"answer\": \"serial televisi\", \"support\": [\"p08.0\", \"p08.1\", \"p08.2\"]}",
+      "pred_answer": "serial televisi",
+      "pred_support": [
+        "p08.0",
+        "p08.1",
+        "p08.2"
+      ],
+      "raw_support": [
+        "p08.0",
+        "p08.1",
+        "p08.2"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3536,
+      "qa_out_tokens": 33,
+      "qa_capped": false,
+      "qa_ms": 2313.27,
+      "gen_mean_nll": 0.11216,
+      "ans_mean_nll": 0.30924,
+      "ans_max_nll": 0.74483,
+      "ans_mean_entropy": 0.66428,
+      "ans_min_prob": 0.474815,
+      "non_ascii_ans": false
+    },
+    "5a7ebb2855429934daa2fc56": {
+      "raw": "{\"answer\": \"Jagdgeschwader 1\", \"support\": [\"p06.2\", \"p06.1\", \"p06.0\"]}",
+      "pred_answer": "Jagdgeschwader 1",
+      "pred_support": [
+        "p06.2",
+        "p06.1",
+        "p06.0"
+      ],
+      "raw_support": [
+        "p06.2",
+        "p06.1",
+        "p06.0"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3466,
+      "qa_out_tokens": 38,
+      "qa_capped": false,
+      "qa_ms": 2503.811,
+      "gen_mean_nll": 0.04315,
+      "ans_mean_nll": 0.01421,
+      "ans_max_nll": 0.11017,
+      "ans_mean_entropy": 0.08258,
+      "ans_min_prob": 0.895682,
+      "non_ascii_ans": false
+    },
+    "5ae5b0945542990ba0bbb2b7": {
+      "raw": "{\n    \"answer\": \"1987\",\n    \"support\": [\n        \"p05.0\",\n        \"p05.1\"\n    ]\n}",
+      "pred_answer": "1987",
+      "pred_support": [
+        "p05.0",
+        "p05.1"
+      ],
+      "raw_support": [
+        "p05.0",
+        "p05.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2866,
+      "qa_out_tokens": 36,
+      "qa_capped": false,
+      "qa_ms": 2241.214,
+      "gen_mean_nll": 0.06525,
+      "ans_mean_nll": 0.00042,
+      "ans_max_nll": 0.00151,
+      "ans_mean_entropy": 0.0041,
+      "ans_min_prob": 0.998487,
+      "non_ascii_ans": false
+    },
+    "5ae1c4b5554299422ee9968c": {
+      "raw": "{\"answer\": \"Farragut-class\", \"support\": [\"p04.0\", \"p08.0\", \"p09.1\"]}",
+      "pred_answer": "Farragut-class",
+      "pred_support": [
+        "p04.0",
+        "p08.0",
+        "p09.1"
+      ],
+      "raw_support": [
+        "p04.0",
+        "p08.0",
+        "p09.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 3173,
+      "qa_out_tokens": 35,
+      "qa_capped": false,
+      "qa_ms": 2272.232,
+      "gen_mean_nll": 0.0793,
+      "ans_mean_nll": 0.11032,
+      "ans_max_nll": 0.50641,
+      "ans_mean_entropy": 0.1928,
+      "ans_min_prob": 0.602658,
+      "non_ascii_ans": false
+    },
+    "5ab42eb455429942dd415eb7": {
+      "raw": "{\"answer\": \"the age of consent\", \"support\": [\"p03.0\", \"p03.1\"]}",
+      "pred_answer": "the age of consent",
+      "pred_support": [
+        "p03.0",
+        "p03.1"
+      ],
+      "raw_support": [
+        "p03.0",
+        "p03.1"
+      ],
+      "parse_ok": true,
+      "prompt_tokens": 2856,
+      "qa_out_tokens": 27,
+      "qa_capped": false,
+      "qa_ms": 1853.278,
+      "gen_mean_nll": 0.11921,
+      "ans_mean_nll": 0.30012,
+      "ans_max_nll": 0.47057,
+      "ans_mean_entropy": 1.16964,
+      "ans_min_prob": 0.624647,
+      "non_ascii_ans": false
+    }
+  }
+}

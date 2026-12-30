@@ -56,7 +56,7 @@ def clock():
     return time.perf_counter()
 
 
-def open_model(key):
+def open_model(key, *, save_metadata=True):
     folder, repo, revision, expected = WEIGHTS[key]
     base = rx / folder
     weights = 'pytorch_model.bin' if key == 'nllb' else 'model.safetensors'
@@ -89,6 +89,8 @@ def open_model(key):
             low_cpu_mem_usage=True,
         )
     model.to(device).eval()
+    if not save_metadata:
+        return tokenizer, model
     save(
         key + '_model.json',
         dict(
