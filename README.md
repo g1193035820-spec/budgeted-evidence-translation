@@ -25,25 +25,21 @@ Qwen2.5 1.5B 上，完整 RALA 向阅读器提供的译文平均涉及 292.35 �
 
 系统以问题和固定顺序的多语候选段落为输入。阅读器先读原文并返回短答案与支持句编号。按引用顺序选取至多两个段落，无有效引用时按中心化相似度选一个非英语段。批次规则按待译源词元数核算预算，为选中的题替换相应段落的译文并再次作答，其余题沿用首遍结果。实验将两次预测冻结后回放预算决策，在确定动作后计算整批得分。
 
-下载或克隆仓库后，双击 [演示.html](demo/演示.html)，用浏览器离线打开。点击「一键讲解」可播放约 52 秒的六步演示，也可随时暂停或逐步查看。网页内嵌冻结预测、两道题的证据和 960 题的预算回放数据，打开时无需安装依赖。
+下载仓库并解压，或克隆仓库后，双击 [演示.html](demo/演示.html) 即可离线查看。点击「一键讲解」可播放约 52 秒的六步演示，也可随时暂停或逐步查看。网页和命令行演示使用 Mistral 7B 的冻结预测。网页内嵌两道题的证据和 960 题的预算回放数据，打开时无需安装依赖。
 
 - 「单题追踪」默认打开第 822 题。切换「原文」「首遍引用选译」「全译」或点选引用，可查看实际送入阅读器的证据、支持句 F1 和源词元开销。第 245 题可作为全译有效的对照。
-- 「批次预算」用滑块设置题均 0–300 个源词元。在 100 和 150 两档可以对比三种策略的覆盖、用量和答案 F1。
+- 「批次预算」用滑块设置题均 0–300 个源词元。每种策略的整批上限为 960 × 题均预算。题均 100 时，短段优先覆盖 612 题，消耗 95,750 个源词元，答案 F1 为 18.4418。题均 150 时，文字失配优先覆盖 752 题，消耗 143,897 个源词元，答案 F1 为 19.0119。
 
-从仓库根目录执行以下命令，可按冻结数据重新生成单文件并检查其是否与源码一致。推荐 Python 3.9–3.12 和独立虚拟环境。
+以下命令均在仓库根目录执行，推荐使用 Python 3.9–3.12 和独立虚拟环境。先校验随附网页与源码、冻结数据是否一致，再运行两档预算回放。
 
 ~~~sh
 python -m pip install -r requirements.txt
-python -m demo.build
 python -m demo.build --check
-~~~
-
-原有命令行和 Tk 界面入口也可使用。Tk 界面需要可用的 Tk 和中文字体。
-
-~~~sh
+python -m demo.run --budget 100
 python -m demo.run --budget 150
-python -m demo.run
 ~~~
+
+修改 [网页源码](demo/web) 后，运行 `python -m demo.build` 重新生成单文件网页。运行 `python -m demo.run` 可启动桌面界面，需要 Tk 和中文字体。
 
 ## 在 CPU 上复核论文
 
@@ -52,7 +48,9 @@ python -m pip install -r requirements-analysis.txt
 python -m analysis.reproduce
 ~~~
 
-脚本核验 [221 份冻结输入](data/frozen_inputs.json) 的 SHA-256，复算 108 份预测中的 103680 对答案与支持句 F1，另核对原文路由 960 条记录。级联策略会复用已有回答。程序检查数据划分和预算约束，在临时目录完成统计后更新 [results](results)。全程使用本地数据。绘图自动查找中文字体，可设置 `BET_FONT` 指向中文字体文件。`BET_RESULTS` 可指定独立输出目录。仅运行核心对照与预算回放可用 `python -m analysis.submission`。复核时请启用默认 Python 断言。
+脚本核验 [221 份冻结输入](data/frozen_inputs.json) 的 SHA-256，复算 108 份预测中的 103,680 对答案与支持句 F1，另核对原文路由的 960 条记录。程序使用本地冻结数据，在临时目录完成统计和预算检查后，将 10 份分析结果、6 张表和 4 幅图写入 [results](results)。复核时请启用默认 Python 断言。
+
+如需与随附结果对照，可在运行前将 `BET_RESULTS` 设为独立输出目录的绝对路径。绘图会自动查找中文字体，原图使用宋体和 Times New Roman，可用 `BET_FONT` 指定中文字体文件。仅复算核心对照与预算回放时，运行 `python -m analysis.submission`。
 
 | 论文图表 | 计算依据 | 输出 |
 |---|---|---|
@@ -60,16 +58,19 @@ python -m analysis.reproduce
 | 表 2 | 按答案 F1 是否提高分组的支持句升平降与提高率 | [逐题汇总](results/paired_changes.json) · [计数](results/tables/table2.csv) |
 | 表 3 | 金标定位与翻译范围 | [费用和得分](results/tables/table3.csv) |
 | 图 2、表 4 | 角色特征置换、路由消融与预译去重 | [置换](results/figures/fig2.png) · [路由对比](results/tables/table4.csv) |
-| 图 3、表 5 | 共享预算下的首遍选段与分配器回放 | [排序](results/replay.csv) · [同预算比较](results/tables/table5.csv) |
+| 图 3 | 四个阅读器的三种排序策略与 100 次随机排序均值 | [批次回放](results/replay.csv) |
+| 表 5 | 题均 100 个源词元下，短段优先与三种分配策略的比较 | [短段优先](results/replay.csv) · [分配策略](results/cold_frontier.json) · [同预算比较](results/tables/table5.csv) |
 | 图 4、表 6 | 输出归一化与参考答案串可见性 | [归一化](results/figures/fig4.png) · [可见性](results/tables/table6.csv) |
 
-复现同时校验 H6 的 27 项跨阅读器对照，以及 H7 两种单位成本口径各 20 项对照。综合统计保留三个阅读器的原文选段与问题语言静态双段等探索性缺项。
+H6 在三个次级阅读器上各检验 9 项对照，完成 27/27 项。H7 在四个阅读器上分别将完整 RALA 与五种基线比较，按每 100 个源词元的总分和相对原文的增益计算，两种口径各完成 20/20 项。综合报告中的 `complete=false` 对应另 6 份缺失的探索性预测，涉及 `explore` 下 12 项对照。可在 `families` 中分别查看 `H6`、`H7_gross` 和 `H7_gain`。
 
 [原始研究计划](docs/PREREGISTRATION_V3.md) · [执行范围与偏离](docs/RESEARCH_LOG_V3.md) · [假设检验及缺项](results/confirmatory_interim.json)
 
 ## 训练与重新推理
 
-`src` 依次提供数据准备、翻译、路由、分配、推理与评价模块。`configs/allocation` 和 `models/routing` 保存策略配置与分类器。`runs` 保存各数据划分、逐题记录和推理元数据。`analysis` 生成统计结果。`scripts` 提供下载、训练及补充对照入口。
+[`src`](src) 提供数据准备、翻译、路由、分配、推理与评价模块。[`configs/allocation`](configs/allocation) 和 [`models/routing`](models/routing) 保存策略配置与分类器。[`runs`](runs) 保存各数据划分、逐题记录和推理元数据。[`analysis`](analysis) 生成统计结果。[`scripts`](scripts) 提供下载、训练及补充对照入口。
+
+### 重训选择器
 
 训练会写入模型、配置及运行目录，以下步骤请在独立工作副本中执行。完整的模型选择使用 PyTorch 拟合线性基线。以下命令从 `train24` 的 920 题和 `dev338` 的 338 题重训选择器，校准使用 `train24` 的 Qwen2.5 1.5B 记录。冻结分类器使用 scikit-learn 1.6.1。
 
@@ -83,7 +84,9 @@ python -m analysis.native_router --roles-only
 
 只重训已选定的梯度提升分类器时，在训练命令末尾追加 `--lams` 并留空参数列表，即可仅用分析依赖跳过线性候选。
 
-重新推理前先配置兼容的 CUDA 与 PyTorch 环境。原实验使用 Python 3.9.25、PyTorch 2.4.1+cu121 和 Transformers 4.46.3。1.5B 阅读器用半精度，其他三个用 NF4。Windows CUDA 12.1 环境可按下列命令安装依赖。模型修订与校验逻辑见 [基础模型](src/common/models.py) 和 [阅读器下载脚本](scripts/download/download_models_v3.py)。
+### 配置 GPU 推理环境
+
+原实验使用 Python 3.9.25、PyTorch 2.4.1+cu121 和 Transformers 4.46.3。1.5B 阅读器用半精度，其他三个用 NF4。Windows CUDA 12.1 环境下，建议新建虚拟环境，先安装 CUDA 版 PyTorch，再安装推理依赖。模型修订与校验逻辑见 [基础模型](src/common/models.py) 和 [阅读器下载脚本](scripts/download/download_models_v3.py)。
 
 ~~~powershell
 python -m pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cu121
@@ -92,7 +95,19 @@ python -m pip install -r requirements-inference.txt
 
 - `RXTRACE` 默认为项目根目录，其下 `cache/models/nllb`、`cache/models/e5`、`.runtime/qwen` 分别放置 NLLB-200-distilled-600M、multilingual-e5-small 和 Qwen2.5-1.5B-Instruct。
 - `BET_MODEL_CACHE` 默认为项目的 `cache`，其下 `qwen3b`、`qwen7b`、`mistral7b` 存放其余阅读器。可分别运行 `python -m scripts.download.download_models_v3 mistral7b` 等下载命令。推理从本地加载权重。
-- 将对应修订的六个 Parquet 分片放入 `data/xhotpotqa_v1_1_audited`，保留 [上游 RELEASE_MANIFEST.json 的本地副本](data/manifest.json)。抽样种子为 20261219。下面是 PowerShell 示例。
+
+### 单题重新作答
+
+论文第 3.5 节的 [第 822 题](demo/case.json) 使用仓库随附的候选段落和冻结译文。将 `BET_MODEL_CACHE` 设为包含 `mistral7b` 子目录的权重根目录，或将权重放在默认的 `cache/mistral7b` 下。以下命令调用本地 Mistral 7B，先读原文，再按首遍引用选段并读取译文。终端显示两遍的答案、支持句编号、所选段落和源词元数。
+
+~~~powershell
+$env:PILOT_RUN = 'val24'
+python -m src.inference.answer_v3 --model mistral7b_4bit --policies none self_para_q --items-file demo/case.json
+~~~
+
+### 从原始数据重新抽样和翻译
+
+将对应修订的六个 Parquet 分片放入 `data/xhotpotqa_v1_1_audited`，保留 [上游 RELEASE_MANIFEST.json 的本地副本](data/manifest.json)。抽样种子为 20261219。下面是 PowerShell 示例。
 
 ~~~powershell
 $env:PILOT_RUN = 'local-validation'
@@ -103,15 +118,6 @@ python -m src.inference.answer_v3 --model mistral7b_4bit --policies none self_pa
 ~~~
 
 训练划分使用独立运行名和 `--split train --n-per-lang 40 --exclude-en`。显卡、库版本和批大小会影响重新推理结果。
-
-### 单题重新作答
-
-已有冻结译文和本地 Mistral 7B 权重时，可运行下面的命令。Python 模块对第 822 题先读原文，再据首遍引用选段并读取相应译文，终端显示两遍的答案、支持句编号、所选段落和源词元数。这条命令直接调用模型，使用随仓库提供的译文库。
-
-~~~powershell
-$env:PILOT_RUN = 'val24'
-python -m src.inference.answer_v3 --model mistral7b_4bit --policies none self_para_q --items-file demo/case.json
-~~~
 
 ### 先导校准与补充对照
 
